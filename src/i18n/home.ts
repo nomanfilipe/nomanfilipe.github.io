@@ -1,31 +1,35 @@
-// Textos da página inicial: uma passagem por empresa, com um marco e um indicador.
-// O detalhe completo de cada cargo continua em pt.ts, en.ts e es.ts (usado no currículo /cv/ e no PDF).
+// Textos da página inicial. O detalhe completo de cada cargo continua em pt.ts, en.ts e es.ts
+// (usado no currículo em texto /cv/ e no PDF). O que estiver entre **asteriscos** aparece em destaque.
 import type { Lang } from './shared';
 
 export type Passage = {
   company: string;
+  /** Iniciais mostradas no selo da empresa. */
+  initials: string;
+  tone: 'blue' | 'orange' | 'green' | 'violet';
   period: string;
   place: string;
   role: string;
   text: string;
-  /** Principais entregas. O que estiver entre **asteriscos** aparece em destaque. */
   wins?: string[];
+  tags: string[];
 };
 
 export type HomeCase = { key: 'compras' | 'danfe' | 'retiro'; title: string; text: string; link?: string };
 
 export type HomeContent = {
   role: string;
-  lead: string;
-  linkedin: string;
+  pitch: string;
+  cta: { linkedin: string; resume: string };
+  focusTitle: string;
+  focus: string[];
   nav: { journey: string; cases: string; blog: string; cv: string; contact: string };
-  journey: { title: string; items: Passage[] };
-  cases: { title: string; visit: string; items: HomeCase[] };
+  journey: { title: string; intro: string; winsLabel: string; items: Passage[] };
+  cases: { title: string; intro: string; visit: string; items: HomeCase[] };
   education: {
     title: string;
     items: { course: string; school: string; year: string }[];
-    certsLabel: string;
-    certs: string;
+    certsTitle: string;
   };
   quotes: { title: string; items: { key: 'nayara' | 'marilia' | 'vinicius' | 'fernanda'; text: string }[] };
   posts: { title: string; all: string };
@@ -33,75 +37,107 @@ export type HomeContent = {
 };
 
 const pt: HomeContent = {
-  role: 'AI Product Lead e Group Product Manager',
-  lead: 'Há 14 anos construo produtos digitais em SaaS conversacional, fintech e varejo. Hoje lidero o WOZ, o motor de agentes de IA da Octadesk.',
-  linkedin: 'LinkedIn',
+  role: 'AI Product Lead | Group Product Manager',
+  pitch:
+    'Product leader com 14+ anos em SaaS conversacional, fintech e e-commerce. Hoje lidero a frente de **agentes de IA** da Octadesk (LWSA), a parceria com a **Meta** e os **novos canais**. Já levei produtos do zero a **milhões de usuários**, montei áreas de produto de até **25 pessoas** e entrego resultado medido em conversão, receita e custo.',
+  cta: { linkedin: 'LinkedIn', resume: 'Currículo em texto' },
+  focusTitle: 'Especialidades',
+  focus: [
+    'Agentes de IA',
+    'LLMs e IA generativa',
+    'SaaS B2B',
+    'Meta e WhatsApp Business Platform',
+    'Novos canais (RCS, Telegram)',
+    'Pagamentos e crédito',
+    'Dados e CDP',
+    'Product Strategy e Discovery',
+    'OKRs e roadmap',
+    'Go-to-Market',
+    'Liderança de times de produto',
+  ],
   nav: { journey: 'Trajetória', cases: 'Cases', blog: 'Blog', cv: 'Currículo', contact: 'Contato' },
   journey: {
     title: 'Trajetória',
+    intro: 'Produtos digitais de alta complexidade em IA, fintech e varejo, do discovery ao resultado.',
+    winsLabel: 'Principais entregas',
     items: [
       {
         company: 'Octadesk (LWSA)',
+        initials: 'OC',
+        tone: 'blue',
         period: '2026 – hoje',
         place: 'São Paulo, híbrido',
-        role: 'Product Lead',
-        text: 'SaaS conversacional e BSP oficial da Meta. Lidero o domínio Cross: o WOZ, motor de agentes de IA, integrações e automações, novos canais e dados.',
+        role: 'Product Lead, domínio Cross de IA',
+        text: 'Lidero o domínio Cross da Octadesk, SaaS de atendimento conversacional e BSP oficial da Meta: a frente de agentes de IA, a parceria com a Meta e seus programas de incentivo, os novos canais e as integrações. Comando squads de produto, design e engenharia, com GTM e interface direta com o C-Level.',
         wins: [
-          'WOZ 4, nova geração do motor de agentes de IA, com prompt único, tool-calling nativo e memória de sessão: **+30 p.p.** na resolução de conversas e **−30%** no custo mensal do produto.',
-          'Assistente de IA que cria e otimiza agentes com integrações HTTP, com BYOK, multi-LLM e roteamento de modelos por complexidade.',
-          'WhatsApp Payments, API de orquestração de conversas com Meta Business Agent e novos canais (RCS e Telegram).',
-          'CDP interno da companhia, com motor de score e segmentação.',
+          '**Agentes de IA:** lidero o WOZ, motor de agentes de IA generativa da Octadesk. Concebi o WOZ 4, com prompt único, tool-calling nativo, RAG e memória de sessão: **+30 p.p.** na taxa de resolução e **−30%** no custo mensal do produto.',
+          '**Meta e incentivos:** sou responsável pela frente Meta como BSP oficial do WhatsApp Business Platform e pelos projetos dos programas de incentivo da Meta, como Meta Business Agent, API de orquestração de conversas e WhatsApp Payments.',
+          '**Novos canais:** lançamento de RCS e Telegram, com disparo e atendimento conversacional, e pagamentos integrados ao WhatsApp, Instagram, RCS e Telegram.',
+          '**Plataforma de IA:** Assistente de IA que cria e otimiza agentes com integrações HTTP; BYOK, multi-LLM e roteamento de modelos por complexidade; governança de IA com métricas de qualidade, observabilidade e LGPD.',
+          '**Dados:** CDP (Customer Data Platform) interno, com motor de score e segmentação de clientes.',
         ],
+        tags: ['Agentes de IA', 'LLM', 'Tool calling', 'RAG', 'Meta', 'WhatsApp Business', 'RCS', 'CDP', 'GTM'],
       },
       {
         company: 'Loja do Mecânico',
+        initials: 'LM',
+        tone: 'orange',
         period: '2023 – 2025',
         place: 'Barueri – SP',
-        role: 'Product Manager → Group Product Manager',
-        text: 'Liderei a estratégia dos canais digitais (site, app, lojas, PDV e televendas) do maior e-commerce de máquinas e ferramentas do Brasil, com um time de 14 pessoas.',
+        role: 'Group Product Manager (antes Product Manager)',
+        text: 'Liderei a estratégia de produto dos canais digitais e omnichannel (e-commerce, app, lojas físicas, PDV e televendas) do maior e-commerce de máquinas e ferramentas do Brasil. Time de 14 pessoas entre PMs, POs e UX/UI, com roadmap guiado por OKRs e governança de CAPEX e OPEX.',
         wins: [
-          'Ficha técnica própria feita com IA: **R$ 900 mil por ano** a menos com solução terceira e **28%** menos tempo de cadastro de produtos.',
-          'Pagamentos e antifraude: **+5 p.p.** em cartão de crédito, **R$ 1,2 milhão** a menos em chargeback e conciliação de recebíveis de **50% para 84%**.',
-          'Motor de crédito próprio: **+30%** nas vendas B2B.',
-          'Carrinho abandonado via WhatsApp: **+5 p.p.** de conversão e **+400%** de receita.',
-          'Avaliações com fotos, vídeos e resumos gerados por IA: **+316%** de avaliações por mês.',
+          '**IA no catálogo:** ficha técnica própria com IA para classificar, extrair e padronizar dados: **R$ 900 mil por ano** a menos com solução terceira e **28%** menos tempo de cadastro.',
+          '**IA conversacional:** assistente com PLN e IA generativa na página de produto: **+5 p.p.** de conversão (PDP → carrinho).',
+          '**Pagamentos e antifraude:** **+5 p.p.** em cartão de crédito, **R$ 1,2 milhão** a menos em chargeback e conciliação de recebíveis de **50% para 84%**.',
+          '**Crédito B2B:** motor de crédito próprio que aumentou as vendas B2B em **30%**.',
+          '**CRM e Martech:** carrinho abandonado via WhatsApp com **+400%** de receita e unificação de dados cross-channel com **−10%** nos custos de marketing.',
+          '**UGC com IA:** avaliações com fotos, vídeos e resumos gerados por IA: **+316%** de avaliações por mês.',
         ],
+        tags: ['E-commerce', 'Omnichannel', 'IA generativa', 'Pagamentos', 'Antifraude', 'Crédito', 'Martech', 'OKRs'],
       },
       {
         company: 'Mais TODOS (Grupo Cartão de TODOS)',
+        initials: 'MT',
+        tone: 'green',
         period: '2019 – 2023',
         place: 'Ribeirão Preto – SP',
-        role: 'Product Manager → Diretor de Produtos',
-        text: 'Fiz o 0 a 1 de uma startup do grupo: estruturei os produtos, a esteira e a área de produto, que chegou a 25 pessoas.',
+        role: 'Diretor de Produtos (antes Group PM e Product Manager)',
+        text: 'Fiz o 0 a 1 da startup de tecnologia do grupo: estruturei o portfólio de produtos, a esteira de discovery e delivery e a área de produto, que chegou a 25 pessoas (PMs, POs, QA, UX, UI, UX Writing e UX Research), em reporte direto ao C-Level.',
         wins: [
-          'Faturamento de **zero a 7 dígitos em 2 anos**.',
-          'SuperApp Cartão de TODOS, liderado de **zero a 4 milhões de usuários**, integrado às clínicas, com **500 mil+** consultas agendadas por mês.',
-          'Todo o ecossistema de pagamentos: gateway com certificação PCI-DSS, motor de recorrência que transaciona **10 dígitos por ano** e cashback closed loop com private label e POS.',
-          'Motor de crédito B2C para procedimentos médicos e odontológicos (**~R$ 10 milhões por ano**) e bancos PF e PJ via BaaS.',
+          '**Crescimento:** startup de **zero a 7 dígitos de faturamento em 2 anos**.',
+          '**SuperApp:** wallet B2C Cartão de TODOS, do **zero a 4 milhões de usuários**, integrada ao ERP de saúde, com **500 mil+** consultas agendadas por mês e resultados de exames no app.',
+          '**Pagamentos:** todo o ecossistema, com gateway certificado PCI-DSS, motor de recorrência que transaciona **10 dígitos por ano** e cashback closed loop com private label, POS e parceiros como Raia Drogasil, Ultragaz e TIM.',
+          '**Crédito e banking:** motor de crédito B2C para procedimentos médicos e odontológicos (**~R$ 10 milhões por ano**) e contas digitais PF e PJ via BaaS.',
         ],
+        tags: ['0 a 1', 'SuperApp', 'Fintech', 'Healthtech', 'Gateway', 'PCI-DSS', 'Cashback', 'BaaS', 'Liderança'],
       },
       {
         company: 'Genialsoft',
+        initials: 'GS',
+        tone: 'violet',
         period: '2014 – 2018',
         place: 'Belo Horizonte – MG',
         role: 'Gerente de Projetos de Tecnologia',
-        text: 'Conduzi projetos de software para indústria, alimentos, gás, segurança e saúde, com clientes como PifPaf, Promed e Gasox.',
+        text: 'Gestão de projetos de software de ponta a ponta (escopo, cronograma, orçamento, riscos e qualidade) para indústria, alimentos, gás, segurança e saúde, com clientes como PifPaf, Promed e Gasox. Módulos sob medida, otimização de fluxos e homologação das entregas com o cliente.',
+        tags: ['Gestão de projetos', 'B2B', 'CRM', 'Portais B2B2C'],
       },
     ],
   },
   cases: {
     title: 'AI Cases',
-    visit: 'Abrir',
+    intro: 'Projetos próprios com IA, do problema ao produto no ar.',
+    visit: 'Ver projeto',
     items: [
       {
         key: 'compras',
         title: 'Inteligência de Compras e Precificação',
-        text: 'Plataforma que prevê a demanda, sugere o pedido ideal e compara preços com a concorrência. Conecta em qualquer ERP.',
+        text: 'Plataforma com IA que prevê a demanda, sugere o pedido ideal, cota fornecedores e compara preços com a concorrência. Conecta em qualquer ERP.',
       },
       {
         key: 'danfe',
         title: 'XML de NF-e em PDF',
-        text: 'Ferramenta e API gratuitas que transformam o XML da nota fiscal em PDF do DANFE com link público. No ar em menos de 24 horas.',
+        text: 'Ferramenta e API pública gratuitas que transformam o XML da nota fiscal em PDF do DANFE com link público. MVP no ar em menos de 24 horas.',
         link: 'https://danfe-magic-maker.lovable.app/',
       },
       {
@@ -113,14 +149,13 @@ const pt: HomeContent = {
     ],
   },
   education: {
-    title: 'Formação',
+    title: 'Formação e certificações',
     items: [
       { course: 'Pós-graduação em Inteligência Artificial e Computacional', school: 'UFV', year: 'em andamento' },
       { course: 'MBA em Inteligência Artificial, Data Science e Big Data', school: 'PUC-RS', year: '2025' },
-      { course: 'Sistemas de Informação', school: 'UFVJM', year: '2011' },
+      { course: 'Graduação em Sistemas de Informação', school: 'UFVJM', year: '2011' },
     ],
-    certsLabel: 'Certificações',
-    certs: 'PMP, CAPM, SAFe 6 Agilist, CSPO, PSM I, Flight Levels e ISO 27001.',
+    certsTitle: 'Certificações',
   },
   quotes: {
     title: 'Quem trabalhou comigo',
@@ -131,79 +166,114 @@ const pt: HomeContent = {
     ],
   },
   posts: { title: 'Blog', all: 'Ver todos os posts' },
-  contact: { title: 'Contato', text: 'Para conversar sobre produto, IA ou novas oportunidades.' },
+  contact: {
+    title: 'Vamos conversar?',
+    text: 'Aberto a conversas sobre produto, IA e novos desafios de liderança.',
+  },
 };
 
 const en: HomeContent = {
-  role: 'AI Product Lead and Group Product Manager',
-  lead: 'For 14 years I have built digital products in conversational SaaS, fintech and retail. Today I lead WOZ, the AI agent engine at Octadesk.',
-  linkedin: 'LinkedIn',
+  role: 'AI Product Lead | Group Product Manager',
+  pitch:
+    'Product leader with 14+ years in conversational SaaS, fintech and e-commerce. Today I lead **AI agents** at Octadesk (LWSA), the **Meta** partnership and **new channels**. I have taken products from zero to **millions of users**, built product organizations of up to **25 people** and deliver results measured in conversion, revenue and cost.',
+  cta: { linkedin: 'LinkedIn', resume: 'Text resume' },
+  focusTitle: 'Focus areas',
+  focus: [
+    'AI agents',
+    'LLMs and generative AI',
+    'B2B SaaS',
+    'Meta and WhatsApp Business Platform',
+    'New channels (RCS, Telegram)',
+    'Payments and credit',
+    'Data and CDP',
+    'Product strategy and discovery',
+    'OKRs and roadmap',
+    'Go-to-market',
+    'Product team leadership',
+  ],
   nav: { journey: 'Experience', cases: 'Cases', blog: 'Blog', cv: 'Resume', contact: 'Contact' },
   journey: {
     title: 'Experience',
+    intro: 'Complex digital products in AI, fintech and retail, from discovery to results.',
+    winsLabel: 'Key results',
     items: [
       {
         company: 'Octadesk (LWSA)',
+        initials: 'OC',
+        tone: 'blue',
         period: '2026 – now',
         place: 'São Paulo, hybrid',
-        role: 'Product Lead',
-        text: 'Conversational SaaS and official Meta BSP. I lead the Cross domain: WOZ, the AI agent engine, integrations and automations, new channels and data.',
+        role: 'Product Lead, Cross AI domain',
+        text: 'I lead the Cross domain at Octadesk, a conversational customer service SaaS and official Meta BSP: AI agents, the Meta partnership and its incentive programs, new channels and integrations. I run product, design and engineering squads, own go-to-market and work directly with the C-level.',
         wins: [
-          'WOZ 4, the new generation of the AI agent engine, with a single prompt, native tool calling and session memory: **+30 p.p.** in conversation resolution and **−30%** in the product’s monthly cost.',
-          'AI Assistant that builds and tunes agents with HTTP integrations, with BYOK, multi-LLM and model routing by complexity.',
-          'WhatsApp Payments, a conversation orchestration API with Meta Business Agent, and new channels (RCS and Telegram).',
-          'Internal company CDP with a scoring and segmentation engine.',
+          '**AI agents:** I lead WOZ, Octadesk’s generative AI agent engine. I designed WOZ 4, with a single prompt, native tool calling, RAG and session memory: **+30 p.p.** in resolution rate and **−30%** in the product’s monthly cost.',
+          '**Meta and incentives:** I own the Meta front as an official WhatsApp Business Platform BSP and the projects under Meta’s incentive programs, such as Meta Business Agent, the conversation orchestration API and WhatsApp Payments.',
+          '**New channels:** launched RCS and Telegram for outbound and conversational messaging, with payments built into WhatsApp, Instagram, RCS and Telegram.',
+          '**AI platform:** an AI Assistant that builds and tunes agents with HTTP integrations; BYOK, multi-LLM and model routing by complexity; AI governance with quality metrics, observability and LGPD compliance.',
+          '**Data:** internal CDP (Customer Data Platform) with a scoring and customer segmentation engine.',
         ],
+        tags: ['AI agents', 'LLM', 'Tool calling', 'RAG', 'Meta', 'WhatsApp Business', 'RCS', 'CDP', 'GTM'],
       },
       {
         company: 'Loja do Mecânico',
+        initials: 'LM',
+        tone: 'orange',
         period: '2023 – 2025',
         place: 'Barueri, Brazil',
-        role: 'Product Manager → Group Product Manager',
-        text: 'I led digital channel strategy (website, app, stores, POS and telesales) for Brazil’s largest machinery and tools e-commerce, with a team of 14.',
+        role: 'Group Product Manager (previously Product Manager)',
+        text: 'I led product strategy for the digital and omnichannel channels (e-commerce, app, stores, POS and telesales) of Brazil’s largest machinery and tools e-commerce. A team of 14 PMs, POs and UX/UI designers, with an OKR-driven roadmap and CAPEX and OPEX governance.',
         wins: [
-          'Our own AI-built product data sheet: **R$ 900k per year** saved on a third-party tool and **28%** less time to register products.',
-          'Payments and anti-fraud: **+5 p.p.** in credit card payments, **R$ 1.2 million** less in chargebacks and receivables reconciliation from **50% to 84%**.',
-          'In-house credit engine: **+30%** in B2B sales.',
-          'Abandoned cart recovery via WhatsApp: **+5 p.p.** conversion and **+400%** revenue.',
-          'Reviews with photos, videos and AI-generated summaries: **+316%** reviews per month.',
+          '**AI in the catalog:** our own AI-built product data sheet to classify, extract and standardize data: **R$ 900k per year** saved on a third-party tool and **28%** less time to register products.',
+          '**Conversational AI:** an NLP and generative AI assistant on product pages: **+5 p.p.** conversion (PDP → cart).',
+          '**Payments and anti-fraud:** **+5 p.p.** in credit card payments, **R$ 1.2 million** less in chargebacks and receivables reconciliation from **50% to 84%**.',
+          '**B2B credit:** an in-house credit engine that grew B2B sales by **30%**.',
+          '**CRM and martech:** abandoned cart recovery via WhatsApp with **+400%** revenue, and cross-channel data unification that cut marketing costs by **10%**.',
+          '**AI-powered UGC:** reviews with photos, videos and AI-generated summaries: **+316%** reviews per month.',
         ],
+        tags: ['E-commerce', 'Omnichannel', 'Generative AI', 'Payments', 'Anti-fraud', 'Credit', 'Martech', 'OKRs'],
       },
       {
         company: 'Mais TODOS (Cartão de TODOS Group)',
+        initials: 'MT',
+        tone: 'green',
         period: '2019 – 2023',
         place: 'Ribeirão Preto, Brazil',
-        role: 'Product Manager → Director of Products',
-        text: 'I took one of the group’s startups from 0 to 1: I set up its products, delivery pipeline and product team, which grew to 25 people.',
+        role: 'Director of Products (previously Group PM and Product Manager)',
+        text: 'I took the group’s technology startup from 0 to 1: I set up the product portfolio, the discovery and delivery pipeline and the product organization, which grew to 25 people (PMs, POs, QA, UX, UI, UX writing and UX research), reporting directly to the C-level.',
         wins: [
-          'Revenue from **zero to 7 digits in 2 years**.',
-          'Cartão de TODOS SuperApp, led from **zero to 4 million users**, integrated with clinics, with **500k+** appointments booked per month.',
-          'The whole payments ecosystem: a PCI-DSS certified gateway, a recurring billing engine processing **10 digits a year** and closed-loop cashback with private label and POS.',
-          'B2C credit engine for medical and dental procedures (**~R$ 10 million a year**) and personal and business banking via BaaS.',
+          '**Growth:** startup from **zero to 7-digit revenue in 2 years**.',
+          '**SuperApp:** the Cartão de TODOS B2C wallet, from **zero to 4 million users**, integrated with the healthcare ERP, with **500k+** appointments booked per month and test results in the app.',
+          '**Payments:** the whole ecosystem, with a PCI-DSS certified gateway, a recurring billing engine processing **10 digits a year** and closed-loop cashback with private label, POS and partners such as Raia Drogasil, Ultragaz and TIM.',
+          '**Credit and banking:** a B2C credit engine for medical and dental procedures (**~R$ 10 million a year**) and personal and business digital accounts via BaaS.',
         ],
+        tags: ['0 to 1', 'SuperApp', 'Fintech', 'Healthtech', 'Gateway', 'PCI-DSS', 'Cashback', 'BaaS', 'Leadership'],
       },
       {
         company: 'Genialsoft',
+        initials: 'GS',
+        tone: 'violet',
         period: '2014 – 2018',
         place: 'Belo Horizonte, Brazil',
         role: 'Technology Project Manager',
-        text: 'I ran software projects for industry, food, gas, security and healthcare, for clients such as PifPaf, Promed and Gasox.',
+        text: 'End-to-end software project management (scope, schedule, budget, risk and quality) for industry, food, gas, security and healthcare, for clients such as PifPaf, Promed and Gasox. Custom modules, workflow optimization and acceptance testing with clients.',
+        tags: ['Project management', 'B2B', 'CRM', 'B2B2C portals'],
       },
     ],
   },
   cases: {
     title: 'AI Cases',
-    visit: 'Open',
+    intro: 'Side projects with AI, from problem to product in production.',
+    visit: 'See project',
     items: [
       {
         key: 'compras',
         title: 'Purchasing and Pricing Intelligence',
-        text: 'A platform that forecasts demand, suggests the ideal order and compares prices with competitors. Connects to any ERP.',
+        text: 'An AI platform that forecasts demand, suggests the ideal order, requests supplier quotes and compares prices with competitors. Connects to any ERP.',
       },
       {
         key: 'danfe',
         title: 'NF-e XML to PDF',
-        text: 'A free tool and API that turn Brazilian invoice XML into a DANFE PDF with a public link. Live in under 24 hours.',
+        text: 'A free tool and public API that turn Brazilian invoice XML into a DANFE PDF with a public link. MVP live in under 24 hours.',
         link: 'https://danfe-magic-maker.lovable.app/',
       },
       {
@@ -215,14 +285,13 @@ const en: HomeContent = {
     ],
   },
   education: {
-    title: 'Education',
+    title: 'Education and certifications',
     items: [
       { course: 'Postgraduate in Artificial and Computational Intelligence', school: 'UFV', year: 'in progress' },
       { course: 'MBA in Artificial Intelligence, Data Science and Big Data', school: 'PUC-RS', year: '2025' },
-      { course: 'Information Systems', school: 'UFVJM', year: '2011' },
+      { course: 'Bachelor’s in Information Systems', school: 'UFVJM', year: '2011' },
     ],
-    certsLabel: 'Certifications',
-    certs: 'PMP, CAPM, SAFe 6 Agilist, CSPO, PSM I, Flight Levels and ISO 27001.',
+    certsTitle: 'Certifications',
   },
   quotes: {
     title: 'What colleagues say',
@@ -233,79 +302,114 @@ const en: HomeContent = {
     ],
   },
   posts: { title: 'Blog', all: 'See all posts' },
-  contact: { title: 'Contact', text: 'To talk about product, AI or new opportunities.' },
+  contact: {
+    title: 'Let’s talk',
+    text: 'Open to conversations about product, AI and new leadership challenges.',
+  },
 };
 
 const es: HomeContent = {
-  role: 'AI Product Lead y Group Product Manager',
-  lead: 'Hace 14 años construyo productos digitales en SaaS conversacional, fintech y retail. Hoy lidero WOZ, el motor de agentes de IA de Octadesk.',
-  linkedin: 'LinkedIn',
+  role: 'AI Product Lead | Group Product Manager',
+  pitch:
+    'Product leader con 14+ años en SaaS conversacional, fintech y e-commerce. Hoy lidero el frente de **agentes de IA** de Octadesk (LWSA), la alianza con **Meta** y los **nuevos canales**. Llevé productos de cero a **millones de usuarios**, armé áreas de producto de hasta **25 personas** y entrego resultados medidos en conversión, ingresos y costo.',
+  cta: { linkedin: 'LinkedIn', resume: 'CV en texto' },
+  focusTitle: 'Especialidades',
+  focus: [
+    'Agentes de IA',
+    'LLMs e IA generativa',
+    'SaaS B2B',
+    'Meta y WhatsApp Business Platform',
+    'Nuevos canales (RCS, Telegram)',
+    'Pagos y crédito',
+    'Datos y CDP',
+    'Product Strategy y Discovery',
+    'OKRs y roadmap',
+    'Go-to-Market',
+    'Liderazgo de equipos de producto',
+  ],
   nav: { journey: 'Trayectoria', cases: 'Cases', blog: 'Blog', cv: 'CV', contact: 'Contacto' },
   journey: {
     title: 'Trayectoria',
+    intro: 'Productos digitales de alta complejidad en IA, fintech y retail, del discovery al resultado.',
+    winsLabel: 'Principales entregas',
     items: [
       {
         company: 'Octadesk (LWSA)',
+        initials: 'OC',
+        tone: 'blue',
         period: '2026 – hoy',
         place: 'São Paulo, híbrido',
-        role: 'Product Lead',
-        text: 'SaaS conversacional y BSP oficial de Meta. Lidero el dominio Cross: WOZ, el motor de agentes de IA, integraciones y automatizaciones, nuevos canales y datos.',
+        role: 'Product Lead, dominio Cross de IA',
+        text: 'Lidero el dominio Cross de Octadesk, SaaS de atención conversacional y BSP oficial de Meta: el frente de agentes de IA, la alianza con Meta y sus programas de incentivos, los nuevos canales y las integraciones. Dirijo squads de producto, diseño e ingeniería, con GTM e interlocución directa con el C-Level.',
         wins: [
-          'WOZ 4, la nueva generación del motor de agentes de IA, con prompt único, tool calling nativo y memoria de sesión: **+30 p.p.** en la resolución de conversaciones y **−30%** en el costo mensual del producto.',
-          'Asistente de IA que crea y optimiza agentes con integraciones HTTP, con BYOK, multi-LLM y enrutamiento de modelos por complejidad.',
-          'WhatsApp Payments, API de orquestación de conversaciones con Meta Business Agent y nuevos canales (RCS y Telegram).',
-          'CDP interno de la compañía, con motor de score y segmentación.',
+          '**Agentes de IA:** lidero WOZ, el motor de agentes de IA generativa de Octadesk. Diseñé WOZ 4, con prompt único, tool calling nativo, RAG y memoria de sesión: **+30 p.p.** en la tasa de resolución y **−30%** en el costo mensual del producto.',
+          '**Meta e incentivos:** soy responsable del frente Meta como BSP oficial de WhatsApp Business Platform y de los proyectos de los programas de incentivos de Meta, como Meta Business Agent, la API de orquestación de conversaciones y WhatsApp Payments.',
+          '**Nuevos canales:** lanzamiento de RCS y Telegram, con envíos masivos y atención conversacional, y pagos integrados en WhatsApp, Instagram, RCS y Telegram.',
+          '**Plataforma de IA:** Asistente de IA que crea y optimiza agentes con integraciones HTTP; BYOK, multi-LLM y enrutamiento de modelos por complejidad; gobernanza de IA con métricas de calidad, observabilidad y LGPD.',
+          '**Datos:** CDP (Customer Data Platform) interno, con motor de score y segmentación de clientes.',
         ],
+        tags: ['Agentes de IA', 'LLM', 'Tool calling', 'RAG', 'Meta', 'WhatsApp Business', 'RCS', 'CDP', 'GTM'],
       },
       {
         company: 'Loja do Mecânico',
+        initials: 'LM',
+        tone: 'orange',
         period: '2023 – 2025',
         place: 'Barueri, Brasil',
-        role: 'Product Manager → Group Product Manager',
-        text: 'Lideré la estrategia de canales digitales (sitio, app, tiendas, PDV y televentas) del mayor e-commerce de máquinas y herramientas de Brasil, con un equipo de 14 personas.',
+        role: 'Group Product Manager (antes Product Manager)',
+        text: 'Lideré la estrategia de producto de los canales digitales y omnicanal (e-commerce, app, tiendas, PDV y televentas) del mayor e-commerce de máquinas y herramientas de Brasil. Equipo de 14 personas entre PMs, POs y UX/UI, con roadmap guiado por OKRs y gobernanza de CAPEX y OPEX.',
         wins: [
-          'Ficha técnica propia hecha con IA: **R$ 900 mil por año** menos en una solución de terceros y **28%** menos tiempo de registro de productos.',
-          'Pagos y antifraude: **+5 p.p.** en tarjeta de crédito, **R$ 1,2 millones** menos en contracargos y conciliación de cobros de **50% a 84%**.',
-          'Motor de crédito propio: **+30%** en las ventas B2B.',
-          'Carrito abandonado vía WhatsApp: **+5 p.p.** de conversión y **+400%** de ingresos.',
-          'Reseñas con fotos, videos y resúmenes generados por IA: **+316%** de reseñas por mes.',
+          '**IA en el catálogo:** ficha técnica propia con IA para clasificar, extraer y estandarizar datos: **R$ 900 mil por año** menos en una solución de terceros y **28%** menos tiempo de registro.',
+          '**IA conversacional:** asistente con PLN e IA generativa en la página de producto: **+5 p.p.** de conversión (PDP → carrito).',
+          '**Pagos y antifraude:** **+5 p.p.** en tarjeta de crédito, **R$ 1,2 millones** menos en contracargos y conciliación de cobros de **50% a 84%**.',
+          '**Crédito B2B:** motor de crédito propio que aumentó las ventas B2B en un **30%**.',
+          '**CRM y Martech:** carrito abandonado vía WhatsApp con **+400%** de ingresos y unificación de datos cross-channel con **−10%** en costos de marketing.',
+          '**UGC con IA:** reseñas con fotos, videos y resúmenes generados por IA: **+316%** de reseñas por mes.',
         ],
+        tags: ['E-commerce', 'Omnicanal', 'IA generativa', 'Pagos', 'Antifraude', 'Crédito', 'Martech', 'OKRs'],
       },
       {
         company: 'Mais TODOS (Grupo Cartão de TODOS)',
+        initials: 'MT',
+        tone: 'green',
         period: '2019 – 2023',
         place: 'Ribeirão Preto, Brasil',
-        role: 'Product Manager → Director de Productos',
-        text: 'Hice el 0 a 1 de una startup del grupo: estructuré los productos, el flujo de entrega y el área de producto, que llegó a 25 personas.',
+        role: 'Director de Productos (antes Group PM y Product Manager)',
+        text: 'Hice el 0 a 1 de la startup de tecnología del grupo: estructuré el portafolio de productos, el flujo de discovery y delivery y el área de producto, que llegó a 25 personas (PMs, POs, QA, UX, UI, UX Writing y UX Research), reportando directamente al C-Level.',
         wins: [
-          'Facturación de **cero a 7 dígitos en 2 años**.',
-          'SuperApp Cartão de TODOS, liderado de **cero a 4 millones de usuarios**, integrado a las clínicas, con **500 mil+** consultas agendadas por mes.',
-          'Todo el ecosistema de pagos: gateway con certificación PCI-DSS, motor de recurrencia que transacciona **10 dígitos por año** y cashback closed loop con private label y POS.',
-          'Motor de crédito B2C para procedimientos médicos y odontológicos (**~R$ 10 millones por año**) y bancos para personas y empresas vía BaaS.',
+          '**Crecimiento:** startup de **cero a 7 dígitos de facturación en 2 años**.',
+          '**SuperApp:** wallet B2C Cartão de TODOS, de **cero a 4 millones de usuarios**, integrada al ERP de salud, con **500 mil+** consultas agendadas por mes y resultados de exámenes en la app.',
+          '**Pagos:** todo el ecosistema, con gateway certificado PCI-DSS, motor de recurrencia que transacciona **10 dígitos por año** y cashback closed loop con private label, POS y socios como Raia Drogasil, Ultragaz y TIM.',
+          '**Crédito y banca:** motor de crédito B2C para procedimientos médicos y odontológicos (**~R$ 10 millones por año**) y cuentas digitales para personas y empresas vía BaaS.',
         ],
+        tags: ['0 a 1', 'SuperApp', 'Fintech', 'Healthtech', 'Gateway', 'PCI-DSS', 'Cashback', 'BaaS', 'Liderazgo'],
       },
       {
         company: 'Genialsoft',
+        initials: 'GS',
+        tone: 'violet',
         period: '2014 – 2018',
         place: 'Belo Horizonte, Brasil',
         role: 'Gerente de Proyectos de Tecnología',
-        text: 'Conduje proyectos de software para industria, alimentos, gas, seguridad y salud, con clientes como PifPaf, Promed y Gasox.',
+        text: 'Gestión de proyectos de software de punta a punta (alcance, cronograma, presupuesto, riesgos y calidad) para industria, alimentos, gas, seguridad y salud, con clientes como PifPaf, Promed y Gasox. Módulos a medida, optimización de flujos y homologación de entregas con el cliente.',
+        tags: ['Gestión de proyectos', 'B2B', 'CRM', 'Portales B2B2C'],
       },
     ],
   },
   cases: {
     title: 'AI Cases',
-    visit: 'Abrir',
+    intro: 'Proyectos propios con IA, del problema al producto en producción.',
+    visit: 'Ver proyecto',
     items: [
       {
         key: 'compras',
         title: 'Inteligencia de Compras y Precios',
-        text: 'Plataforma que prevé la demanda, sugiere el pedido ideal y compara precios con la competencia. Se conecta a cualquier ERP.',
+        text: 'Plataforma con IA que prevé la demanda, sugiere el pedido ideal, cotiza proveedores y compara precios con la competencia. Se conecta a cualquier ERP.',
       },
       {
         key: 'danfe',
         title: 'XML de NF-e a PDF',
-        text: 'Herramienta y API gratuitas que convierten el XML de la factura brasileña en PDF del DANFE con enlace público. En línea en menos de 24 horas.',
+        text: 'Herramienta y API pública gratuitas que convierten el XML de la factura brasileña en PDF del DANFE con enlace público. MVP en línea en menos de 24 horas.',
         link: 'https://danfe-magic-maker.lovable.app/',
       },
       {
@@ -317,14 +421,13 @@ const es: HomeContent = {
     ],
   },
   education: {
-    title: 'Formación',
+    title: 'Formación y certificaciones',
     items: [
       { course: 'Posgrado en Inteligencia Artificial y Computacional', school: 'UFV', year: 'en curso' },
       { course: 'MBA en Inteligencia Artificial, Data Science y Big Data', school: 'PUC-RS', year: '2025' },
-      { course: 'Sistemas de Información', school: 'UFVJM', year: '2011' },
+      { course: 'Licenciatura en Sistemas de Información', school: 'UFVJM', year: '2011' },
     ],
-    certsLabel: 'Certificaciones',
-    certs: 'PMP, CAPM, SAFe 6 Agilist, CSPO, PSM I, Flight Levels e ISO 27001.',
+    certsTitle: 'Certificaciones',
   },
   quotes: {
     title: 'Quienes trabajaron conmigo',
@@ -335,7 +438,10 @@ const es: HomeContent = {
     ],
   },
   posts: { title: 'Blog', all: 'Ver todos los posts' },
-  contact: { title: 'Contacto', text: 'Para conversar sobre producto, IA o nuevas oportunidades.' },
+  contact: {
+    title: '¿Conversamos?',
+    text: 'Abierto a conversar sobre producto, IA y nuevos desafíos de liderazgo.',
+  },
 };
 
 export const home: Record<Lang, HomeContent> = { pt, en, es };
