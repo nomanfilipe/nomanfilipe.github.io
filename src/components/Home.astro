@@ -24,7 +24,12 @@ const rich = (text: string) =>
     .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
 // Nas entregas, o primeiro destaque (ex.: "**Agentes de IA:**") é o rótulo; os demais são números.
 const richWin = (text: string) => rich(text).replace(/^<strong>(.+?)<\/strong>/, '<b>$1</b>');
-const where = { pt: 'Bebedouro – SP, Brasil', en: 'Bebedouro, São Paulo, Brazil', es: 'Bebedouro, São Paulo, Brasil' }[t.lang];
+const initials = (n: string) =>
+  n
+    .split(' ')
+    .map((w) => w[0])
+    .slice(0, 2)
+    .join('');
 const icon = {
   download:
     '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>',
@@ -36,31 +41,38 @@ const icon = {
     '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>',
   mail: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>',
   chat: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1-4.2A8 8 0 1 1 20 12Z"/></svg>',
-  pin: '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>',
 };
 ---
 
 <Base t={t} title={t.meta.title} description={t.meta.description} isHome type="profile" alternates={homePath} jsonLd={homeGraph(t, t.lang)}>
   <section class="hero">
     <div class="hero-bg" aria-hidden="true"></div>
-    <div class="wrap hero-grid">
-      <div class="hero-main">
-        <h1>{site.name}</h1>
-        <p class="hero-role">{h.role}</p>
-        <p class="hero-pitch" set:html={rich(h.pitch)} />
-        <div class="hero-actions">
-          <a class="btn btn--primary" href={site.cv} download><Fragment set:html={icon.download} />{t.hero.cv}</a>
-          <a class="btn" href={site.linkedin} target="_blank" rel="me noopener"><Fragment set:html={icon.linkedin} />{h.cta.linkedin}</a>
-          <a class="link" href={cvPath[t.lang]}>{h.cta.resume}</a>
-        </div>
+    <div class="wrap">
+      <div class="hero-id">
+        <span class="avatar" aria-hidden="true">LF</span>
+        <p><strong>{site.name}</strong><span>{h.role}</span></p>
       </div>
-      <aside class="focus-card" aria-labelledby="focus-h">
-        <h2 id="focus-h">{h.focusTitle}</h2>
-        <ul class="chips">
-          {h.focus.map((f) => <li>{f}</li>)}
-        </ul>
-        <p class="focus-where"><Fragment set:html={icon.pin} />{where}</p>
-      </aside>
+      <h1>
+        {h.headline[0]} <span class="hero-accent">{h.headline[1]}</span>
+      </h1>
+      <p class="hero-pitch" set:html={rich(h.pitch)} />
+      <div class="hero-actions">
+        <a class="btn btn--primary btn--lg" href={site.cv} download><Fragment set:html={icon.download} />{t.hero.cv}</a>
+        <a class="btn btn--lg" href="#contato"><Fragment set:html={icon.chat} />{h.cta.talk}</a>
+        <a class="btn btn--lg" href={site.linkedin} target="_blank" rel="me noopener"><Fragment set:html={icon.linkedin} />{h.cta.linkedin}</a>
+        <a class="link" href={cvPath[t.lang]}>{h.cta.resume}</a>
+      </div>
+      <ul class="proof">
+        {
+          h.proof.map((p) => (
+            <li>
+              <strong>{p.value}</strong>
+              <span>{p.label}</span>
+              <em>{p.where}</em>
+            </li>
+          ))
+        }
+      </ul>
     </div>
   </section>
 
@@ -169,22 +181,27 @@ const icon = {
     <div class="wrap">
       <header class="section-head">
         <h2 id="depoimentos-h">{h.quotes.title}</h2>
+        <p>{h.quotes.intro}</p>
       </header>
       <ul class="quotes">
         {
-          h.quotes.items.map((q) => {
-            const p = people[q.key];
+          h.quotes.keys.map((k) => {
+            const p = people[k];
             return (
               <li class="quote-card">
+                <span class="quote-mark" aria-hidden="true">“</span>
                 <blockquote>
-                  <p>“{q.text}”</p>
+                  <p>{p.quote}</p>
                 </blockquote>
-                <p class="quote-by">
-                  <a href={testimonialLinks[q.key]} target="_blank" rel="noopener">
-                    {p.name}
-                  </a>
-                  <span>{p.role}</span>
-                </p>
+                <div class="quote-by">
+                  <span class="avatar avatar--sm" aria-hidden="true">{initials(p.name)}</span>
+                  <p>
+                    <a href={testimonialLinks[k]} target="_blank" rel="noopener">
+                      {p.name}
+                    </a>
+                    <span>{p.role}</span>
+                  </p>
+                </div>
               </li>
             );
           })

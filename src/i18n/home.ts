@@ -18,10 +18,12 @@ export type HomeCase = { key: 'voos' | 'danfe' | 'retiro'; title: string; text: 
 
 export type HomeContent = {
   role: string;
+  /** Frase principal da abertura; a segunda parte aparece em destaque. */
+  headline: [string, string];
   pitch: string;
-  cta: { linkedin: string; resume: string };
-  focusTitle: string;
-  focus: string[];
+  cta: { talk: string; linkedin: string; resume: string };
+  /** Os quatro maiores resultados, logo na abertura. */
+  proof: { value: string; label: string; where: string }[];
   nav: { journey: string; cases: string; blog: string; cv: string; contact: string };
   journey: { title: string; intro: string; winsLabel: string; items: Passage[] };
   cases: { title: string; intro: string; visit: string; items: HomeCase[] };
@@ -30,34 +32,28 @@ export type HomeContent = {
     items: { course: string; school: string; year: string }[];
     certsTitle: string;
   };
-  quotes: { title: string; items: { key: 'nayara' | 'marilia' | 'vinicius' | 'fernanda'; text: string }[] };
+  /** Depoimentos completos, na ordem em que aparecem (o texto vem de pt.ts, en.ts e es.ts). */
+  quotes: { title: string; intro: string; keys: ('nayara' | 'marilia' | 'vinicius' | 'fernanda')[] };
   posts: { title: string; all: string };
   contact: { title: string; text: string };
 };
 
 const pt: HomeContent = {
   role: 'AI Product Lead | Group Product Manager',
+  headline: ['Do zero a milhões de usuários e milhões em receita.', 'Agora, com agentes de IA.'],
   pitch:
-    'Product leader com 14+ anos em SaaS conversacional, fintech e e-commerce. Hoje lidero a frente de **agentes de IA** da Octadesk (LWSA), a parceria com a **Meta** e os **novos canais**. Já levei produtos do zero a **milhões de usuários** e a **milhões em receita**, montei áreas de produto de até **25 pessoas** e entrego resultado medido em conversão, receita e custo.',
-  cta: { linkedin: 'LinkedIn', resume: 'Currículo em texto' },
-  focusTitle: 'Especialidades',
-  focus: [
-    'Agentes de IA',
-    'LLMs e IA generativa',
-    'SaaS B2B',
-    'Meta e WhatsApp Business Platform',
-    'Novos canais (RCS, Telegram)',
-    'Pagamentos e crédito',
-    'Dados e CDP',
-    'Product Strategy e Discovery',
-    'OKRs e roadmap',
-    'Go-to-Market',
-    'Liderança de times de produto',
+    'Sou AI Product Lead e Group Product Manager, com 14+ anos em SaaS conversacional, fintech e e-commerce. Hoje lidero a frente de **agentes de IA** da Octadesk (LWSA), a parceria com a **Meta** e os **novos canais**. Monto e lidero times de produto de até **25 pessoas** e entrego resultado medido em conversão, receita e custo.',
+  cta: { talk: 'Vamos conversar', linkedin: 'LinkedIn', resume: 'Currículo em texto' },
+  proof: [
+    { value: '+30 p.p.', label: 'na resolução de conversas com agentes de IA', where: 'Octadesk' },
+    { value: '4 milhões', label: 'de usuários em um SuperApp criado do zero', where: 'Mais TODOS' },
+    { value: '7 dígitos', label: 'de faturamento em 2 anos, partindo do zero', where: 'Mais TODOS' },
+    { value: 'R$ 900 mil', label: 'por ano economizados com IA no catálogo', where: 'Loja do Mecânico' },
   ],
   nav: { journey: 'Trajetória', cases: 'Cases', blog: 'Blog', cv: 'Currículo', contact: 'Contato' },
   journey: {
-    title: 'Trajetória',
-    intro: 'Produtos digitais de alta complexidade em IA, fintech e varejo, do discovery ao resultado.',
+    title: 'Resultados por onde passei',
+    intro: 'Em cada empresa, produto no ar e resultado medido: conversão, receita, custo e escala.',
     winsLabel: 'Principais entregas',
     items: [
       {
@@ -121,7 +117,7 @@ const pt: HomeContent = {
   },
   cases: {
     title: 'AI Cases',
-    intro: 'Projetos próprios com IA, do problema ao produto no ar.',
+    intro: 'Projetos próprios com IA: da ideia ao produto no ar em dias.',
     visit: 'Ver projeto',
     items: [
       {
@@ -154,43 +150,33 @@ const pt: HomeContent = {
     certsTitle: 'Certificações',
   },
   quotes: {
-    title: 'Quem trabalhou comigo',
-    items: [
-      { key: 'fernanda', text: 'Sob sua gestão, ele estruturou a nossa área do zero, transformando processos em uma esteira ágil e de alta qualidade.' },
-      { key: 'marilia', text: 'Como líder, o Filipe tem uma capacidade única de desenvolver as pessoas.' },
-      { key: 'nayara', text: 'É capaz de traçar estratégias de longo prazo, assim como fazer entregas rápidas de resultado.' },
-    ],
+    title: 'Recomendações',
+    intro: 'Pessoas que trabalharam comigo, nas palavras delas.',
+    keys: ['vinicius', 'fernanda', 'nayara'],
   },
   posts: { title: 'Blog', all: 'Ver todos os posts' },
   contact: {
-    title: 'Vamos conversar?',
-    text: 'Aberto a conversas sobre produto, IA e novos desafios de liderança.',
+    title: 'Vamos construir o próximo resultado?',
+    text: 'Se você busca uma liderança de produto que coloca IA em produção e entrega receita, conversão e eficiência, vamos conversar.',
   },
 };
 
 const en: HomeContent = {
   role: 'AI Product Lead | Group Product Manager',
+  headline: ['From zero to millions of users and millions in revenue.', 'Now, with AI agents.'],
   pitch:
-    'Product leader with 14+ years in conversational SaaS, fintech and e-commerce. Today I lead **AI agents** at Octadesk (LWSA), the **Meta** partnership and **new channels**. I have taken products from zero to **millions of users** and **millions in revenue**, built product organizations of up to **25 people** and deliver results measured in conversion, revenue and cost.',
-  cta: { linkedin: 'LinkedIn', resume: 'Text resume' },
-  focusTitle: 'Focus areas',
-  focus: [
-    'AI agents',
-    'LLMs and generative AI',
-    'B2B SaaS',
-    'Meta and WhatsApp Business Platform',
-    'New channels (RCS, Telegram)',
-    'Payments and credit',
-    'Data and CDP',
-    'Product strategy and discovery',
-    'OKRs and roadmap',
-    'Go-to-market',
-    'Product team leadership',
+    'I am an AI Product Lead and Group Product Manager with 14+ years in conversational SaaS, fintech and e-commerce. Today I lead **AI agents** at Octadesk (LWSA), the **Meta** partnership and **new channels**. I build and lead product teams of up to **25 people** and deliver results measured in conversion, revenue and cost.',
+  cta: { talk: 'Let’s talk', linkedin: 'LinkedIn', resume: 'Text resume' },
+  proof: [
+    { value: '+30 p.p.', label: 'in conversation resolution with AI agents', where: 'Octadesk' },
+    { value: '4 million', label: 'users on a SuperApp built from scratch', where: 'Mais TODOS' },
+    { value: '7 digits', label: 'in revenue within 2 years, starting from zero', where: 'Mais TODOS' },
+    { value: 'R$ 900k', label: 'saved per year with AI in the product catalog', where: 'Loja do Mecânico' },
   ],
   nav: { journey: 'Experience', cases: 'Cases', blog: 'Blog', cv: 'Resume', contact: 'Contact' },
   journey: {
-    title: 'Experience',
-    intro: 'Complex digital products in AI, fintech and retail, from discovery to results.',
+    title: 'Track record',
+    intro: 'At every company, products in production and measured results: conversion, revenue, cost and scale.',
     winsLabel: 'Key results',
     items: [
       {
@@ -254,7 +240,7 @@ const en: HomeContent = {
   },
   cases: {
     title: 'AI Cases',
-    intro: 'Side projects with AI, from problem to product in production.',
+    intro: 'Side projects with AI: from idea to live product in days.',
     visit: 'See project',
     items: [
       {
@@ -287,43 +273,33 @@ const en: HomeContent = {
     certsTitle: 'Certifications',
   },
   quotes: {
-    title: 'What colleagues say',
-    items: [
-      { key: 'fernanda', text: 'Under his management, he built our area from scratch, transforming processes into an agile, high-quality pipeline.' },
-      { key: 'marilia', text: 'As a leader, Filipe has a unique ability to develop people.' },
-      { key: 'nayara', text: 'He is able to develop long-term strategies, as well as make quick deliveries of results.' },
-    ],
+    title: 'Recommendations',
+    intro: 'People who worked with me, in their own words.',
+    keys: ['vinicius', 'fernanda', 'nayara'],
   },
   posts: { title: 'Blog', all: 'See all posts' },
   contact: {
-    title: 'Let’s talk',
-    text: 'Open to conversations about product, AI and new leadership challenges.',
+    title: 'Let’s build your next result',
+    text: 'If you are looking for a product leader who puts AI into production and delivers revenue, conversion and efficiency, let’s talk.',
   },
 };
 
 const es: HomeContent = {
   role: 'AI Product Lead | Group Product Manager',
+  headline: ['De cero a millones de usuarios y millones en ingresos.', 'Ahora, con agentes de IA.'],
   pitch:
-    'Product leader con 14+ años en SaaS conversacional, fintech y e-commerce. Hoy lidero el frente de **agentes de IA** de Octadesk (LWSA), la alianza con **Meta** y los **nuevos canales**. Llevé productos de cero a **millones de usuarios** y **millones en ingresos**, armé áreas de producto de hasta **25 personas** y entrego resultados medidos en conversión, ingresos y costo.',
-  cta: { linkedin: 'LinkedIn', resume: 'CV en texto' },
-  focusTitle: 'Especialidades',
-  focus: [
-    'Agentes de IA',
-    'LLMs e IA generativa',
-    'SaaS B2B',
-    'Meta y WhatsApp Business Platform',
-    'Nuevos canales (RCS, Telegram)',
-    'Pagos y crédito',
-    'Datos y CDP',
-    'Product Strategy y Discovery',
-    'OKRs y roadmap',
-    'Go-to-Market',
-    'Liderazgo de equipos de producto',
+    'Soy AI Product Lead y Group Product Manager, con 14+ años en SaaS conversacional, fintech y e-commerce. Hoy lidero el frente de **agentes de IA** de Octadesk (LWSA), la alianza con **Meta** y los **nuevos canales**. Armo y lidero equipos de producto de hasta **25 personas** y entrego resultados medidos en conversión, ingresos y costo.',
+  cta: { talk: 'Conversemos', linkedin: 'LinkedIn', resume: 'CV en texto' },
+  proof: [
+    { value: '+30 p.p.', label: 'en la resolución de conversaciones con agentes de IA', where: 'Octadesk' },
+    { value: '4 millones', label: 'de usuarios en un SuperApp creado desde cero', where: 'Mais TODOS' },
+    { value: '7 dígitos', label: 'de facturación en 2 años, partiendo de cero', where: 'Mais TODOS' },
+    { value: 'R$ 900 mil', label: 'ahorrados por año con IA en el catálogo', where: 'Loja do Mecânico' },
   ],
   nav: { journey: 'Trayectoria', cases: 'Cases', blog: 'Blog', cv: 'CV', contact: 'Contacto' },
   journey: {
-    title: 'Trayectoria',
-    intro: 'Productos digitales de alta complejidad en IA, fintech y retail, del discovery al resultado.',
+    title: 'Resultados en cada empresa',
+    intro: 'En cada empresa, productos en producción y resultados medidos: conversión, ingresos, costo y escala.',
     winsLabel: 'Principales entregas',
     items: [
       {
@@ -387,7 +363,7 @@ const es: HomeContent = {
   },
   cases: {
     title: 'AI Cases',
-    intro: 'Proyectos propios con IA, del problema al producto en producción.',
+    intro: 'Proyectos propios con IA: de la idea al producto en línea en días.',
     visit: 'Ver proyecto',
     items: [
       {
@@ -420,17 +396,14 @@ const es: HomeContent = {
     certsTitle: 'Certificaciones',
   },
   quotes: {
-    title: 'Quienes trabajaron conmigo',
-    items: [
-      { key: 'fernanda', text: 'Bajo su gestión, estructuró nuestra área desde cero, transformando procesos en un flujo ágil y de alta calidad.' },
-      { key: 'marilia', text: 'Como líder, Filipe tiene una capacidad única de desarrollar personas.' },
-      { key: 'nayara', text: 'Es capaz de trazar estrategias a largo plazo, así como hacer entregas rápidas de resultados.' },
-    ],
+    title: 'Recomendaciones',
+    intro: 'Personas que trabajaron conmigo, en sus propias palabras.',
+    keys: ['vinicius', 'fernanda', 'nayara'],
   },
   posts: { title: 'Blog', all: 'Ver todos los posts' },
   contact: {
-    title: '¿Conversamos?',
-    text: 'Abierto a conversar sobre producto, IA y nuevos desafíos de liderazgo.',
+    title: '¿Construimos el próximo resultado?',
+    text: 'Si buscas un liderazgo de producto que pone la IA en producción y entrega ingresos, conversión y eficiencia, conversemos.',
   },
 };
 
