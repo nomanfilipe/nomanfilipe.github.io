@@ -56,7 +56,6 @@ export function person(t: Content) {
 }
 
 export function homeGraph(t: Content, lang: Lang) {
-  const x = extra[lang];
   const url = new URL(homePath[lang], site.url).href;
   return {
     '@context': 'https://schema.org',
@@ -81,16 +80,6 @@ export function homeGraph(t: Content, lang: Lang) {
         dateModified: new Date().toISOString(),
       },
       person(t),
-      {
-        '@type': 'FAQPage',
-        '@id': `${url}#faq`,
-        inLanguage: htmlLang[lang],
-        mainEntity: x.faq.items.map((f) => ({
-          '@type': 'Question',
-          name: f.q,
-          acceptedAnswer: { '@type': 'Answer', text: f.a },
-        })),
-      },
     ],
   };
 }
