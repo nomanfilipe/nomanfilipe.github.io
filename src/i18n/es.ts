@@ -5,7 +5,7 @@ const es: Content = {
   meta: {
     title: 'Luiz Filipe Noman | AI Product Lead y Group Product Manager | Agentes de IA, SaaS y Datos',
     description:
-      'AI Product Lead con 14+ años en SaaS conversacional, fintech y retail. Lidera WOZ, el motor de agentes de IA de Octadesk. Experiencia, AI cases, CV y blog.',
+      'AI Product Lead con 14+ años en SaaS conversacional, fintech y e-commerce. Lidera agentes de IA, la alianza con Meta y los nuevos canales en Octadesk (LWSA). Trayectoria, resultados y CV.',
   },
   nav: {
     experience: 'Experiencia',
@@ -57,7 +57,7 @@ const es: Content = {
         period: 'Ene/2026 – Actual',
         paragraphs: [
           'Trabajo en la intersección entre IA agéntica y SaaS conversacional de alto volumen, buscando soluciones que equilibren experiencia del cliente, costo operativo e ingresos.',
-          'En Octadesk (LWSA), BSP oficial de Meta, lidero el dominio Cross: WOZ (motor de agentes de IA), la línea de integraciones y automatizaciones, nuevos canales y datos (CDP interno).',
+          'En Octadesk (LWSA), BSP oficial de Meta, lidero el dominio Cross: el frente de agentes de IA (WOZ, motor de agentes de IA generativa), el frente Meta y los proyectos de los programas de incentivos de Meta, los nuevos canales (RCS y Telegram), las integraciones y automatizaciones y los datos (CDP interno).',
         ],
         groups: [
           {
