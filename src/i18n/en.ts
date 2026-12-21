@@ -93,8 +93,9 @@ const en: Content = {
             title: 'Main deliveries and results',
             items: [
               'Development of conversational AI with NLP and Generative AI that increased conversion by 5 p.p. (PDP → Add to Cart).',
-              'Led the refactoring of the e-commerce payment flow that resulted in +5 p.p. in credit card payments.',
-              'Implementation of an abandoned cart strategy via WhatsApp with 5 p.p. conversion.',
+              'Led the refactoring of the e-commerce payment flow, which resulted in +5 p.p. in credit card payments and R$ 1.2 million less in chargebacks (2024 → 2025).',
+              'Implementation of an abandoned cart strategy via WhatsApp, with 5 p.p. conversion and +400% revenue.',
+              'Martech: led the company’s cross-channel data unification project, cutting marketing costs by 10%.',
               "Development of a proprietary credit engine that increased the company's B2B sales by 30%.",
               'Development of a proprietary product datasheet with AI for classification, data extraction and standardization, reducing cost by 900k/year versus a third-party solution and reducing product registration process time by 28%.',
               'Implementation of product reviews with AI-generated photos, videos and summaries that generated a 316% increase in reviews/month.',
@@ -240,7 +241,7 @@ const en: Content = {
       {
         course: 'Postgraduate in Artificial and Computational Intelligence',
         school: 'Federal University of Viçosa (UFV)',
-        period: 'Sep/2025 – Sep/2026',
+        period: 'Aug/2025 – Present',
         status: 'In progress',
       },
       {
@@ -271,7 +272,7 @@ const en: Content = {
     languagesTitle: 'Languages',
     languages: [
       { name: 'Portuguese', level: 'Native' },
-      { name: 'English', level: 'Intermediate (B1 → B2)' },
+      { name: 'English', level: 'Upper intermediate (fluent technical reading)' },
       { name: 'Spanish', level: 'Intermediate' },
     ],
   },
