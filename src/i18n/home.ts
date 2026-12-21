@@ -12,7 +12,6 @@ export type Passage = {
   role: string;
   text: string;
   wins?: string[];
-  tags: string[];
 };
 
 export type HomeCase = { key: 'voos' | 'danfe' | 'retiro'; title: string; text: string; link?: string };
@@ -76,7 +75,6 @@ const pt: HomeContent = {
           '**Plataforma de IA:** Assistente de IA que cria e otimiza agentes com integrações HTTP; BYOK, multi-LLM e roteamento de modelos por complexidade; governança de IA com métricas de qualidade, observabilidade e LGPD.',
           '**Dados:** CDP (Customer Data Platform) interno, com motor de score e segmentação de clientes.',
         ],
-        tags: ['Agentes de IA', 'LLM', 'Tool calling', 'RAG', 'Meta', 'WhatsApp Business', 'RCS', 'CDP', 'GTM'],
       },
       {
         company: 'Loja do Mecânico',
@@ -94,7 +92,6 @@ const pt: HomeContent = {
           '**CRM e Martech:** carrinho abandonado via WhatsApp com **+400%** de receita e unificação de dados cross-channel com **−10%** nos custos de marketing.',
           '**UGC com IA:** avaliações com fotos, vídeos e resumos gerados por IA: **+316%** de avaliações por mês.',
         ],
-        tags: ['E-commerce', 'Omnichannel', 'IA generativa', 'Pagamentos', 'Antifraude', 'Crédito', 'Martech', 'OKRs'],
       },
       {
         company: 'Mais TODOS (Grupo Cartão de TODOS)',
@@ -110,7 +107,6 @@ const pt: HomeContent = {
           '**Pagamentos:** todo o ecossistema, com gateway certificado PCI-DSS, motor de recorrência que transaciona **10 dígitos por ano** e cashback closed loop com private label, POS e parceiros como Raia Drogasil, Ultragaz e TIM.',
           '**Crédito e banking:** motor de crédito B2C para procedimentos médicos e odontológicos (**~R$ 10 milhões por ano**) e contas digitais PF e PJ via BaaS.',
         ],
-        tags: ['0 a 1', 'SuperApp', 'Fintech', 'Healthtech', 'Gateway', 'PCI-DSS', 'Cashback', 'BaaS', 'Liderança'],
       },
       {
         company: 'Genialsoft',
@@ -120,7 +116,6 @@ const pt: HomeContent = {
         place: 'Belo Horizonte – MG',
         role: 'Gerente de Projetos de Tecnologia',
         text: 'Gestão de projetos de software de ponta a ponta (escopo, cronograma, orçamento, riscos e qualidade) para indústria, alimentos, gás, segurança e saúde, com clientes como PifPaf, Promed e Gasox. Módulos sob medida, otimização de fluxos e homologação das entregas com o cliente.',
-        tags: ['Gestão de projetos', 'B2B', 'CRM', 'Portais B2B2C'],
       },
     ],
   },
@@ -213,7 +208,6 @@ const en: HomeContent = {
           '**AI platform:** an AI Assistant that builds and tunes agents with HTTP integrations; BYOK, multi-LLM and model routing by complexity; AI governance with quality metrics, observability and LGPD compliance.',
           '**Data:** internal CDP (Customer Data Platform) with a scoring and customer segmentation engine.',
         ],
-        tags: ['AI agents', 'LLM', 'Tool calling', 'RAG', 'Meta', 'WhatsApp Business', 'RCS', 'CDP', 'GTM'],
       },
       {
         company: 'Loja do Mecânico',
@@ -231,7 +225,6 @@ const en: HomeContent = {
           '**CRM and martech:** abandoned cart recovery via WhatsApp with **+400%** revenue, and cross-channel data unification that cut marketing costs by **10%**.',
           '**AI-powered UGC:** reviews with photos, videos and AI-generated summaries: **+316%** reviews per month.',
         ],
-        tags: ['E-commerce', 'Omnichannel', 'Generative AI', 'Payments', 'Anti-fraud', 'Credit', 'Martech', 'OKRs'],
       },
       {
         company: 'Mais TODOS (Cartão de TODOS Group)',
@@ -247,7 +240,6 @@ const en: HomeContent = {
           '**Payments:** the whole ecosystem, with a PCI-DSS certified gateway, a recurring billing engine processing **10 digits a year** and closed-loop cashback with private label, POS and partners such as Raia Drogasil, Ultragaz and TIM.',
           '**Credit and banking:** a B2C credit engine for medical and dental procedures (**~R$ 10 million a year**) and personal and business digital accounts via BaaS.',
         ],
-        tags: ['0 to 1', 'SuperApp', 'Fintech', 'Healthtech', 'Gateway', 'PCI-DSS', 'Cashback', 'BaaS', 'Leadership'],
       },
       {
         company: 'Genialsoft',
@@ -257,7 +249,6 @@ const en: HomeContent = {
         place: 'Belo Horizonte, Brazil',
         role: 'Technology Project Manager',
         text: 'End-to-end software project management (scope, schedule, budget, risk and quality) for industry, food, gas, security and healthcare, for clients such as PifPaf, Promed and Gasox. Custom modules, workflow optimization and acceptance testing with clients.',
-        tags: ['Project management', 'B2B', 'CRM', 'B2B2C portals'],
       },
     ],
   },
@@ -350,7 +341,6 @@ const es: HomeContent = {
           '**Plataforma de IA:** Asistente de IA que crea y optimiza agentes con integraciones HTTP; BYOK, multi-LLM y enrutamiento de modelos por complejidad; gobernanza de IA con métricas de calidad, observabilidad y LGPD.',
           '**Datos:** CDP (Customer Data Platform) interno, con motor de score y segmentación de clientes.',
         ],
-        tags: ['Agentes de IA', 'LLM', 'Tool calling', 'RAG', 'Meta', 'WhatsApp Business', 'RCS', 'CDP', 'GTM'],
       },
       {
         company: 'Loja do Mecânico',
@@ -368,7 +358,6 @@ const es: HomeContent = {
           '**CRM y Martech:** carrito abandonado vía WhatsApp con **+400%** de ingresos y unificación de datos cross-channel con **−10%** en costos de marketing.',
           '**UGC con IA:** reseñas con fotos, videos y resúmenes generados por IA: **+316%** de reseñas por mes.',
         ],
-        tags: ['E-commerce', 'Omnicanal', 'IA generativa', 'Pagos', 'Antifraude', 'Crédito', 'Martech', 'OKRs'],
       },
       {
         company: 'Mais TODOS (Grupo Cartão de TODOS)',
@@ -384,7 +373,6 @@ const es: HomeContent = {
           '**Pagos:** todo el ecosistema, con gateway certificado PCI-DSS, motor de recurrencia que transacciona **10 dígitos por año** y cashback closed loop con private label, POS y socios como Raia Drogasil, Ultragaz y TIM.',
           '**Crédito y banca:** motor de crédito B2C para procedimientos médicos y odontológicos (**~R$ 10 millones por año**) y cuentas digitales para personas y empresas vía BaaS.',
         ],
-        tags: ['0 a 1', 'SuperApp', 'Fintech', 'Healthtech', 'Gateway', 'PCI-DSS', 'Cashback', 'BaaS', 'Liderazgo'],
       },
       {
         company: 'Genialsoft',
@@ -394,7 +382,6 @@ const es: HomeContent = {
         place: 'Belo Horizonte, Brasil',
         role: 'Gerente de Proyectos de Tecnología',
         text: 'Gestión de proyectos de software de punta a punta (alcance, cronograma, presupuesto, riesgos y calidad) para industria, alimentos, gas, seguridad y salud, con clientes como PifPaf, Promed y Gasox. Módulos a medida, optimización de flujos y homologación de entregas con el cliente.',
-        tags: ['Gestión de proyectos', 'B2B', 'CRM', 'Portales B2B2C'],
       },
     ],
   },
