@@ -285,22 +285,23 @@ const en: Content = {
     visit: 'Visit site',
     items: [
       {
-        key: 'compras',
-        title: 'Inteligência de Compras e Precificação',
-        alt: 'Cover of the purchasing and pricing intelligence case',
+        key: 'voos',
+        title: 'Flight monitor from Ribeirão Preto',
+        alt: 'Dashboard of the flight monitor from Ribeirão Preto',
         summary:
-          'Purchasing and pricing intelligence platform, agnostic to ERP, distributor and marketplace. AI reads sales and inventory history, forecasts demand, runs supplier quoting and also benchmarks prices against competitor websites and Google Shopping — more margin, fewer stockouts and decisions in minutes, not days.',
+          'A dashboard that tracks, 3 times a day, fares from Ribeirão Preto (RAO) to 28 destinations in Brazil, with a calendar for planned trip dates and price drop alerts.',
+        link: 'https://voos.filipenoman.com.br/',
         challenge:
-          'Buying well is what defines retail margin. Today the decision is manual and gut-driven: spreadsheets, dozens of distributor catalogs, WhatsApp with reps and zero visibility into competitor pricing. The result is capital stuck in the wrong products, stockouts on best sellers and prices misaligned with the market.',
-        solution: 'AI system that plugs into any ERP or data source and covers the operation end to end:',
-        solutionItems: [
-          'Demand forecasting per SKU (ABC curve, seasonality, turnover and stock coverage)',
-          'Automatic suggestion of the ideal order: what to buy, how much and from which supplier',
-          'Automated quoting and distributor catalog comparison, with best unit cost considering payment terms, freight and volume',
-          'Selling price benchmarking against competitor websites and Google Shopping, with price suggestions to protect margin and competitiveness',
-          'Alerts for stockouts, overstock and products near expiration',
+          'Finding cheap fares from a regional airport means searching Google Flights destination by destination and date by date every day, with no history to tell whether a price is good.',
+        solution:
+          'A Python collector that uses Google Flights Explore, stores price history by destination and date, and publishes a dashboard with the lowest fare per destination in 7, 15 and 30 day windows, calendars for the trip dates in focus and alerts when prices drop.',
+        results: [
+          'From zero to live in one day, built with AI assistance',
+          '28 destinations and the next 30 days checked 3 times a day',
+          'Runs for free on GitHub Actions and GitHub Pages, no server',
+          'Dashboard on my own domain: voos.filipenoman.com.br',
         ],
-        tags: ['Supply Chain', 'Automation', 'Demand Forecasting'],
+        tags: ['Python', 'GitHub Actions', 'GitHub Pages', 'Google Flights', 'Automation', 'Data'],
       },
       {
         key: 'danfe',

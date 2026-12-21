@@ -68,7 +68,7 @@ export const testimonialLinks = {
 };
 
 export const caseImages = {
-  compras: { src: '/cases/compras.webp', width: 1280, height: 960 },
+  voos: { src: '/cases/voos.svg', width: 960, height: 600 },
   danfe: { src: '/cases/danfe.webp', width: 1024, height: 1280 },
   retiro: { src: '/cases/retiro.webp', width: 1080, height: 1350 },
 };

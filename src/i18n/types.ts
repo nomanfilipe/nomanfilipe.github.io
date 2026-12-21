@@ -15,7 +15,7 @@ export type Experience = {
 };
 
 export type Case = {
-  key: 'compras' | 'danfe' | 'retiro';
+  key: 'voos' | 'danfe' | 'retiro';
   title: string;
   alt: string;
   summary: string;

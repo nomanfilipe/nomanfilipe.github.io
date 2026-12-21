@@ -285,22 +285,23 @@ const pt: Content = {
     visit: 'Acessar site',
     items: [
       {
-        key: 'compras',
-        title: 'Inteligência de Compras e Precificação',
-        alt: 'Capa do case Inteligência de Compras e Precificação',
+        key: 'voos',
+        title: 'Monitor de voos saindo de Ribeirão Preto',
+        alt: 'Painel do monitor de voos saindo de Ribeirão Preto',
         summary:
-          'Plataforma de inteligência de compras e precificação, agnóstica a ERP, distribuidor e marketplace. A IA lê o histórico de vendas e estoque, prevê a demanda, dispara a cotação para os fornecedores e ainda compara preços com os sites dos concorrentes e o Google Shopping — mais margem, menos ruptura e decisão em minutos, não em dias.',
+          'Painel que acompanha, 3 vezes por dia, os preços das passagens saindo de Ribeirão Preto (RAO) para 28 destinos no Brasil, com calendário dos períodos de viagem e avisos de queda de preço.',
+        link: 'https://voos.filipenoman.com.br/',
         challenge:
-          'Comprar bem é o que define a margem do varejo. Hoje a decisão é manual e no feeling: planilhas, dezenas de catálogos de distribuidores, WhatsApp com representantes e nenhuma visão de quanto o concorrente está cobrando. O resultado é capital parado em produto errado, ruptura no que mais vende e preço desalinhado com o mercado.',
-        solution: 'Sistema com IA que se conecta a qualquer ERP ou fonte de dados e cobre a operação de ponta a ponta:',
-        solutionItems: [
-          'Previsão de demanda por produto (curva ABC, sazonalidade, giro e cobertura de estoque)',
-          'Sugestão automática do pedido ideal: o que comprar, quanto e de qual fornecedor',
-          'Cotação automatizada e comparação de catálogos de distribuidores, com melhor custo por unidade considerando prazo, frete e escala',
-          'Comparativo de preços de venda com sites dos concorrentes e Google Shopping, com sugestão de preço para proteger margem e competitividade',
-          'Alertas de ruptura, excesso de estoque e produtos próximos da validade',
+          'Achar passagem barata saindo de um aeroporto regional exige pesquisar destino por destino e data por data no Google Voos, todos os dias, sem histórico para saber se o preço está bom.',
+        solution:
+          'Coletor em Python que usa a busca Explorar do Google Voos, guarda o histórico de preços por destino e data e publica um painel com o menor preço de cada destino nas janelas de 7, 15 e 30 dias, calendários dos períodos em foco e avisos quando o preço cai.',
+        results: [
+          'Do zero ao ar em um dia, construído com apoio de IA',
+          '28 destinos e os próximos 30 dias conferidos 3 vezes por dia',
+          'Roda de graça no GitHub Actions e no GitHub Pages, sem servidor',
+          'Painel no próprio domínio: voos.filipenoman.com.br',
         ],
-        tags: ['Supply Chain', 'Automação', 'Previsão de Demanda'],
+        tags: ['Python', 'GitHub Actions', 'GitHub Pages', 'Google Voos', 'Automação', 'Dados'],
       },
       {
         key: 'danfe',
