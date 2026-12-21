@@ -1,9 +1,9 @@
 ---
-import '@fontsource-variable/newsreader';
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import t from '../../i18n/pt';
 import { site } from '../../i18n/shared';
+import { personId } from '../../lib/schema';
 import { getPosts, formatDate, readingTime, tagSlug, type Post } from '../../lib/posts';
 
 export async function getStaticPaths() {
@@ -27,7 +27,7 @@ const jsonLd = {
   description: post.data.description,
   datePublished: post.data.date.toISOString(),
   dateModified: (post.data.updated ?? post.data.date).toISOString(),
-  author: { '@type': 'Person', name: site.name, url: site.url, sameAs: [site.linkedin] },
+  author: { '@type': 'Person', '@id': personId, name: site.name, url: site.url, sameAs: [site.linkedin] },
   image: new URL(og, site.url).href,
   mainEntityOfPage: url,
   inLanguage: 'pt-BR',
@@ -79,7 +79,7 @@ const jsonLd = {
       <Content />
     </div>
 
-    <aside class="share" aria-label="Compartilhar">
+    <aside class="share card" aria-label="Compartilhar">
       <p>Gostou? Compartilhe ou continue a conversa no LinkedIn.</p>
       <div class="share-actions">
         <a class="btn btn--primary" href={linkedinShare} target="_blank" rel="noopener">Compartilhar no LinkedIn</a>

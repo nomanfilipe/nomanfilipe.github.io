@@ -3,9 +3,9 @@ import type { Content } from './types';
 const es: Content = {
   lang: 'es',
   meta: {
-    title: 'Luiz Filipe Noman | AI Product Lead | Group Product Manager',
+    title: 'Luiz Filipe Noman | AI Product Lead y Group Product Manager | Agentes de IA, SaaS y Datos',
     description:
-      'Product lead en IA y SaaS conversacional. Conecto visión, cliente y ejecución para entregar resultados. Portafolio, AI cases y blog.',
+      'AI Product Lead con 14+ años en SaaS conversacional, fintech y retail. Lidera WOZ, el motor de agentes de IA de Octadesk. Experiencia, AI cases, CV y blog.',
   },
   nav: {
     experience: 'Experiencia',
@@ -53,14 +53,35 @@ const es: Content = {
       {
         role: 'Product Lead',
         company: 'Octadesk',
-        location: 'São Paulo – SP',
+        location: 'São Paulo – SP (híbrido)',
         period: 'Ene/2026 – Actual',
         paragraphs: [
           'Trabajo en la intersección entre IA agéntica y SaaS conversacional de alto volumen, buscando soluciones que equilibren experiencia del cliente, costo operativo e ingresos.',
-          'En Octadesk (LWSA), BSP oficial de Meta, lidero el dominio Cross con WOZ (motor de IA), la línea de agentes, integraciones y automatizaciones, y datos (CDP interno).',
-          'Destacado: lideré la concepción y el lanzamiento de WOZ 4, la nueva generación del motor de agentes de IA: +30 p.p. en la tasa de resolución de conversaciones y una reducción del 30% en el costo mensual del producto.',
+          'En Octadesk (LWSA), BSP oficial de Meta, lidero el dominio Cross: WOZ (motor de agentes de IA), la línea de integraciones y automatizaciones, nuevos canales y datos (CDP interno).',
         ],
-        tags: ['AI/ML', 'Data Strategy', 'Product Leadership', 'SaaS', 'Agent', 'Copilot', 'Automation'],
+        groups: [
+          {
+            title: 'Principales entregas y resultados',
+            items: [
+              'Concepción y liderazgo de WOZ 4, la nueva generación del motor de agentes de IA: reemplacé un pipeline de micro-prompts encadenados (clasificador de intención → recolección → búsqueda → respuesta) por una arquitectura de prompt único con tool-calling nativo (búsqueda semántica en base de conocimiento, recolección de datos, ejecución de tareas automatizadas, transferencia y cierre) y memoria de sesión stateful. Resultado: +30 p.p. en la resolución de conversaciones y reducción del 30% en el costo mensual del producto.',
+              'Asistente de IA: un chat interno que actúa como arquitecto de soluciones conversacional, creando y optimizando agentes de IA con integraciones HTTP.',
+              'BYOK, multi-LLM y enrutamiento de LLMs por complejidad.',
+              'WhatsApp Payments e integración de pagos en otros canales, como Telegram, RCS e Instagram.',
+              'API de orquestación de conversaciones + Meta Business Agent.',
+              'CDP (Customer Data Platform) interno a nivel de compañía, con motor de score y segmentación.',
+              'Integración de nuevos canales: RCS y Telegram (envíos masivos y conversacional).',
+            ],
+          },
+          {
+            title: 'Responsabilidades',
+            items: [
+              'Liderazgo del dominio Cross en la vertical de Inteligencia Artificial: integraciones y automatizaciones, nuevos canales y Meta.',
+              'Liderazgo de equipo multidisciplinario, GTM e interfaz directa con Ingeniería de Plataforma, Customer Success, Ventas, Marketing, Soporte y C-Level.',
+              'Gobernanza y performance de IA, con definición de métricas de calidad de respuesta, observabilidad del pipeline y política de datos (LGPD).',
+            ],
+          },
+        ],
+        tags: ['AI/ML', 'Agentes de IA', 'LLM', 'Tool calling', 'SaaS', 'Copilot', 'Automatización', 'CDP', 'WhatsApp'],
       },
       {
         role: 'Group Product Manager',

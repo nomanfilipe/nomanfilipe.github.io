@@ -6,17 +6,18 @@ import { createRequire } from 'node:module';
 import { dirname, join } from 'node:path';
 
 const require = createRequire(import.meta.url);
-const fontDir = join(dirname(require.resolve('@fontsource/schibsted-grotesk/package.json')), 'files');
-const font = (w: number) => readFileSync(join(fontDir, `schibsted-grotesk-latin-${w}-normal.woff`));
+const fontDir = join(dirname(require.resolve('@fontsource/inter/package.json')), 'files');
+const font = (w: number) => readFileSync(join(fontDir, `inter-latin-${w}-normal.woff`));
 const fonts = [
   { name: 'Schibsted', data: font(400), weight: 400 as const, style: 'normal' as const },
-  { name: 'Schibsted', data: font(700), weight: 700 as const, style: 'normal' as const },
-  { name: 'Schibsted', data: font(800), weight: 800 as const, style: 'normal' as const },
+  { name: 'Schibsted', data: font(600), weight: 600 as const, style: 'normal' as const },
+  { name: 'Schibsted', data: font(500), weight: 500 as const, style: 'normal' as const },
 ];
 
-const INK = '#0F1B2D';
-const BLUE = '#3FA2F5';
-const MUTED = '#9FB0C6';
+const INK = '#08090A';
+const BLUE = '#7B9CFF';
+const FLARE = '#F7F8F8';
+const MUTED = '#8A8F98';
 
 type El = { type: string; props: Record<string, unknown> };
 const h = (type: string, style: Record<string, unknown>, children?: unknown): El => ({
@@ -46,14 +47,14 @@ export async function ogImage(opts: { title: string; kicker: string; footer?: st
         h('div', { display: 'flex', fontSize: 28, color: MUTED, fontWeight: 400 }, opts.kicker),
       ]),
       h('div', { display: 'flex', flexGrow: 1, alignItems: 'center', width: '100%' }, [
-        h('div', { display: 'flex', width: 1000, fontSize: size, fontWeight: 800, lineHeight: 1.06, letterSpacing: '-0.03em' }, opts.title),
+        h('div', { display: 'flex', width: 1000, fontSize: size, fontWeight: 600, lineHeight: 1.05, letterSpacing: '-0.04em', color: '#F7F8F8' }, opts.title),
       ]),
       h('div', { display: 'flex', width: '100%', justifyContent: 'space-between', alignItems: 'flex-end', fontSize: 26 }, [
         h('div', { display: 'flex', flexDirection: 'column' }, [
-          h('div', { display: 'flex', fontWeight: 700 }, 'Luiz Filipe Noman'),
+          h('div', { display: 'flex', fontWeight: 600 }, 'Luiz Filipe Noman'),
           h('div', { display: 'flex', color: MUTED, marginTop: 4 }, opts.footer ?? 'AI Product Lead | Group Product Manager'),
         ]),
-        h('div', { display: 'flex', color: BLUE, fontWeight: 700 }, 'filipenoman.com.br'),
+        h('div', { display: 'flex', color: FLARE, fontWeight: 600 }, 'filipenoman.com.br'),
       ]),
     ],
   );
