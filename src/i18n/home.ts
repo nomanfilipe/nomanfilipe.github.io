@@ -18,12 +18,8 @@ export type HomeCase = { key: 'voos' | 'danfe' | 'retiro'; title: string; text: 
 
 export type HomeContent = {
   role: string;
-  /** Frase principal da abertura; a segunda parte aparece em destaque. */
-  headline: [string, string];
   pitch: string;
   cta: { talk: string; linkedin: string; resume: string };
-  /** Os quatro maiores resultados, logo na abertura. */
-  proof: { value: string; label: string; where: string }[];
   nav: { journey: string; cases: string; blog: string; cv: string; contact: string };
   journey: { title: string; intro: string; winsLabel: string; items: Passage[] };
   cases: { title: string; intro: string; visit: string; items: HomeCase[] };
@@ -40,16 +36,9 @@ export type HomeContent = {
 
 const pt: HomeContent = {
   role: 'AI Product Lead | Group Product Manager',
-  headline: ['Do zero a milhões de usuários e milhões em receita.', 'Agora, com agentes de IA.'],
   pitch:
     'Sou AI Product Lead e Group Product Manager, com 14+ anos em SaaS conversacional, fintech e e-commerce. Hoje lidero a frente de **agentes de IA** da Octadesk (LWSA), a parceria com a **Meta** e os **novos canais**. Monto e lidero times de produto de até **25 pessoas** e entrego resultado medido em conversão, receita e custo.',
   cta: { talk: 'Vamos conversar', linkedin: 'LinkedIn', resume: 'Currículo em texto' },
-  proof: [
-    { value: '+30 p.p.', label: 'na resolução de conversas com agentes de IA', where: 'Octadesk' },
-    { value: '4 milhões', label: 'de usuários em um SuperApp criado do zero', where: 'Mais TODOS' },
-    { value: '7 dígitos', label: 'de faturamento em 2 anos, partindo do zero', where: 'Mais TODOS' },
-    { value: 'R$ 900 mil', label: 'por ano economizados com IA no catálogo', where: 'Loja do Mecânico' },
-  ],
   nav: { journey: 'Trajetória', cases: 'Cases', blog: 'Blog', cv: 'Currículo', contact: 'Contato' },
   journey: {
     title: 'Resultados por onde passei',
@@ -163,16 +152,9 @@ const pt: HomeContent = {
 
 const en: HomeContent = {
   role: 'AI Product Lead | Group Product Manager',
-  headline: ['From zero to millions of users and millions in revenue.', 'Now, with AI agents.'],
   pitch:
     'I am an AI Product Lead and Group Product Manager with 14+ years in conversational SaaS, fintech and e-commerce. Today I lead **AI agents** at Octadesk (LWSA), the **Meta** partnership and **new channels**. I build and lead product teams of up to **25 people** and deliver results measured in conversion, revenue and cost.',
   cta: { talk: 'Let’s talk', linkedin: 'LinkedIn', resume: 'Text resume' },
-  proof: [
-    { value: '+30 p.p.', label: 'in conversation resolution with AI agents', where: 'Octadesk' },
-    { value: '4 million', label: 'users on a SuperApp built from scratch', where: 'Mais TODOS' },
-    { value: '7 digits', label: 'in revenue within 2 years, starting from zero', where: 'Mais TODOS' },
-    { value: 'R$ 900k', label: 'saved per year with AI in the product catalog', where: 'Loja do Mecânico' },
-  ],
   nav: { journey: 'Experience', cases: 'Cases', blog: 'Blog', cv: 'Resume', contact: 'Contact' },
   journey: {
     title: 'Track record',
@@ -286,16 +268,9 @@ const en: HomeContent = {
 
 const es: HomeContent = {
   role: 'AI Product Lead | Group Product Manager',
-  headline: ['De cero a millones de usuarios y millones en ingresos.', 'Ahora, con agentes de IA.'],
   pitch:
     'Soy AI Product Lead y Group Product Manager, con 14+ años en SaaS conversacional, fintech y e-commerce. Hoy lidero el frente de **agentes de IA** de Octadesk (LWSA), la alianza con **Meta** y los **nuevos canales**. Armo y lidero equipos de producto de hasta **25 personas** y entrego resultados medidos en conversión, ingresos y costo.',
   cta: { talk: 'Conversemos', linkedin: 'LinkedIn', resume: 'CV en texto' },
-  proof: [
-    { value: '+30 p.p.', label: 'en la resolución de conversaciones con agentes de IA', where: 'Octadesk' },
-    { value: '4 millones', label: 'de usuarios en un SuperApp creado desde cero', where: 'Mais TODOS' },
-    { value: '7 dígitos', label: 'de facturación en 2 años, partiendo de cero', where: 'Mais TODOS' },
-    { value: 'R$ 900 mil', label: 'ahorrados por año con IA en el catálogo', where: 'Loja do Mecânico' },
-  ],
   nav: { journey: 'Trayectoria', cases: 'Cases', blog: 'Blog', cv: 'CV', contact: 'Contacto' },
   journey: {
     title: 'Resultados en cada empresa',
