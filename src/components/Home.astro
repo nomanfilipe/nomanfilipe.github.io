@@ -48,13 +48,8 @@ const icon = {
   <section class="hero">
     <div class="hero-bg" aria-hidden="true"></div>
     <div class="wrap">
-      <div class="hero-id">
-        <span class="avatar" aria-hidden="true">LF</span>
-        <p><strong>{site.name}</strong><span>{h.role}</span></p>
-      </div>
-      <h1>
-        {h.headline[0]} <span class="hero-accent">{h.headline[1]}</span>
-      </h1>
+      <h1>{site.name}</h1>
+      <p class="hero-role">{h.role}</p>
       <p class="hero-pitch" set:html={rich(h.pitch)} />
       <div class="hero-actions">
         <a class="btn btn--primary btn--lg" href={site.cv} download><Fragment set:html={icon.download} />{t.hero.cv}</a>
@@ -62,17 +57,6 @@ const icon = {
         <a class="btn btn--lg" href={site.linkedin} target="_blank" rel="me noopener"><Fragment set:html={icon.linkedin} />{h.cta.linkedin}</a>
         <a class="link" href={cvPath[t.lang]}>{h.cta.resume}</a>
       </div>
-      <ul class="proof">
-        {
-          h.proof.map((p) => (
-            <li>
-              <strong>{p.value}</strong>
-              <span>{p.label}</span>
-              <em>{p.where}</em>
-            </li>
-          ))
-        }
-      </ul>
     </div>
   </section>
 
