@@ -1,0 +1,114 @@
+---
+// Currículo em texto puro: uma coluna, títulos padrão e datas consistentes, para leitura por ATS e impressão em PDF.
+import Base from '../layouts/Base.astro';
+import { site, certifications, tools, cvPath, homePath } from '../i18n/shared';
+import type { Content } from '../i18n/types';
+import { extra } from '../i18n/extra';
+import { person } from '../lib/schema';
+
+interface Props {
+  t: Content;
+}
+const { t } = Astro.props;
+const cv = extra[t.lang].cv;
+const host = (u: string) => u.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
+const contact = [cv.location, site.email, site.whatsappLabel, host(site.linkedin), host(site.url)].filter(Boolean);
+const jsonLd = { '@context': 'https://schema.org', ...person(t) };
+---
+
+<Base t={t} title={cv.title} description={cv.description} alternates={cvPath} type="profile" jsonLd={jsonLd}>
+  <div class="wrap cv-wrap">
+    <div class="cv-bar">
+      <p>{cv.intro}</p>
+      <div class="actions">
+        <button class="btn btn--primary btn--small" type="button" id="cv-print">{cv.print}</button>
+        <a class="btn btn--small" href={site.cv} download>{cv.download}</a>
+        <a class="btn btn--small" href={homePath[t.lang]}>{cv.back}</a>
+      </div>
+    </div>
+
+    <article class="cv-paper">
+      <header>
+        <h1>{site.name}</h1>
+        <p class="cv-role">{t.hero.role}</p>
+        <p class="cv-contact">{contact.join(' | ')}</p>
+      </header>
+
+      <section>
+        <h2>{cv.summaryTitle}</h2>
+        <p>{cv.summary}</p>
+      </section>
+
+      <section>
+        <h2>{cv.experienceTitle}</h2>
+        {
+          t.experience.items.map((job) => (
+            <div>
+              <h3>
+                {job.role} | {job.company}
+              </h3>
+              <p class="cv-meta">
+                {job.location} | {job.period}
+              </p>
+              {job.paragraphs?.map((p) => <p>{p}</p>)}
+              {job.groups?.map((g) => (
+                <>
+                  <h4>{g.title}</h4>
+                  <ul>{g.items.map((i) => <li>{i}</li>)}</ul>
+                </>
+              ))}
+            </div>
+          ))
+        }
+      </section>
+
+      <section>
+        <h2>{cv.educationTitle}</h2>
+        <ul>
+          {
+            t.education.academic.map((a) => (
+              <li>
+                <strong>{a.course}</strong>, {a.school} | {a.period} ({a.status})
+              </li>
+            ))
+          }
+        </ul>
+      </section>
+
+      <section>
+        <h2>{cv.certsTitle}</h2>
+        <ul>{certifications.map((c) => <li>{c}</li>)}</ul>
+      </section>
+
+      <section>
+        <h2>{cv.coursesTitle}</h2>
+        <ul>{t.education.courses.map((c) => <li>{c}</li>)}</ul>
+      </section>
+
+      <section>
+        <h2>{cv.skillsTitle}</h2>
+        {
+          t.skills.groups.map((g) => (
+            <p>
+              <strong>{g.name}:</strong> {g.items.join(', ')}.
+            </p>
+          ))
+        }
+      </section>
+
+      <section>
+        <h2>{cv.toolsTitle}</h2>
+        <p>{tools.join(', ')}.</p>
+      </section>
+
+      <section>
+        <h2>{cv.languagesTitle}</h2>
+        <p>{t.education.languages.map((l) => `${l.name} (${l.level})`).join(' | ')}</p>
+      </section>
+    </article>
+  </div>
+</Base>
+
+<script>
+  document.getElementById('cv-print')?.addEventListener('click', () => window.print());
+</script>

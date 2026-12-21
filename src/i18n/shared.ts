@@ -11,6 +11,30 @@ export const site = {
   linkedin: 'https://www.linkedin.com/in/filipenoman',
   linkedinLabel: '/filipenoman',
   cv: '/CV_LuizFilipeNoman.pdf',
+  github: 'https://github.com/nomanfilipe',
+  locality: 'Bebedouro',
+  region: 'SP',
+  country: 'BR',
+  employer: { name: 'Octadesk', url: 'https://www.octadesk.com', parent: 'LWSA' },
+  /** Assuntos que o Google e os buscadores de IA associam ao perfil (JSON-LD knowsAbout). */
+  knowsAbout: [
+    'Product Management',
+    'AI Product Management',
+    'Agentes de IA',
+    'AI agents',
+    'IA generativa',
+    'Large Language Models',
+    'SaaS conversacional',
+    'Conversational AI',
+    'WhatsApp Business',
+    'Customer Data Platform',
+    'Pagamentos',
+    'Fintech',
+    'E-commerce',
+    'Product Discovery',
+    'OKRs',
+    'Product Strategy',
+  ],
 };
 
 export const certifications = [
@@ -52,4 +76,5 @@ export const caseImages = {
 export const langs = ['pt', 'en', 'es'] as const;
 export type Lang = (typeof langs)[number];
 export const homePath: Record<Lang, string> = { pt: '/', en: '/en/', es: '/es/' };
+export const cvPath: Record<Lang, string> = { pt: '/cv/', en: '/en/cv/', es: '/es/cv/' };
 export const htmlLang: Record<Lang, string> = { pt: 'pt-BR', en: 'en', es: 'es' };
