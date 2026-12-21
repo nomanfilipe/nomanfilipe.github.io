@@ -1,106 +1,215 @@
 ---
 import Base from '../layouts/Base.astro';
 import PostList from './PostList.astro';
-import { site, certifications, tools, testimonialLinks, caseImages } from '../i18n/shared';
+import { site, certifications, tools, testimonialLinks, caseImages, homePath, cvPath } from '../i18n/shared';
 import type { Content } from '../i18n/types';
+import { extra } from '../i18n/extra';
+import { extra2, companies } from '../i18n/extra2';
+import { homeGraph } from '../lib/schema';
 import { getPosts } from '../lib/posts';
 
 interface Props {
   t: Content;
 }
 const { t } = Astro.props;
+const x = extra[t.lang];
+const y = extra2[t.lang];
 const posts = (await getPosts()).slice(0, 3);
-const dl = (
-  '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>'
-);
+const icon = {
+  download:
+    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>',
+  chevron:
+    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>',
+  check:
+    '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>',
+  ext: '<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>',
+};
+const initials = (n: string) =>
+  n
+    .split(' ')
+    .map((p) => p[0])
+    .slice(0, 2)
+    .join('');
+const nowLabel = (period: string) => period.split('–')[1]?.trim();
 ---
 
-<Base t={t} title={t.meta.title} description={t.meta.description} isHome>
+<Base t={t} title={t.meta.title} description={t.meta.description} isHome type="profile" alternates={homePath} jsonLd={homeGraph(t, t.lang)}>
   <section class="hero">
-    <div class="wrap">
-      <p class="hero-role">{t.hero.role}</p>
-      <h1>{t.hero.headline}</h1>
-      <div class="hero-grid">
-        <div>
-          <p class="hero-intro">{t.hero.intro}</p>
-          <div class="hero-actions">
-            <a class="btn btn--primary" href={site.cv} download><Fragment set:html={dl} />{t.hero.cv}</a>
-            <a class="btn" href="#cases">{t.hero.cases}</a>
-            <a class="link-quiet" href="/blog/">{t.hero.blog}</a>
+    <div class="fog" aria-hidden="true"></div>
+    <div class="grid-bg" aria-hidden="true"></div>
+    <div class="wrap hero-center">
+      <a class="announce" href="#experiencia" data-reveal>
+        <b>{y.announcement.badge}</b>
+        {y.announcement.text}
+        <Fragment set:html={icon.chevron} />
+      </a>
+      <h1 class="id" data-reveal style="--delay:.06s">
+        <span class="id-name">{site.name}</span>
+        <span class="id-role">{t.hero.role}</span>
+      </h1>
+      <p class="statement grad" data-reveal style="--delay:.12s">{t.hero.headline}</p>
+      <p class="hero-intro" data-reveal style="--delay:.18s">{t.hero.intro}</p>
+      <div class="hero-actions" data-reveal style="--delay:.24s">
+        <a class="btn btn--primary" href={site.cv} download><Fragment set:html={icon.download} />{t.hero.cv}</a>
+        <a class="btn" href="#experiencia">{y.heroSecondary}</a>
+        <a class="btn btn--ghost" href={cvPath[t.lang]}>{x.cv.nav} (ATS)</a>
+      </div>
+    </div>
+
+    <div class="wrap stage-frame">
+      <div class="frame">
+        <div class="frame-inner">
+          <div class="frame-bar">
+            <span><i class="live" aria-hidden="true"></i>{x.pipeline.label}</span>
+            <span>filipenoman.com.br</span>
           </div>
-          <ul class="stats">
-            {
-              t.hero.stats.map((s) => (
-                <li>
-                  <strong class="num">{s.value}</strong>
-                  <span>{s.label}</span>
-                </li>
-              ))
-            }
-          </ul>
+          <div class="flow-wrap">
+            <span class="beam" aria-hidden="true"></span>
+            <ol class="flow" aria-label={x.pipeline.label}>
+              {
+                x.pipeline.stages.map((s, i) => (
+                  <li class="node">
+                    <span class="node-dot">0{i + 1}</span>
+                    <h3>{s.title}</h3>
+                    <p>{s.text}</p>
+                  </li>
+                ))
+              }
+              <li class="node node--out">
+                <span class="node-dot"><Fragment set:html={icon.check} /></span>
+                <h3>{x.pipeline.results}</h3>
+                <ul class="out-list">
+                  {
+                    t.hero.ledger.slice(0, 3).map((r) => (
+                      <li>
+                        <strong>{r.value}</strong>
+                        <span>{r.label}</span>
+                      </li>
+                    ))
+                  }
+                </ul>
+              </li>
+            </ol>
+          </div>
         </div>
-        <aside class="ledger" aria-labelledby="ledger-title">
-          <h2 id="ledger-title">{t.hero.ledgerTitle}</h2>
-          <ol>
-            {
-              t.hero.ledger.map((r) => (
-                <li>
-                  <span class="v">{r.value}</span>
-                  <span class="l">{r.label}</span>
-                  <span class="w">{r.where}</span>
-                </li>
-              ))
-            }
-          </ol>
-        </aside>
+      </div>
+      <div class="frame-fade" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section class="companies" aria-label={y.companies}>
+    <div class="wrap" data-reveal>
+      <p>{y.companies}</p>
+      <ul>{companies.map((c) => <li>{c}</li>)}</ul>
+    </div>
+  </section>
+
+  <section class="section" id="resultados" aria-labelledby="res-h">
+    <div class="wrap">
+      <header class="section-head" data-reveal>
+        <h2 id="res-h" class="grad">{y.bento.title}</h2>
+        <p>{y.bento.intro}</p>
+      </header>
+      <ul class="bento">
+        {
+          y.bento.cards.map((c, i) => (
+            <li data-reveal style={`--delay:${(i % 3) * 0.06}s`}>
+              <article class="card glow bento-card">
+                <p class="bento-v">{c.v}</p>
+                <h3 class="bento-t">{c.t}</h3>
+                <p class="bento-d">{c.d}</p>
+                <p class="bento-w">{c.w}</p>
+              </article>
+            </li>
+          ))
+        }
+        <li class="bento-wide" data-reveal style="--delay:.06s">
+          <div class="card glow bento-card stats-card">
+            <h3 class="stats-title">{x.summary.facts[2].label}</h3>
+            <ul class="bento-stats">
+              {
+                t.hero.stats.map((s) => (
+                  <li>
+                    <strong class="num">{s.value}</strong>
+                    <span>{s.label}</span>
+                  </li>
+                ))
+              }
+            </ul>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="resumo" aria-labelledby="resumo-h">
+    <div class="wrap">
+      <header class="section-head" data-reveal>
+        <h2 id="resumo-h" class="grad">{x.summary.title}</h2>
+      </header>
+      <div class="summary">
+        <p class="summary-text" data-reveal>{x.summary.text}</p>
+        <dl class="facts card" data-reveal style="--delay:.08s">
+          {
+            x.summary.facts.map((f) => (
+              <div>
+                <dt>{f.label}</dt>
+                <dd>{f.value}</dd>
+              </div>
+            ))
+          }
+        </dl>
       </div>
     </div>
   </section>
 
-  <section class="section" id="experiencia">
-    <div class="wrap section-grid">
-      <header class="section-head">
-        <h2>{t.experience.title}</h2>
+  <section class="section" id="experiencia" aria-labelledby="exp-h">
+    <div class="wrap">
+      <header class="section-head" data-reveal>
+        <h2 id="exp-h" class="grad">{t.experience.title}</h2>
+        <p>{y.intros.experience}</p>
       </header>
       <ol class="jobs">
         {
-          t.experience.items.map((job) => {
+          t.experience.items.map((job, idx) => {
             const [first, ...rest] = job.groups ?? [];
             return (
-              <li class="job">
-                <div class="job-head">
-                  <h3>{job.role}</h3>
+              <li class="job" data-reveal>
+                <div class="job-side">
                   <span class="job-period">{job.period}</span>
-                  <p class="job-where">
-                    {job.company} <span class="muted">/ {job.location}</span>
-                  </p>
+                  <span class="job-co">{job.company}</span>
+                  <span class="job-loc">{job.location}</span>
+                  {idx === 0 && <span class="now-badge">{nowLabel(job.period)}</span>}
                 </div>
-                <div class="job-body">
-                  {job.paragraphs?.map((p) => <p>{p}</p>)}
-                  {first && (
-                    <>
-                      <h4>{first.title}</h4>
-                      <ul>{first.items.map((i) => <li>{i}</li>)}</ul>
-                    </>
-                  )}
-                  {rest.length > 0 && (
-                    <details class="more">
-                      <summary>
-                        <span class="when-closed">{t.ui.showMore}</span>
-                        <span class="when-open">{t.ui.showLess}</span>
-                      </summary>
-                      <div>
-                        {rest.map((g) => (
-                          <>
-                            <h4>{g.title}</h4>
-                            <ul>{g.items.map((i) => <li>{i}</li>)}</ul>
-                          </>
-                        ))}
-                      </div>
-                    </details>
-                  )}
-                </div>
-                <ul class="tags">{job.tags.map((tag) => <li>{tag}</li>)}</ul>
+                <article>
+                  <h3>{job.role}</h3>
+                  <div class="job-body">
+                    {job.paragraphs?.map((p) => <p>{p}</p>)}
+                    {first && (
+                      <>
+                        <h4>{first.title}</h4>
+                        <ul>{first.items.map((i) => <li>{i}</li>)}</ul>
+                      </>
+                    )}
+                    {rest.length > 0 && (
+                      <details class="more">
+                        <summary>
+                          <span class="when-closed">{t.ui.showMore}</span>
+                          <span class="when-open">{t.ui.showLess}</span>
+                        </summary>
+                        <div>
+                          {rest.map((g) => (
+                            <>
+                              <h4>{g.title}</h4>
+                              <ul>{g.items.map((i) => <li>{i}</li>)}</ul>
+                            </>
+                          ))}
+                        </div>
+                      </details>
+                    )}
+                  </div>
+                  <ul class="tags">{job.tags.map((tag) => <li>{tag}</li>)}</ul>
+                </article>
               </li>
             );
           })
@@ -109,10 +218,10 @@ const dl = (
     </div>
   </section>
 
-  <section class="section" id="cases">
-    <div class="wrap section-grid">
-      <header class="section-head">
-        <h2>{t.cases.title}</h2>
+  <section class="section" id="cases" aria-labelledby="cases-h">
+    <div class="wrap">
+      <header class="section-head" data-reveal>
+        <h2 id="cases-h" class="grad">{t.cases.title}</h2>
         <p>{t.cases.intro}</p>
       </header>
       <ul class="cases">
@@ -120,37 +229,40 @@ const dl = (
           t.cases.items.map((c) => {
             const img = caseImages[c.key];
             return (
-              <li class="case">
-                <div class="case-media">
-                  <img src={img.src} width={img.width} height={img.height} alt={c.alt} loading="lazy" decoding="async" />
-                </div>
-                <div>
-                  <h3>{c.title}</h3>
-                  <p class="case-summary">{c.summary}</p>
-                  {c.link && (
-                    <a class="case-link" href={c.link} target="_blank" rel="noopener">
-                      {t.cases.visit}: {new URL(c.link).hostname}
-                    </a>
-                  )}
-                  <div class="case-parts">
-                    <div>
-                      <h4>{t.cases.challenge}</h4>
-                      <p>{c.challenge}</p>
-                    </div>
-                    <div>
-                      <h4>{t.cases.solution}</h4>
-                      <p>{c.solution}</p>
-                      {c.solutionItems && <ul>{c.solutionItems.map((i) => <li>{i}</li>)}</ul>}
-                    </div>
-                    {c.results && (
-                      <div>
-                        <h4>{t.cases.results}</h4>
-                        <ul>{c.results.map((i) => <li>{i}</li>)}</ul>
-                      </div>
-                    )}
+              <li data-reveal>
+                <article class="case card glow">
+                  <div class="case-media">
+                    <img src={img.src} width={img.width} height={img.height} alt={c.alt} loading="lazy" decoding="async" />
                   </div>
-                  <ul class="tags">{c.tags.map((tag) => <li>{tag}</li>)}</ul>
-                </div>
+                  <div>
+                    <h3>{c.title}</h3>
+                    <p class="case-summary">{c.summary}</p>
+                    {c.link && (
+                      <a class="case-link" href={c.link} target="_blank" rel="noopener">
+                        {t.cases.visit}: {new URL(c.link).hostname}
+                        <Fragment set:html={icon.ext} />
+                      </a>
+                    )}
+                    <div class="case-parts">
+                      <div>
+                        <h4>{t.cases.challenge}</h4>
+                        <p>{c.challenge}</p>
+                      </div>
+                      <div>
+                        <h4>{t.cases.solution}</h4>
+                        <p>{c.solution}</p>
+                        {c.solutionItems && <ul>{c.solutionItems.map((i) => <li>{i}</li>)}</ul>}
+                      </div>
+                      {c.results && (
+                        <div>
+                          <h4>{t.cases.results}</h4>
+                          <ul>{c.results.map((i) => <li>{i}</li>)}</ul>
+                        </div>
+                      )}
+                    </div>
+                    <ul class="tags">{c.tags.map((tag) => <li>{tag}</li>)}</ul>
+                  </div>
+                </article>
               </li>
             );
           })
@@ -159,13 +271,37 @@ const dl = (
     </div>
   </section>
 
-  <section class="section" id="formacao">
-    <div class="wrap section-grid">
-      <header class="section-head">
-        <h2>{t.education.title}</h2>
+  <section class="section" id="skills" aria-labelledby="skills-h">
+    <div class="wrap">
+      <header class="section-head" data-reveal>
+        <h2 id="skills-h" class="grad">{t.skills.title}</h2>
+        <p>{y.intros.skills}</p>
+      </header>
+      <div class="skill-groups">
+        {
+          t.skills.groups.map((g, i) => (
+            <div class="skill-group card glow" data-reveal style={`--delay:${(i % 4) * 0.05}s`}>
+              <h3>{g.name}</h3>
+              <ul>{g.items.map((i) => <li>{i}</li>)}</ul>
+            </div>
+          ))
+        }
+      </div>
+      <div class="tools-card card" data-reveal>
+        <h3>{t.skills.toolsTitle}</h3>
+        <ul class="tags">{tools.map((tool) => <li>{tool}</li>)}</ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="formacao" aria-labelledby="edu-h">
+    <div class="wrap">
+      <header class="section-head" data-reveal>
+        <h2 id="edu-h" class="grad">{t.education.title}</h2>
+        <p>{y.intros.education}</p>
       </header>
       <div class="edu-grid">
-        <div class="edu-block">
+        <div class="edu-card card glow" data-reveal>
           <h3>{t.education.academicTitle}</h3>
           <ul class="edu-list">
             {
@@ -182,21 +318,21 @@ const dl = (
             }
           </ul>
         </div>
-        <div class="edu-block">
+        <div class="edu-card card glow" data-reveal style="--delay:.06s">
           <h3>{t.education.certsTitle}</h3>
           <ul class="edu-list">{certifications.map((c) => <li>{c}</li>)}</ul>
         </div>
-        <div class="edu-block">
+        <div class="edu-card card glow" data-reveal>
           <h3>{t.education.coursesTitle}</h3>
           <ul class="edu-list">{t.education.courses.map((c) => <li>{c}</li>)}</ul>
         </div>
-        <div class="edu-block">
+        <div class="edu-card card glow" data-reveal style="--delay:.06s">
           <h3>{t.education.languagesTitle}</h3>
           <ul class="edu-list langs-list">
             {
               t.education.languages.map((l) => (
                 <li>
-                  <span style="color:var(--ink);font-weight:600">{l.name}</span>
+                  <span>{l.name}</span>
                   <span>{l.level}</span>
                 </li>
               ))
@@ -207,43 +343,24 @@ const dl = (
     </div>
   </section>
 
-  <section class="section" id="skills">
-    <div class="wrap section-grid">
-      <header class="section-head">
-        <h2>{t.skills.title}</h2>
-      </header>
-      <div>
-        <div class="skill-groups">
-          {
-            t.skills.groups.map((g) => (
-              <div class="skill-group">
-                <h3>{g.name}</h3>
-                <ul>{g.items.map((i) => <li>{i}</li>)}</ul>
-              </div>
-            ))
-          }
-        </div>
-        <h3 class="tools-title">{t.skills.toolsTitle}</h3>
-        <ul class="tags">{tools.map((tool) => <li>{tool}</li>)}</ul>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="depoimentos">
-    <div class="wrap section-grid">
-      <header class="section-head">
-        <h2>{t.testimonials.title}</h2>
+  <section class="section" id="depoimentos" aria-labelledby="dep-h">
+    <div class="wrap">
+      <header class="section-head" data-reveal>
+        <h2 id="dep-h" class="grad">{t.testimonials.title}</h2>
         <p>{t.testimonials.intro}</p>
       </header>
       <ul class="quotes">
         {
-          t.testimonials.items.map((q) => (
-            <li>
-              <figure class="quote" style="margin:0">
+          t.testimonials.items.map((q, i) => (
+            <li data-reveal style={`--delay:${(i % 2) * 0.06}s`}>
+              <figure class="quote card glow">
                 <blockquote>{q.quote}</blockquote>
                 <figcaption>
-                  <a href={testimonialLinks[q.key]} target="_blank" rel="noopener">{q.name}</a>
-                  <span>{q.role}</span>
+                  <span class="avatar" aria-hidden="true">{initials(q.name)}</span>
+                  <span>
+                    <a href={testimonialLinks[q.key]} target="_blank" rel="noopener">{q.name}</a>
+                    <span>{q.role}</span>
+                  </span>
                 </figcaption>
               </figure>
             </li>
@@ -253,13 +370,34 @@ const dl = (
     </div>
   </section>
 
-  <section class="section" id="blog">
-    <div class="wrap section-grid">
-      <header class="section-head">
-        <h2>{t.blog.title}</h2>
+  <section class="section" id="faq" aria-labelledby="faq-h">
+    <div class="wrap">
+      <header class="section-head section-head--center" data-reveal>
+        <h2 id="faq-h" class="grad">{x.faq.title}</h2>
+        <p>{x.faq.intro}</p>
+      </header>
+      <div class="faq" data-reveal>
+        {
+          x.faq.items.map((f, i) => (
+            <details open={i === 0}>
+              <summary>
+                <h3>{f.q}</h3>
+              </summary>
+              <p>{f.a}</p>
+            </details>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="blog" aria-labelledby="blog-h">
+    <div class="wrap">
+      <header class="section-head" data-reveal>
+        <h2 id="blog-h" class="grad">{t.blog.title}</h2>
         <p>{t.blog.intro}</p>
       </header>
-      <div>
+      <div data-reveal>
         {
           posts.length > 0 ? (
             <>
@@ -269,7 +407,7 @@ const dl = (
               </p>
             </>
           ) : (
-            <div class="empty">
+            <div class="empty card">
               <p>{t.blog.empty}</p>
               <a class="btn" href={site.linkedin} target="_blank" rel="noopener">{t.blog.follow}</a>
             </div>
@@ -279,15 +417,15 @@ const dl = (
     </div>
   </section>
 
-  <section class="section contact" id="contato">
-    <div class="wrap">
-      <h2>{t.contact.title}</h2>
+  <section class="cta" id="contato" aria-labelledby="contato-h">
+    <div class="wrap" data-reveal>
+      <h2 id="contato-h" class="grad">{t.contact.title}</h2>
       <p>{t.contact.text}</p>
       <ul class="contact-links">
         {
           site.email && (
             <li>
-              <a href={`mailto:${site.email}`}>
+              <a class="card glow" href={`mailto:${site.email}`}>
                 <span>{t.contact.email}</span>
                 <strong>{site.email}</strong>
               </a>
@@ -295,13 +433,13 @@ const dl = (
           )
         }
         <li>
-          <a href={site.whatsapp} target="_blank" rel="noopener">
+          <a class="card glow" href={site.whatsapp} target="_blank" rel="noopener">
             <span>{t.contact.whatsapp}</span>
             <strong>{site.whatsappLabel}</strong>
           </a>
         </li>
         <li>
-          <a href={site.linkedin} target="_blank" rel="me noopener">
+          <a class="card glow" href={site.linkedin} target="_blank" rel="me noopener">
             <span>{t.contact.linkedin}</span>
             <strong>{site.linkedinLabel}</strong>
           </a>

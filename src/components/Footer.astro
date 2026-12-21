@@ -1,6 +1,7 @@
 ---
-import { site } from '../i18n/shared';
+import { site, cvPath } from '../i18n/shared';
 import type { Content } from '../i18n/types';
+import { extra } from '../i18n/extra';
 
 interface Props {
   t: Content;
@@ -14,8 +15,11 @@ const year = new Date().getFullYear();
     <p>© {year} {site.name}. {t.footer.rights}</p>
     <nav aria-label="Rodapé">
       <a href={site.linkedin} rel="me noopener" target="_blank">LinkedIn</a>
+      <a href={site.github} rel="me noopener" target="_blank">GitHub</a>
+      <a href={cvPath[t.lang]}>{extra[t.lang].cv.nav}</a>
       <a href="/blog/">{t.nav.blog}</a>
       <a href="/rss.xml">{t.footer.rss}</a>
+      <a href="/llms.txt">llms.txt</a>
     </nav>
   </div>
 </footer>

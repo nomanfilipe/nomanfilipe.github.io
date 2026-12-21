@@ -33,7 +33,7 @@ const tags = allTags(posts);
         posts.length > 0 ? (
           <PostList posts={posts} headingLevel="h2" />
         ) : (
-          <div class="empty">
+          <div class="empty card">
             <p>{t.blog.empty}</p>
             <a class="btn" href={site.linkedin} target="_blank" rel="noopener">{t.blog.follow}</a>
           </div>
