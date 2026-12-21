@@ -3,9 +3,9 @@ import type { Content } from './types';
 const en: Content = {
   lang: 'en',
   meta: {
-    title: 'Luiz Filipe Noman | AI Product Lead | Group Product Manager',
+    title: 'Luiz Filipe Noman | AI Product Lead & Group Product Manager | AI Agents, SaaS & Data',
     description:
-      'Product lead in AI and conversational SaaS. Connecting vision, customer and execution to deliver results. Portfolio, AI cases and blog.',
+      'AI Product Lead with 14+ years in conversational SaaS, fintech and retail. Leads WOZ, Octadesk\'s AI agent engine. Experience, AI cases, resume and blog.',
   },
   nav: {
     experience: 'Experience',
@@ -53,14 +53,35 @@ const en: Content = {
       {
         role: 'Product Lead',
         company: 'Octadesk',
-        location: 'São Paulo – SP',
+        location: 'São Paulo – SP (hybrid)',
         period: 'Jan/2026 – Present',
         paragraphs: [
           'I work at the intersection of agentic AI and high-volume conversational SaaS, seeking solutions that balance customer experience, operational cost and revenue.',
-          "At Octadesk (LWSA), an official Meta BSP, I lead the Cross domain, encompassing WOZ (AI engine), the agents, integrations and automations product line, and data (internal CDP).",
-          "Highlight: I led the conception and launch of WOZ 4, the new generation of the AI agent engine: +30 p.p. in conversation resolution rate and a 30% reduction in the product's monthly cost.",
+          'At Octadesk (LWSA), an official Meta BSP, I lead the Cross domain: WOZ (AI agent engine), the integrations and automations line, new channels and data (internal CDP).',
         ],
-        tags: ['AI/ML', 'Data Strategy', 'Product Leadership', 'SaaS', 'Agent', 'Copilot', 'Automation'],
+        groups: [
+          {
+            title: 'Main deliveries and results',
+            items: [
+              'Conceived and led WOZ 4, the new generation of the AI agent engine: replaced a pipeline of chained micro-prompts (intent classifier → collection → search → answer) with a single-prompt architecture using native tool calling (semantic knowledge-base search, data collection, automated task execution, handoff and closing) and stateful session memory. Result: +30 p.p. in conversation resolution and a 30% reduction in the product\'s monthly cost.',
+              'AI Assistant: an internal chat that acts as a conversational solutions architect, creating and optimizing AI agents with HTTP integrations.',
+              'BYOK, multi-LLM and LLM routing by complexity.',
+              'WhatsApp Payments and payment integration on other channels such as Telegram, RCS and Instagram.',
+              'Conversation orchestration API + Meta Business Agent.',
+              'Internal company-level CDP (Customer Data Platform) with a scoring and segmentation engine.',
+              'New channel integrations: RCS and Telegram (broadcast and conversational).',
+            ],
+          },
+          {
+            title: 'Responsibilities',
+            items: [
+              'Leadership of the Cross domain in the Artificial Intelligence vertical: integrations and automations, new channels and Meta.',
+              'Leadership of a multidisciplinary team, GTM and direct interface with Platform Engineering, Customer Success, Sales, Marketing, Support and C-Level.',
+              'AI governance and performance, defining answer-quality metrics, pipeline observability and data policy (LGPD).',
+            ],
+          },
+        ],
+        tags: ['AI/ML', 'AI Agents', 'LLM', 'Tool calling', 'SaaS', 'Copilot', 'Automation', 'CDP', 'WhatsApp'],
       },
       {
         role: 'Group Product Manager',
