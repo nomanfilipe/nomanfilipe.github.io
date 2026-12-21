@@ -15,7 +15,7 @@ export type Passage = {
   tags: string[];
 };
 
-export type HomeCase = { key: 'compras' | 'danfe' | 'retiro'; title: string; text: string; link?: string };
+export type HomeCase = { key: 'voos' | 'danfe' | 'retiro'; title: string; text: string; link?: string };
 
 export type HomeContent = {
   role: string;
@@ -39,7 +39,7 @@ export type HomeContent = {
 const pt: HomeContent = {
   role: 'AI Product Lead | Group Product Manager',
   pitch:
-    'Product leader com 14+ anos em SaaS conversacional, fintech e e-commerce. Hoje lidero a frente de **agentes de IA** da Octadesk (LWSA), a parceria com a **Meta** e os **novos canais**. Já levei produtos do zero a **milhões de usuários**, montei áreas de produto de até **25 pessoas** e entrego resultado medido em conversão, receita e custo.',
+    'Product leader com 14+ anos em SaaS conversacional, fintech e e-commerce. Hoje lidero a frente de **agentes de IA** da Octadesk (LWSA), a parceria com a **Meta** e os **novos canais**. Já levei produtos do zero a **milhões de usuários** e a **milhões em receita**, montei áreas de produto de até **25 pessoas** e entrego resultado medido em conversão, receita e custo.',
   cta: { linkedin: 'LinkedIn', resume: 'Currículo em texto' },
   focusTitle: 'Especialidades',
   focus: [
@@ -130,9 +130,10 @@ const pt: HomeContent = {
     visit: 'Ver projeto',
     items: [
       {
-        key: 'compras',
-        title: 'Inteligência de Compras e Precificação',
-        text: 'Plataforma com IA que prevê a demanda, sugere o pedido ideal, cota fornecedores e compara preços com a concorrência. Conecta em qualquer ERP.',
+        key: 'voos',
+        title: 'Monitor de voos de Ribeirão Preto',
+        text: 'Coletor em Python que consulta o Google Voos 3 vezes por dia para 28 destinos, guarda o histórico de preços e publica um painel com o menor preço por destino e avisos de queda. Roda de graça no GitHub. Do zero ao ar em um dia.',
+        link: 'https://voos.filipenoman.com.br/',
       },
       {
         key: 'danfe',
@@ -175,7 +176,7 @@ const pt: HomeContent = {
 const en: HomeContent = {
   role: 'AI Product Lead | Group Product Manager',
   pitch:
-    'Product leader with 14+ years in conversational SaaS, fintech and e-commerce. Today I lead **AI agents** at Octadesk (LWSA), the **Meta** partnership and **new channels**. I have taken products from zero to **millions of users**, built product organizations of up to **25 people** and deliver results measured in conversion, revenue and cost.',
+    'Product leader with 14+ years in conversational SaaS, fintech and e-commerce. Today I lead **AI agents** at Octadesk (LWSA), the **Meta** partnership and **new channels**. I have taken products from zero to **millions of users** and **millions in revenue**, built product organizations of up to **25 people** and deliver results measured in conversion, revenue and cost.',
   cta: { linkedin: 'LinkedIn', resume: 'Text resume' },
   focusTitle: 'Focus areas',
   focus: [
@@ -266,9 +267,10 @@ const en: HomeContent = {
     visit: 'See project',
     items: [
       {
-        key: 'compras',
-        title: 'Purchasing and Pricing Intelligence',
-        text: 'An AI platform that forecasts demand, suggests the ideal order, requests supplier quotes and compares prices with competitors. Connects to any ERP.',
+        key: 'voos',
+        title: 'Flight monitor from Ribeirão Preto',
+        text: 'A Python collector that checks Google Flights 3 times a day for 28 destinations, keeps price history and publishes a dashboard with the lowest fare per destination and price drop alerts. Runs for free on GitHub. From zero to live in one day.',
+        link: 'https://voos.filipenoman.com.br/',
       },
       {
         key: 'danfe',
@@ -311,7 +313,7 @@ const en: HomeContent = {
 const es: HomeContent = {
   role: 'AI Product Lead | Group Product Manager',
   pitch:
-    'Product leader con 14+ años en SaaS conversacional, fintech y e-commerce. Hoy lidero el frente de **agentes de IA** de Octadesk (LWSA), la alianza con **Meta** y los **nuevos canales**. Llevé productos de cero a **millones de usuarios**, armé áreas de producto de hasta **25 personas** y entrego resultados medidos en conversión, ingresos y costo.',
+    'Product leader con 14+ años en SaaS conversacional, fintech y e-commerce. Hoy lidero el frente de **agentes de IA** de Octadesk (LWSA), la alianza con **Meta** y los **nuevos canales**. Llevé productos de cero a **millones de usuarios** y **millones en ingresos**, armé áreas de producto de hasta **25 personas** y entrego resultados medidos en conversión, ingresos y costo.',
   cta: { linkedin: 'LinkedIn', resume: 'CV en texto' },
   focusTitle: 'Especialidades',
   focus: [
@@ -402,9 +404,10 @@ const es: HomeContent = {
     visit: 'Ver proyecto',
     items: [
       {
-        key: 'compras',
-        title: 'Inteligencia de Compras y Precios',
-        text: 'Plataforma con IA que prevé la demanda, sugiere el pedido ideal, cotiza proveedores y compara precios con la competencia. Se conecta a cualquier ERP.',
+        key: 'voos',
+        title: 'Monitor de vuelos desde Ribeirão Preto',
+        text: 'Recolector en Python que consulta Google Flights 3 veces al día para 28 destinos, guarda el historial de precios y publica un panel con el menor precio por destino y avisos de baja. Funciona gratis en GitHub. De cero a en línea en un día.',
+        link: 'https://voos.filipenoman.com.br/',
       },
       {
         key: 'danfe',
