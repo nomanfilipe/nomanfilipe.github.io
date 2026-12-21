@@ -14,6 +14,13 @@ const { t } = Astro.props;
 const h = home[t.lang];
 const posts = (await getPosts()).slice(0, 3);
 const people = Object.fromEntries(t.testimonials.items.map((p) => [p.key, p]));
+// Texto simples com **destaques**: escapa o HTML e transforma os destaques em <strong>.
+const rich = (text: string) =>
+  text
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
 ---
 
 <Base t={t} title={t.meta.title} description={t.meta.description} isHome type="profile" alternates={homePath} jsonLd={homeGraph(t, t.lang)}>
@@ -44,10 +51,12 @@ const people = Object.fromEntries(t.testimonials.items.map((p) => [p.key, p]));
                 <span class="passage-role">{p.role}</span>
               </h3>
               <p>{p.text}</p>
-              {p.mark && (
-                <p class="mark">
-                  <strong>{p.mark.value}</strong> <span>{p.mark.text}</span>
-                </p>
+              {p.wins && (
+                <ul class="wins">
+                  {p.wins.map((w) => (
+                    <li set:html={rich(w)} />
+                  ))}
+                </ul>
               )}
             </div>
           </li>
