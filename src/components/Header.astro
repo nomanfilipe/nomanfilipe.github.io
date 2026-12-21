@@ -1,7 +1,7 @@
 ---
 import { site, homePath, cvPath, langs, type Lang } from '../i18n/shared';
 import type { Content } from '../i18n/types';
-import { extra } from '../i18n/extra';
+import { home } from '../i18n/home';
 
 interface Props {
   t: Content;
@@ -9,39 +9,25 @@ interface Props {
   alternates?: Partial<Record<Lang, string>>;
 }
 const { t, isHome, alternates } = Astro.props;
-const x = extra[t.lang];
+const n = home[t.lang].nav;
 const base = isHome ? '' : homePath[t.lang];
 const path = Astro.url.pathname;
 const links = [
-  { href: `${base}#experiencia`, label: t.nav.experience },
-  { href: `${base}#cases`, label: t.nav.cases },
-  { href: `${base}#formacao`, label: t.nav.education },
-  { href: '/blog/', label: t.nav.blog, current: path.startsWith('/blog') },
-  { href: cvPath[t.lang], label: x.cv.nav, current: path.endsWith('/cv/') },
-  { href: `${base}#contato`, label: t.nav.contact },
+  { href: `${base}#trajetoria`, label: n.journey },
+  { href: `${base}#cases`, label: n.cases },
+  { href: '/blog/', label: n.blog, current: path.startsWith('/blog') },
+  { href: cvPath[t.lang], label: n.cv, current: path.endsWith('/cv/') },
+  { href: `${base}#contato`, label: n.contact },
 ];
 ---
 
 <header class="site-header">
-  <div class="wrap">
-    <a class="brand" href={homePath[t.lang]} aria-label="Luiz Filipe Noman">
-      <svg class="brand-mark" viewBox="0 0 26 26" aria-hidden="true">
-        <defs><linearGradient id="bm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a8bcff"></stop><stop offset="1" stop-color="#5fd4c4"></stop></linearGradient></defs>
-        <rect x="0.5" y="0.5" width="25" height="25" rx="7" fill="#121317" stroke="rgba(255,255,255,0.14)"></rect>
-        <path d="M8 7.5v11h5" stroke="#f7f8f8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"></path>
-        <circle cx="17.5" cy="11" r="2.6" fill="url(#bm)"></circle>
-      </svg>
-      <span class="brand-name">Luiz Filipe Noman</span>
-    </a>
+  <div class="wrap header-row">
+    <a class="brand" href={homePath[t.lang]}>{site.name}</a>
     <nav class="nav" id="site-nav" aria-label="Principal">
       {links.map((l) => <a href={l.href} aria-current={l.current ? 'page' : undefined}>{l.label}</a>)}
     </nav>
     <div class="tools">
-      <button class="search-btn" type="button" data-palette-open aria-label={x.palette.open} aria-haspopup="dialog">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
-        <span class="search-label">{x.palette.open}</span>
-        <kbd>Ctrl K</kbd>
-      </button>
       {
         alternates && (
           <div class="langs" role="group" aria-label={t.ui.language}>
@@ -56,8 +42,8 @@ const links = [
         )
       }
       <a class="btn btn--primary btn--small header-cv" href={site.cv} download>{t.hero.cv}</a>
-      <button class="icon-btn menu-btn" type="button" id="menu-toggle" aria-controls="site-nav" aria-expanded="false" aria-label={t.ui.menu} data-open={t.ui.menu} data-close={t.ui.close}>
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+      <button class="menu-btn" type="button" id="menu-toggle" aria-controls="site-nav" aria-expanded="false" aria-label={t.ui.menu} data-open={t.ui.menu} data-close={t.ui.close}>
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"></path></svg>
       </button>
     </div>
   </div>

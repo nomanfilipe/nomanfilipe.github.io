@@ -5,9 +5,9 @@ Site pessoal de Luiz Filipe Noman: portfólio (PT, EN e ES) e blog. Roda de gra�
 - **Portfólio:** `/` (português), `/en/` e `/es/`. O conteúdo fica em `src/i18n/pt.ts`, `en.ts` e `es.ts`; o que é igual nos três idiomas (contatos, certificações, ferramentas) fica em `src/i18n/shared.ts`.
 - **Blog:** `/blog/`, com página por assunto (`/blog/tag/...`), RSS em `/rss.xml` e imagem de compartilhamento gerada para cada post.
 - **Currículo:** o botão "Baixar CV" aponta para `public/CV_LuizFilipeNoman.pdf`. Para trocar o PDF, envie um novo com o mesmo nome. Há também uma versão em texto, em uma coluna, para sistemas de recrutamento (ATS): `/cv/`, `/en/cv/` e `/es/cv/` (`src/components/Cv.astro`), com botão para imprimir ou salvar em PDF.
-- **Textos extras da home:** resultados em destaque, resumo, perguntas frequentes e textos do currículo em texto ficam em `src/i18n/extra.ts` e `src/i18n/extra2.ts`.
+- **Página inicial:** os textos curtos da home (uma passagem por empresa, com um marco e um indicador) ficam em `src/i18n/home.ts`. O detalhe completo de cada cargo fica em `pt.ts`, `en.ts` e `es.ts` e aparece só no currículo em texto. Textos do currículo, resumo e perguntas frequentes usados pelo llms.txt ficam em `src/i18n/extra.ts`.
 - **Buscadores e IAs (SEO e GEO):** dados estruturados (Person, ProfilePage, FAQPage) em `src/lib/schema.ts`; `/llms.txt` e `/llms-full.txt` resumem o perfil para assistentes de IA; `/resume.json` e `/en/resume.json` trazem o currículo no formato JSON Resume. Tudo é gerado a partir dos mesmos textos do site, então não precisa editar à parte.
-- **Visual:** escuro, inspirado no Linear, com a fonte Inter. Os estilos ficam em `src/styles/global.css`. A busca rápida abre com Ctrl K (ou a tecla `/`).
+- **Visual:** fundo branco, uma coluna, fonte Geist (carregada do Google Fonts). Os estilos ficam em `src/styles/global.css`.
 - **Painel de voos:** continua em `voos.filipenoman.com.br`, no repositório `voos-rao`.
 
 ## Publicar um post

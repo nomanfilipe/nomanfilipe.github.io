@@ -5,7 +5,7 @@ import { ogImage } from '../../lib/og';
 export const getStaticPaths: GetStaticPaths = async () => {
   const posts = await getPosts();
   return [
-    { params: { slug: 'site' }, props: { title: 'Conecto visão, cliente e execução para entregar resultados', kicker: 'Portfólio e blog' } },
+    { params: { slug: 'site' }, props: { title: '14 anos construindo produtos digitais em SaaS conversacional, fintech e varejo', kicker: 'Portfólio e blog' } },
     { params: { slug: 'blog' }, props: { title: 'Blog: produto, IA e o que estou construindo', kicker: 'Blog' } },
     ...posts.map((p) => ({
       params: { slug: `blog-${p.id}` },
