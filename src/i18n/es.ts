@@ -93,8 +93,9 @@ const es: Content = {
             title: 'Principales entregas y resultados',
             items: [
               'Desarrollo de IA conversacional con PLN e IA Generativa que generó aumento de conversión en 5 p.p. (PDP → Add to Cart).',
-              'Lideré la refactorización del flujo de pagos del e-commerce que resultó en +5 p.p. en tarjeta de crédito.',
-              'Implementación de estrategia de carritos abandonados vía WhatsApp con conversión de 5 p.p.',
+              'Lideré la refactorización del flujo de pagos del e-commerce, que resultó en +5 p.p. en tarjeta de crédito y R$ 1,2 millones menos en contracargos (2024 → 2025).',
+              'Implementación de estrategia de carritos abandonados vía WhatsApp, con conversión de 5 p.p. y aumento de ingresos de +400%.',
+              'Martech: lideré el proyecto de unificación de datos cross-channel de la compañía, reduciendo los costos de marketing en un 10%.',
               'Desarrollo de motor de crédito propio que aumentó las ventas B2B de la compañía en 30%.',
               'Desarrollo de ficha técnica propia con IA para clasificación de productos, extracción y estandarización de datos que redujo el costo en 900k/año con solución de terceros y redujo en 28% el tiempo del proceso de registro de productos.',
               'Implementación de review de productos con fotos, videos y resúmenes generados con IA que generó aumento de 316% de evaluaciones/mes.',
@@ -240,7 +241,7 @@ const es: Content = {
       {
         course: 'Posgrado en Inteligencia Artificial y Computacional',
         school: 'Universidad Federal de Viçosa (UFV)',
-        period: 'Sep/2025 – Sep/2026',
+        period: 'Ago/2025 – Actual',
         status: 'En curso',
       },
       {
@@ -271,7 +272,7 @@ const es: Content = {
     languagesTitle: 'Idiomas',
     languages: [
       { name: 'Portugués', level: 'Nativo' },
-      { name: 'Inglés', level: 'Intermedio (B1 → B2)' },
+      { name: 'Inglés', level: 'Intermedio avanzado (lectura técnica fluida)' },
       { name: 'Español', level: 'Intermedio' },
     ],
   },
