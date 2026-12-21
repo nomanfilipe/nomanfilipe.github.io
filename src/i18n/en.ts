@@ -41,7 +41,7 @@ const en: Content = {
     ledgerTitle: 'Selected results',
     ledger: [
       { value: '+30 p.p.', label: 'in conversation resolution rate with WOZ 4', where: 'Octadesk' },
-      { value: '−15%', label: 'in the monthly cost of the WOZ product', where: 'Octadesk' },
+      { value: '−30%', label: 'in the monthly cost of the WOZ product', where: 'Octadesk' },
       { value: '5M+', label: 'users on the Cartão de TODOS SuperApp, built from scratch', where: 'Mais TODOS' },
       { value: 'R$ 900k', label: 'saved per year with an in-house AI product datasheet', where: 'Loja do Mecânico' },
       { value: '+316%', label: 'in product reviews per month', where: 'Loja do Mecânico' },
@@ -58,7 +58,7 @@ const en: Content = {
         paragraphs: [
           'I work at the intersection of agentic AI and high-volume conversational SaaS, seeking solutions that balance customer experience, operational cost and revenue.',
           "At Octadesk (LWSA), an official Meta BSP, I lead the Cross domain, encompassing WOZ (AI engine), the agents, integrations and automations product line, and data (internal CDP).",
-          "Highlight: I led the conception and launch of WOZ 4, the new generation of the AI agent engine: +30 p.p. in conversation resolution rate and a 15% reduction in the product's monthly cost.",
+          "Highlight: I led the conception and launch of WOZ 4, the new generation of the AI agent engine: +30 p.p. in conversation resolution rate and a 30% reduction in the product's monthly cost.",
         ],
         tags: ['AI/ML', 'Data Strategy', 'Product Leadership', 'SaaS', 'Agent', 'Copilot', 'Automation'],
       },

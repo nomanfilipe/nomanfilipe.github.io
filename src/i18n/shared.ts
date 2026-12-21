@@ -6,8 +6,8 @@ export const site = {
   shortName: 'Filipe Noman',
   /** Vem da variável CONTACT_EMAIL do repositório (Settings → Secrets and variables → Actions → Variables). */
   email: (import.meta.env.PUBLIC_CONTACT_EMAIL as string | undefined) ?? '',
-  whatsapp: 'https://wa.me/5531982677256',
-  whatsappLabel: '+55 31 98267-7256',
+  whatsapp: 'https://wa.me/5516992712512',
+  whatsappLabel: '+55 16 99271-2512',
   linkedin: 'https://www.linkedin.com/in/filipenoman',
   linkedinLabel: '/filipenoman',
   cv: '/CV_LuizFilipeNoman.pdf',
