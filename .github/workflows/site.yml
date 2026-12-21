@@ -1,0 +1,81 @@
+name: Site
+
+on:
+  push:
+    branches: [main]
+  # Todo dia às 09:07 (Brasília) o site é refeito: posts com data agendada entram no ar sozinhos.
+  schedule:
+    - cron: "7 12 * * *"
+  workflow_dispatch:
+    inputs:
+      linkedin_simular:
+        description: "LinkedIn: só simular (mostra o que seria publicado, sem publicar)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: site
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+        env:
+          # E-mail mostrado em Contato. Cadastre em Settings → Secrets and variables → Actions → Variables.
+          PUBLIC_CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
+
+  linkedin:
+    needs: deploy
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Publicar posts novos no LinkedIn
+        run: node scripts/linkedin.mjs
+        env:
+          LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
+          LINKEDIN_AUTHOR_URN: ${{ vars.LINKEDIN_AUTHOR_URN }}
+          LINKEDIN_VERSION: ${{ vars.LINKEDIN_VERSION }}
+          DRY_RUN: ${{ inputs.linkedin_simular }}
+      - name: Registrar o que já foi publicado
+        run: |
+          git config user.name "site-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .github/linkedin/publicados.json
+          git diff --cached --quiet && exit 0
+          git commit -m "LinkedIn: registra posts publicados [skip ci]"
+          git pull --rebase --quiet && git push
