@@ -285,22 +285,23 @@ const es: Content = {
     visit: 'Visitar sitio',
     items: [
       {
-        key: 'compras',
-        title: 'Inteligência de Compras e Precificação',
-        alt: 'Portada del caso de inteligencia de compras y precios',
+        key: 'voos',
+        title: 'Monitor de vuelos desde Ribeirão Preto',
+        alt: 'Panel del monitor de vuelos desde Ribeirão Preto',
         summary:
-          'Plataforma de inteligencia de compras y precios, agnóstica a ERP, distribuidor y marketplace. La IA lee el historial de ventas y stock, prevé la demanda, dispara la cotización a los proveedores y además compara precios con los sitios de la competencia y Google Shopping — más margen, menos rupturas y decisiones en minutos, no en días.',
+          'Panel que sigue, 3 veces al día, los precios de los pasajes desde Ribeirão Preto (RAO) a 28 destinos en Brasil, con calendario de las fechas de viaje y avisos de baja de precio.',
+        link: 'https://voos.filipenoman.com.br/',
         challenge:
-          'Comprar bien es lo que define el margen del retail. Hoy la decisión es manual y a intuición: planillas, decenas de catálogos de distribuidores, WhatsApp con representantes y cero visibilidad sobre los precios de la competencia. El resultado es capital inmovilizado en el producto equivocado, ruptura en lo que más vende y precios desalineados con el mercado.',
-        solution: 'Sistema con IA que se conecta a cualquier ERP o fuente de datos y cubre la operación de punta a punta:',
-        solutionItems: [
-          'Previsión de demanda por producto (curva ABC, estacionalidad, rotación y cobertura de stock)',
-          'Sugerencia automática del pedido ideal: qué comprar, cuánto y a qué proveedor',
-          'Cotización automatizada y comparación de catálogos de distribuidores, con mejor costo por unidad considerando plazo, flete y escala',
-          'Comparativo de precios de venta con sitios de la competencia y Google Shopping, con sugerencia de precio para proteger margen y competitividad',
-          'Alertas de ruptura, exceso de stock y productos próximos al vencimiento',
+          'Encontrar pasajes baratos desde un aeropuerto regional obliga a buscar en Google Flights destino por destino y fecha por fecha todos los días, sin historial para saber si el precio es bueno.',
+        solution:
+          'Recolector en Python que usa la búsqueda Explorar de Google Flights, guarda el historial de precios por destino y fecha y publica un panel con el menor precio de cada destino en ventanas de 7, 15 y 30 días, calendarios de las fechas en foco y avisos cuando el precio baja.',
+        results: [
+          'De cero a en línea en un día, construido con apoyo de IA',
+          '28 destinos y los próximos 30 días revisados 3 veces al día',
+          'Funciona gratis en GitHub Actions y GitHub Pages, sin servidor',
+          'Panel en mi propio dominio: voos.filipenoman.com.br',
         ],
-        tags: ['Supply Chain', 'Automatización', 'Previsión de Demanda'],
+        tags: ['Python', 'GitHub Actions', 'GitHub Pages', 'Google Flights', 'Automatización', 'Datos'],
       },
       {
         key: 'danfe',
