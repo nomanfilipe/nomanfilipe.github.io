@@ -1,0 +1,44 @@
+---
+import Base from '../../layouts/Base.astro';
+import PostList from '../../components/PostList.astro';
+import t from '../../i18n/pt';
+import { site } from '../../i18n/shared';
+import { getPosts, allTags } from '../../lib/posts';
+
+const posts = await getPosts();
+const tags = allTags(posts);
+---
+
+<Base t={t} title={`Blog | ${site.name}`} description={t.blog.intro} ogImage="/og/blog.png">
+  <div class="wrap">
+    <header class="page-head">
+      <h1>Blog</h1>
+      <p>{t.blog.intro}</p>
+      {
+        tags.length > 1 && (
+          <ul class="tags tag-filter" aria-label="Assuntos">
+            {tags.map((tag) => (
+              <li>
+                <a href={`/blog/tag/${tag.slug}/`}>
+                  {tag.name} <span class="muted">{tag.count}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        )
+      }
+    </header>
+    <div class="blog-layout">
+      {
+        posts.length > 0 ? (
+          <PostList posts={posts} headingLevel="h2" />
+        ) : (
+          <div class="empty">
+            <p>{t.blog.empty}</p>
+            <a class="btn" href={site.linkedin} target="_blank" rel="noopener">{t.blog.follow}</a>
+          </div>
+        )
+      }
+    </div>
+  </div>
+</Base>

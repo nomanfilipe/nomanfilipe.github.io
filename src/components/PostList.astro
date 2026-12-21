@@ -1,0 +1,37 @@
+---
+import { formatDate, tagSlug, type Post } from '../lib/posts';
+
+interface Props {
+  posts: Post[];
+  showTags?: boolean;
+  headingLevel?: 'h2' | 'h3';
+}
+const { posts, showTags = true, headingLevel = 'h3' } = Astro.props;
+const H = headingLevel;
+---
+
+<ul class="post-list">
+  {
+    posts.map((p) => (
+      <li class="post-row">
+        <time datetime={p.data.date.toISOString()}>{formatDate(p.data.date)}</time>
+        <div>
+          <H>
+            <a href={`/blog/${p.id}/`}>{p.data.title}</a>
+            {p.data.draft && <span class="draft-badge">rascunho</span>}
+          </H>
+          <p>{p.data.description}</p>
+          {showTags && p.data.tags.length > 0 && (
+            <ul class="tags">
+              {p.data.tags.map((tag) => (
+                <li>
+                  <a href={`/blog/tag/${tagSlug(tag)}/`}>{tag}</a>
+                </li>
+              ))}
+            </ul>
+          )}
+        </div>
+      </li>
+    ))
+  }
+</ul>

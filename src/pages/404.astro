@@ -1,0 +1,17 @@
+---
+import Base from '../layouts/Base.astro';
+import t from '../i18n/pt';
+---
+
+<Base t={t} title="Página não encontrada | Luiz Filipe Noman" description="Esta página não existe." noindex>
+  <div class="wrap notfound">
+    <header class="page-head" style="padding-top:0">
+      <h1>Página não encontrada</h1>
+      <p>O endereço pode ter mudado. Volte para o início ou veja os posts do blog.</p>
+    </header>
+    <p class="hero-actions">
+      <a class="btn btn--primary" href="/">Ir para o início</a>
+      <a class="btn" href="/blog/">Ver o blog</a>
+    </p>
+  </div>
+</Base>

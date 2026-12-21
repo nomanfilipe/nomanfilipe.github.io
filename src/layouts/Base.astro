@@ -1,0 +1,86 @@
+---
+import '@fontsource-variable/schibsted-grotesk';
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { site, htmlLang, homePath, langs, type Lang } from '../i18n/shared';
+import type { Content } from '../i18n/types';
+
+interface Props {
+  t: Content;
+  title: string;
+  description: string;
+  /** Página inicial em um dos idiomas (mostra o seletor de idioma e usa âncoras no menu). */
+  isHome?: boolean;
+  ogImage?: string;
+  type?: 'website' | 'article';
+  publishedTime?: string;
+  noindex?: boolean;
+}
+
+const { t, title, description, isHome = false, ogImage = '/og/site.png', type = 'website', publishedTime, noindex = false } = Astro.props;
+const lang: Lang = t.lang;
+const canonical = new URL(Astro.url.pathname, site.url).href;
+const ogUrl = new URL(ogImage, site.url).href;
+---
+
+<!doctype html>
+<html lang={htmlLang[lang]} data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="author" content={site.name} />
+    <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex" />}
+    {
+      isHome &&
+        langs.map((l) => <link rel="alternate" hreflang={htmlLang[l]} href={new URL(homePath[l], site.url).href} />)
+    }
+    {isHome && <link rel="alternate" hreflang="x-default" href={new URL('/', site.url).href} />}
+    <link rel="alternate" type="application/rss+xml" title={`Blog | ${site.name}`} href="/rss.xml" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+
+    <meta property="og:type" content={type} />
+    <meta property="og:site_name" content={site.name} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogUrl} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content={htmlLang[lang].replace('-', '_')} />
+    {publishedTime && <meta property="article:published_time" content={publishedTime} />}
+    {publishedTime && <meta property="article:author" content={site.linkedin} />}
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogUrl} />
+    <meta name="theme-color" content="#f6f8fb" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0b1320" media="(prefers-color-scheme: dark)" />
+
+    <script is:inline>
+      (function () {
+        var t = null;
+        try {
+          t = localStorage.getItem('theme');
+        } catch (e) {}
+        if (t !== 'dark' && t !== 'light') {
+          t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.setAttribute('data-theme', t);
+      })();
+    </script>
+    <slot name="head" />
+  </head>
+  <body>
+    <a class="skip" href="#conteudo">{t.ui.skip}</a>
+    <Header t={t} isHome={isHome} />
+    <main id="conteudo">
+      <slot />
+    </main>
+    <Footer t={t} />
+  </body>
+</html>

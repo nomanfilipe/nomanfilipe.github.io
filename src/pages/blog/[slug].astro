@@ -1,0 +1,130 @@
+---
+import '@fontsource-variable/newsreader';
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import t from '../../i18n/pt';
+import { site } from '../../i18n/shared';
+import { getPosts, formatDate, readingTime, tagSlug, type Post } from '../../lib/posts';
+
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  return posts.map((post, i) => ({
+    params: { slug: post.id },
+    props: { post, newer: posts[i - 1], older: posts[i + 1] },
+  }));
+}
+
+const { post, newer, older } = Astro.props as { post: Post; newer?: Post; older?: Post };
+const { Content } = await render(post);
+const url = new URL(`/blog/${post.id}/`, site.url).href;
+const linkedinShare = `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(url)}`;
+const minutes = readingTime(post.body);
+const og = post.data.cover ?? `/og/blog-${post.id}.png`;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BlogPosting',
+  headline: post.data.title,
+  description: post.data.description,
+  datePublished: post.data.date.toISOString(),
+  dateModified: (post.data.updated ?? post.data.date).toISOString(),
+  author: { '@type': 'Person', name: site.name, url: site.url, sameAs: [site.linkedin] },
+  image: new URL(og, site.url).href,
+  mainEntityOfPage: url,
+  inLanguage: 'pt-BR',
+};
+---
+
+<Base
+  t={t}
+  title={`${post.data.title} | ${site.name}`}
+  description={post.data.description}
+  ogImage={og}
+  type="article"
+  publishedTime={post.data.date.toISOString()}
+  noindex={post.data.draft}
+>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+  <article class="wrap">
+    <header class="post-head">
+      <a class="post-back" href="/blog/">Blog</a>
+      <h1>{post.data.title}{post.data.draft && <span class="draft-badge">rascunho</span>}</h1>
+      <p class="post-desc">{post.data.description}</p>
+      <div class="post-meta">
+        <time datetime={post.data.date.toISOString()}>{formatDate(post.data.date)}</time>
+        <span>{minutes} min de leitura</span>
+        {post.data.updated && <span>Atualizado em {formatDate(post.data.updated)}</span>}
+      </div>
+      {
+        post.data.tags.length > 0 && (
+          <ul class="tags">
+            {post.data.tags.map((tag) => (
+              <li>
+                <a href={`/blog/tag/${tagSlug(tag)}/`}>{tag}</a>
+              </li>
+            ))}
+          </ul>
+        )
+      }
+    </header>
+
+    {
+      post.data.cover && (
+        <figure class="post-cover" style="margin-left:0;margin-right:0">
+          <img src={post.data.cover} alt={post.data.coverAlt ?? ''} />
+        </figure>
+      )
+    }
+
+    <div class="prose">
+      <Content />
+    </div>
+
+    <aside class="share" aria-label="Compartilhar">
+      <p>Gostou? Compartilhe ou continue a conversa no LinkedIn.</p>
+      <div class="share-actions">
+        <a class="btn btn--primary" href={linkedinShare} target="_blank" rel="noopener">Compartilhar no LinkedIn</a>
+        <button class="btn" type="button" id="copy-link" data-url={url} data-done="Link copiado">Copiar link</button>
+        <a class="btn" href={site.linkedin} target="_blank" rel="noopener">Seguir</a>
+      </div>
+    </aside>
+
+    <nav class="post-nav" aria-label="Outros posts">
+      <div>
+        {
+          older && (
+            <a href={`/blog/${older.id}/`}>
+              <span>Anterior</span>
+              {older.data.title}
+            </a>
+          )
+        }
+      </div>
+      <div class="next">
+        {
+          newer && (
+            <a href={`/blog/${newer.id}/`}>
+              <span>Próximo</span>
+              {newer.data.title}
+            </a>
+          )
+        }
+      </div>
+    </nav>
+    <div style="height:96px"></div>
+  </article>
+</Base>
+
+<script>
+  const btn = document.getElementById('copy-link') as HTMLButtonElement | null;
+  btn?.addEventListener('click', async () => {
+    const url = btn.dataset.url ?? location.href;
+    try {
+      await navigator.clipboard.writeText(url);
+      const label = btn.textContent;
+      btn.textContent = btn.dataset.done ?? 'Link copiado';
+      setTimeout(() => (btn.textContent = label), 2000);
+    } catch {
+      window.prompt('Copie o link:', url);
+    }
+  });
+</script>

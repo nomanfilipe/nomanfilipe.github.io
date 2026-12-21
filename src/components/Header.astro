@@ -1,0 +1,76 @@
+---
+import { homePath, langs } from '../i18n/shared';
+import type { Content } from '../i18n/types';
+
+interface Props {
+  t: Content;
+  isHome: boolean;
+}
+const { t, isHome } = Astro.props;
+const base = isHome ? '' : homePath[t.lang];
+const path = Astro.url.pathname;
+const onBlog = path.startsWith('/blog');
+const links = [
+  { href: `${base}#experiencia`, label: t.nav.experience },
+  { href: `${base}#cases`, label: t.nav.cases },
+  { href: `${base}#formacao`, label: t.nav.education },
+  { href: `${base}#depoimentos`, label: t.nav.testimonials },
+  { href: '/blog/', label: t.nav.blog, current: onBlog },
+  { href: `${base}#contato`, label: t.nav.contact },
+];
+---
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href={homePath[t.lang]}>Luiz Filipe Noman<span>.</span></a>
+    <nav class="nav" id="site-nav" aria-label="Principal">
+      {links.map((l) => <a href={l.href} aria-current={l.current ? 'page' : undefined}>{l.label}</a>)}
+    </nav>
+    <div class="tools">
+      {
+        isHome && (
+          <div class="langs" role="group" aria-label={t.ui.language}>
+            {langs.map((l) => (
+              <a href={homePath[l]} hreflang={l} aria-current={l === t.lang ? 'true' : undefined}>
+                {l.toUpperCase()}
+              </a>
+            ))}
+          </div>
+        )
+      }
+      <button class="icon-btn" type="button" id="theme-toggle" aria-label={t.ui.theme} title={t.ui.theme}>
+        <svg class="theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path></svg>
+        <svg class="theme-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"></circle><path d="M12 2v2.2M12 19.8V22M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2 12h2.2M19.8 12H22M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"></path></svg>
+      </button>
+      <button class="icon-btn menu-btn" type="button" id="menu-toggle" aria-controls="site-nav" aria-expanded="false" aria-label={t.ui.menu} data-open={t.ui.menu} data-close={t.ui.close}>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<script>
+  const root = document.documentElement;
+  document.getElementById('theme-toggle')?.addEventListener('click', () => {
+    const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try {
+      localStorage.setItem('theme', next);
+    } catch (e) {
+      /* sem armazenamento: o tema vale só nesta visita */
+    }
+  });
+
+  const btn = document.getElementById('menu-toggle');
+  const nav = document.getElementById('site-nav');
+  const setOpen = (open: boolean) => {
+    nav?.classList.toggle('is-open', open);
+    btn?.setAttribute('aria-expanded', String(open));
+    btn?.setAttribute('aria-label', (open ? btn.dataset.close : btn.dataset.open) ?? 'Menu');
+  };
+  btn?.addEventListener('click', () => setOpen(!nav?.classList.contains('is-open')));
+  nav?.querySelectorAll('a').forEach((a) => a.addEventListener('click', () => setOpen(false)));
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') setOpen(false);
+  });
+</script>

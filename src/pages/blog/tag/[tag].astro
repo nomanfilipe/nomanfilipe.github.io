@@ -1,0 +1,30 @@
+---
+import Base from '../../../layouts/Base.astro';
+import PostList from '../../../components/PostList.astro';
+import t from '../../../i18n/pt';
+import { site } from '../../../i18n/shared';
+import { getPosts, allTags, tagSlug, type Post } from '../../../lib/posts';
+
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  return allTags(posts).map((tag) => ({
+    params: { tag: tag.slug },
+    props: { name: tag.name, posts: posts.filter((p) => p.data.tags.some((x) => tagSlug(x) === tag.slug)) },
+  }));
+}
+
+const { name, posts } = Astro.props as { name: string; posts: Post[] };
+---
+
+<Base t={t} title={`${name} | Blog | ${site.name}`} description={`Posts sobre ${name}.`} ogImage="/og/blog.png">
+  <div class="wrap">
+    <header class="page-head">
+      <a class="post-back" href="/blog/">Todos os posts</a>
+      <h1 style="margin-top:18px">{name}</h1>
+      <p>{posts.length === 1 ? '1 post' : `${posts.length} posts`} sobre este assunto.</p>
+    </header>
+    <div class="blog-layout">
+      <PostList posts={posts} headingLevel="h2" />
+    </div>
+  </div>
+</Base>

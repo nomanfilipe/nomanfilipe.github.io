@@ -1,0 +1,21 @@
+---
+import { site } from '../i18n/shared';
+import type { Content } from '../i18n/types';
+
+interface Props {
+  t: Content;
+}
+const { t } = Astro.props;
+const year = new Date().getFullYear();
+---
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>© {year} {site.name}. {t.footer.rights}</p>
+    <nav aria-label="Rodapé">
+      <a href={site.linkedin} rel="me noopener" target="_blank">LinkedIn</a>
+      <a href="/blog/">{t.nav.blog}</a>
+      <a href="/rss.xml">{t.footer.rss}</a>
+    </nav>
+  </div>
+</footer>

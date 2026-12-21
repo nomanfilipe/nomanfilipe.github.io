@@ -50,9 +50,10 @@ Opcional, em *Variables*: `LINKEDIN_VERSION` (versão da API, formato AAAAMM; o 
 ## Colocar no ar (uma vez)
 
 1. **Settings → Pages → Build and deployment → Source: GitHub Actions.**
-2. **Actions → Site → Run workflow** (ou faça qualquer commit). Em 2 minutos o site abre em `https://nomanfilipe.github.io/`.
-3. **Settings → Pages → Custom domain:** `filipenoman.com.br` → Save.
-4. **No Registro.br** (filipenoman.com.br → DNS → Editar zona), mantenha o registro do `voos` e acrescente:
+2. **Settings → Secrets and variables → Actions → Variables → New repository variable:** nome `CONTACT_EMAIL`, valor = o e-mail que aparece em Contato. (Ele fica fora do código; sem essa variável, o site mostra só WhatsApp e LinkedIn.)
+3. **Actions → Site → Run workflow** (ou faça qualquer commit). Em 2 minutos o site abre em `https://nomanfilipe.github.io/`.
+4. **Settings → Pages → Custom domain:** `filipenoman.com.br` → Save.
+5. **No Registro.br** (filipenoman.com.br → DNS → Editar zona), mantenha o registro do `voos` e acrescente:
 
    | Tipo | Nome | Valor |
    |---|---|---|
@@ -66,7 +67,7 @@ Opcional, em *Variables*: `LINKEDIN_VERSION` (versão da API, formato AAAAMM; o 
    | AAAA | (vazio) | 2606:50c0:8003::153 |
    | CNAME | www | nomanfilipe.github.io |
 
-5. Quando o GitHub confirmar o domínio (minutos a algumas horas), marque **Enforce HTTPS**.
+6. Quando o GitHub confirmar o domínio (minutos a algumas horas), marque **Enforce HTTPS**.
 
 Recomendado: verificar o domínio na sua conta do GitHub (**Settings da conta → Pages → Add a domain**), que pede um registro TXT no Registro.br e impede que outra conta use o seu domínio.
 

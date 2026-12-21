@@ -1,0 +1,312 @@
+---
+import Base from '../layouts/Base.astro';
+import PostList from './PostList.astro';
+import { site, certifications, tools, testimonialLinks, caseImages } from '../i18n/shared';
+import type { Content } from '../i18n/types';
+import { getPosts } from '../lib/posts';
+
+interface Props {
+  t: Content;
+}
+const { t } = Astro.props;
+const posts = (await getPosts()).slice(0, 3);
+const dl = (
+  '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></svg>'
+);
+---
+
+<Base t={t} title={t.meta.title} description={t.meta.description} isHome>
+  <section class="hero">
+    <div class="wrap">
+      <p class="hero-role">{t.hero.role}</p>
+      <h1>{t.hero.headline}</h1>
+      <div class="hero-grid">
+        <div>
+          <p class="hero-intro">{t.hero.intro}</p>
+          <div class="hero-actions">
+            <a class="btn btn--primary" href={site.cv} download><Fragment set:html={dl} />{t.hero.cv}</a>
+            <a class="btn" href="#cases">{t.hero.cases}</a>
+            <a class="link-quiet" href="/blog/">{t.hero.blog}</a>
+          </div>
+          <ul class="stats">
+            {
+              t.hero.stats.map((s) => (
+                <li>
+                  <strong class="num">{s.value}</strong>
+                  <span>{s.label}</span>
+                </li>
+              ))
+            }
+          </ul>
+        </div>
+        <aside class="ledger" aria-labelledby="ledger-title">
+          <h2 id="ledger-title">{t.hero.ledgerTitle}</h2>
+          <ol>
+            {
+              t.hero.ledger.map((r) => (
+                <li>
+                  <span class="v">{r.value}</span>
+                  <span class="l">{r.label}</span>
+                  <span class="w">{r.where}</span>
+                </li>
+              ))
+            }
+          </ol>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="experiencia">
+    <div class="wrap section-grid">
+      <header class="section-head">
+        <h2>{t.experience.title}</h2>
+      </header>
+      <ol class="jobs">
+        {
+          t.experience.items.map((job) => {
+            const [first, ...rest] = job.groups ?? [];
+            return (
+              <li class="job">
+                <div class="job-head">
+                  <h3>{job.role}</h3>
+                  <span class="job-period">{job.period}</span>
+                  <p class="job-where">
+                    {job.company} <span class="muted">/ {job.location}</span>
+                  </p>
+                </div>
+                <div class="job-body">
+                  {job.paragraphs?.map((p) => <p>{p}</p>)}
+                  {first && (
+                    <>
+                      <h4>{first.title}</h4>
+                      <ul>{first.items.map((i) => <li>{i}</li>)}</ul>
+                    </>
+                  )}
+                  {rest.length > 0 && (
+                    <details class="more">
+                      <summary>
+                        <span class="when-closed">{t.ui.showMore}</span>
+                        <span class="when-open">{t.ui.showLess}</span>
+                      </summary>
+                      <div>
+                        {rest.map((g) => (
+                          <>
+                            <h4>{g.title}</h4>
+                            <ul>{g.items.map((i) => <li>{i}</li>)}</ul>
+                          </>
+                        ))}
+                      </div>
+                    </details>
+                  )}
+                </div>
+                <ul class="tags">{job.tags.map((tag) => <li>{tag}</li>)}</ul>
+              </li>
+            );
+          })
+        }
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="cases">
+    <div class="wrap section-grid">
+      <header class="section-head">
+        <h2>{t.cases.title}</h2>
+        <p>{t.cases.intro}</p>
+      </header>
+      <ul class="cases">
+        {
+          t.cases.items.map((c) => {
+            const img = caseImages[c.key];
+            return (
+              <li class="case">
+                <div class="case-media">
+                  <img src={img.src} width={img.width} height={img.height} alt={c.alt} loading="lazy" decoding="async" />
+                </div>
+                <div>
+                  <h3>{c.title}</h3>
+                  <p class="case-summary">{c.summary}</p>
+                  {c.link && (
+                    <a class="case-link" href={c.link} target="_blank" rel="noopener">
+                      {t.cases.visit}: {new URL(c.link).hostname}
+                    </a>
+                  )}
+                  <div class="case-parts">
+                    <div>
+                      <h4>{t.cases.challenge}</h4>
+                      <p>{c.challenge}</p>
+                    </div>
+                    <div>
+                      <h4>{t.cases.solution}</h4>
+                      <p>{c.solution}</p>
+                      {c.solutionItems && <ul>{c.solutionItems.map((i) => <li>{i}</li>)}</ul>}
+                    </div>
+                    {c.results && (
+                      <div>
+                        <h4>{t.cases.results}</h4>
+                        <ul>{c.results.map((i) => <li>{i}</li>)}</ul>
+                      </div>
+                    )}
+                  </div>
+                  <ul class="tags">{c.tags.map((tag) => <li>{tag}</li>)}</ul>
+                </div>
+              </li>
+            );
+          })
+        }
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="formacao">
+    <div class="wrap section-grid">
+      <header class="section-head">
+        <h2>{t.education.title}</h2>
+      </header>
+      <div class="edu-grid">
+        <div class="edu-block">
+          <h3>{t.education.academicTitle}</h3>
+          <ul class="edu-list">
+            {
+              t.education.academic.map((a) => (
+                <li>
+                  <strong>{a.course}</strong>
+                  {a.school}
+                  <span class="edu-meta">
+                    <span class="num">{a.period}</span>
+                    <span class="status">{a.status}</span>
+                  </span>
+                </li>
+              ))
+            }
+          </ul>
+        </div>
+        <div class="edu-block">
+          <h3>{t.education.certsTitle}</h3>
+          <ul class="edu-list">{certifications.map((c) => <li>{c}</li>)}</ul>
+        </div>
+        <div class="edu-block">
+          <h3>{t.education.coursesTitle}</h3>
+          <ul class="edu-list">{t.education.courses.map((c) => <li>{c}</li>)}</ul>
+        </div>
+        <div class="edu-block">
+          <h3>{t.education.languagesTitle}</h3>
+          <ul class="edu-list langs-list">
+            {
+              t.education.languages.map((l) => (
+                <li>
+                  <span style="color:var(--ink);font-weight:600">{l.name}</span>
+                  <span>{l.level}</span>
+                </li>
+              ))
+            }
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="skills">
+    <div class="wrap section-grid">
+      <header class="section-head">
+        <h2>{t.skills.title}</h2>
+      </header>
+      <div>
+        <div class="skill-groups">
+          {
+            t.skills.groups.map((g) => (
+              <div class="skill-group">
+                <h3>{g.name}</h3>
+                <ul>{g.items.map((i) => <li>{i}</li>)}</ul>
+              </div>
+            ))
+          }
+        </div>
+        <h3 class="tools-title">{t.skills.toolsTitle}</h3>
+        <ul class="tags">{tools.map((tool) => <li>{tool}</li>)}</ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="depoimentos">
+    <div class="wrap section-grid">
+      <header class="section-head">
+        <h2>{t.testimonials.title}</h2>
+        <p>{t.testimonials.intro}</p>
+      </header>
+      <ul class="quotes">
+        {
+          t.testimonials.items.map((q) => (
+            <li>
+              <figure class="quote" style="margin:0">
+                <blockquote>{q.quote}</blockquote>
+                <figcaption>
+                  <a href={testimonialLinks[q.key]} target="_blank" rel="noopener">{q.name}</a>
+                  <span>{q.role}</span>
+                </figcaption>
+              </figure>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="blog">
+    <div class="wrap section-grid">
+      <header class="section-head">
+        <h2>{t.blog.title}</h2>
+        <p>{t.blog.intro}</p>
+      </header>
+      <div>
+        {
+          posts.length > 0 ? (
+            <>
+              <PostList posts={posts} showTags={false} />
+              <p class="blog-more">
+                <a class="btn" href="/blog/">{t.blog.all}</a>
+              </p>
+            </>
+          ) : (
+            <div class="empty">
+              <p>{t.blog.empty}</p>
+              <a class="btn" href={site.linkedin} target="_blank" rel="noopener">{t.blog.follow}</a>
+            </div>
+          )
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="section contact" id="contato">
+    <div class="wrap">
+      <h2>{t.contact.title}</h2>
+      <p>{t.contact.text}</p>
+      <ul class="contact-links">
+        {
+          site.email && (
+            <li>
+              <a href={`mailto:${site.email}`}>
+                <span>{t.contact.email}</span>
+                <strong>{site.email}</strong>
+              </a>
+            </li>
+          )
+        }
+        <li>
+          <a href={site.whatsapp} target="_blank" rel="noopener">
+            <span>{t.contact.whatsapp}</span>
+            <strong>{site.whatsappLabel}</strong>
+          </a>
+        </li>
+        <li>
+          <a href={site.linkedin} target="_blank" rel="me noopener">
+            <span>{t.contact.linkedin}</span>
+            <strong>{site.linkedinLabel}</strong>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </section>
+</Base>
