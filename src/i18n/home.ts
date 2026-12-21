@@ -8,8 +8,8 @@ export type Passage = {
   place: string;
   role: string;
   text: string;
-  /** O principal marco da passagem, com o indicador em destaque. */
-  mark?: { value: string; text: string };
+  /** Principais entregas. O que estiver entre **asteriscos** aparece em destaque. */
+  wins?: string[];
 };
 
 export type HomeCase = { key: 'compras' | 'danfe' | 'retiro'; title: string; text: string; link?: string };
@@ -45,30 +45,40 @@ const pt: HomeContent = {
         period: '2026 – hoje',
         place: 'São Paulo, híbrido',
         role: 'Product Lead',
-        text: 'Lidero o domínio Cross: o WOZ, motor de agentes de IA da Octadesk, e as frentes de integrações, automações, novos canais e dados.',
-        mark: {
-          value: '+30 p.p.',
-          text: 'na resolução de conversas com o WOZ 4, a nova geração do motor, que também reduziu o custo mensal do produto em 30%.',
-        },
+        text: 'SaaS conversacional e BSP oficial da Meta. Lidero o domínio Cross: o WOZ, motor de agentes de IA, integrações e automações, novos canais e dados.',
+        wins: [
+          'WOZ 4, nova geração do motor de agentes de IA, com prompt único, tool-calling nativo e memória de sessão: **+30 p.p.** na resolução de conversas e **−30%** no custo mensal do produto.',
+          'Assistente de IA que cria e otimiza agentes com integrações HTTP, com BYOK, multi-LLM e roteamento de modelos por complexidade.',
+          'WhatsApp Payments, API de orquestração de conversas com Meta Business Agent e novos canais (RCS e Telegram).',
+          'CDP interno da companhia, com motor de score e segmentação.',
+        ],
       },
       {
         company: 'Loja do Mecânico',
         period: '2023 – 2025',
         place: 'Barueri – SP',
         role: 'Product Manager → Group Product Manager',
-        text: 'Entrei pelos produtos financeiros e passei a liderar a estratégia dos canais digitais do maior e-commerce de máquinas e ferramentas do Brasil, com um time de 14 pessoas.',
-        mark: {
-          value: 'R$ 900 mil',
-          text: 'a menos por ano ao trocar uma solução terceira por uma ficha técnica própria feita com IA.',
-        },
+        text: 'Liderei a estratégia dos canais digitais (site, app, lojas, PDV e televendas) do maior e-commerce de máquinas e ferramentas do Brasil, com um time de 14 pessoas.',
+        wins: [
+          'Ficha técnica própria feita com IA: **R$ 900 mil por ano** a menos com solução terceira e **28%** menos tempo de cadastro de produtos.',
+          'Pagamentos e antifraude: **+5 p.p.** em cartão de crédito, **R$ 1,2 milhão** a menos em chargeback e conciliação de recebíveis de **50% para 84%**.',
+          'Motor de crédito próprio: **+30%** nas vendas B2B.',
+          'Carrinho abandonado via WhatsApp: **+5 p.p.** de conversão e **+400%** de receita.',
+          'Avaliações com fotos, vídeos e resumos gerados por IA: **+316%** de avaliações por mês.',
+        ],
       },
       {
-        company: 'Cartão de TODOS e Mais TODOS',
+        company: 'Mais TODOS (Grupo Cartão de TODOS)',
         period: '2019 – 2023',
         place: 'Ribeirão Preto – SP',
         role: 'Product Manager → Diretor de Produtos',
-        text: 'Comecei como Product Manager, montei o time de produto da Mais TODOS e cheguei a diretor, com 25 pessoas e toda a linha digital do grupo: app, pagamentos, crédito e bancos PF e PJ.',
-        mark: { value: '5M+', text: 'usuários no SuperApp Cartão de TODOS, que criamos do zero.' },
+        text: 'Fiz o 0 a 1 de uma startup do grupo: estruturei os produtos, a esteira e a área de produto, que chegou a 25 pessoas.',
+        wins: [
+          'Faturamento de **zero a 7 dígitos em 2 anos**.',
+          'SuperApp Cartão de TODOS, liderado de **zero a 4 milhões de usuários**, integrado às clínicas, com **500 mil+** consultas agendadas por mês.',
+          'Todo o ecossistema de pagamentos: gateway com certificação PCI-DSS, motor de recorrência que transaciona **10 dígitos por ano** e cashback closed loop com private label e POS.',
+          'Motor de crédito B2C para procedimentos médicos e odontológicos (**~R$ 10 milhões por ano**) e bancos PF e PJ via BaaS.',
+        ],
       },
       {
         company: 'Genialsoft',
@@ -137,30 +147,40 @@ const en: HomeContent = {
         period: '2026 – now',
         place: 'São Paulo, hybrid',
         role: 'Product Lead',
-        text: 'I lead the Cross domain: WOZ, the AI agent engine at Octadesk, plus integrations, automations, new channels and data.',
-        mark: {
-          value: '+30 p.p.',
-          text: 'in conversation resolution with WOZ 4, the new generation of the engine, which also cut the product’s monthly cost by 30%.',
-        },
+        text: 'Conversational SaaS and official Meta BSP. I lead the Cross domain: WOZ, the AI agent engine, integrations and automations, new channels and data.',
+        wins: [
+          'WOZ 4, the new generation of the AI agent engine, with a single prompt, native tool calling and session memory: **+30 p.p.** in conversation resolution and **−30%** in the product’s monthly cost.',
+          'AI Assistant that builds and tunes agents with HTTP integrations, with BYOK, multi-LLM and model routing by complexity.',
+          'WhatsApp Payments, a conversation orchestration API with Meta Business Agent, and new channels (RCS and Telegram).',
+          'Internal company CDP with a scoring and segmentation engine.',
+        ],
       },
       {
         company: 'Loja do Mecânico',
         period: '2023 – 2025',
         place: 'Barueri, Brazil',
         role: 'Product Manager → Group Product Manager',
-        text: 'I started with financial products and went on to lead digital channel strategy for Brazil’s largest machinery and tools e-commerce, with a team of 14.',
-        mark: {
-          value: 'R$ 900k',
-          text: 'saved per year by replacing a third-party tool with our own AI-built product data sheet.',
-        },
+        text: 'I led digital channel strategy (website, app, stores, POS and telesales) for Brazil’s largest machinery and tools e-commerce, with a team of 14.',
+        wins: [
+          'Our own AI-built product data sheet: **R$ 900k per year** saved on a third-party tool and **28%** less time to register products.',
+          'Payments and anti-fraud: **+5 p.p.** in credit card payments, **R$ 1.2 million** less in chargebacks and receivables reconciliation from **50% to 84%**.',
+          'In-house credit engine: **+30%** in B2B sales.',
+          'Abandoned cart recovery via WhatsApp: **+5 p.p.** conversion and **+400%** revenue.',
+          'Reviews with photos, videos and AI-generated summaries: **+316%** reviews per month.',
+        ],
       },
       {
-        company: 'Cartão de TODOS and Mais TODOS',
+        company: 'Mais TODOS (Cartão de TODOS Group)',
         period: '2019 – 2023',
         place: 'Ribeirão Preto, Brazil',
         role: 'Product Manager → Director of Products',
-        text: 'I started as a Product Manager, built the product team at Mais TODOS and became director, with 25 people and the group’s whole digital line: app, payments, credit and personal and business banking.',
-        mark: { value: '5M+', text: 'users on the Cartão de TODOS SuperApp, which we built from scratch.' },
+        text: 'I took one of the group’s startups from 0 to 1: I set up its products, delivery pipeline and product team, which grew to 25 people.',
+        wins: [
+          'Revenue from **zero to 7 digits in 2 years**.',
+          'Cartão de TODOS SuperApp, led from **zero to 4 million users**, integrated with clinics, with **500k+** appointments booked per month.',
+          'The whole payments ecosystem: a PCI-DSS certified gateway, a recurring billing engine processing **10 digits a year** and closed-loop cashback with private label and POS.',
+          'B2C credit engine for medical and dental procedures (**~R$ 10 million a year**) and personal and business banking via BaaS.',
+        ],
       },
       {
         company: 'Genialsoft',
@@ -229,30 +249,40 @@ const es: HomeContent = {
         period: '2026 – hoy',
         place: 'São Paulo, híbrido',
         role: 'Product Lead',
-        text: 'Lidero el dominio Cross: WOZ, el motor de agentes de IA de Octadesk, y los frentes de integraciones, automatizaciones, nuevos canales y datos.',
-        mark: {
-          value: '+30 p.p.',
-          text: 'en la resolución de conversaciones con WOZ 4, la nueva generación del motor, que además redujo el costo mensual del producto en un 30%.',
-        },
+        text: 'SaaS conversacional y BSP oficial de Meta. Lidero el dominio Cross: WOZ, el motor de agentes de IA, integraciones y automatizaciones, nuevos canales y datos.',
+        wins: [
+          'WOZ 4, la nueva generación del motor de agentes de IA, con prompt único, tool calling nativo y memoria de sesión: **+30 p.p.** en la resolución de conversaciones y **−30%** en el costo mensual del producto.',
+          'Asistente de IA que crea y optimiza agentes con integraciones HTTP, con BYOK, multi-LLM y enrutamiento de modelos por complejidad.',
+          'WhatsApp Payments, API de orquestación de conversaciones con Meta Business Agent y nuevos canales (RCS y Telegram).',
+          'CDP interno de la compañía, con motor de score y segmentación.',
+        ],
       },
       {
         company: 'Loja do Mecânico',
         period: '2023 – 2025',
         place: 'Barueri, Brasil',
         role: 'Product Manager → Group Product Manager',
-        text: 'Entré por los productos financieros y pasé a liderar la estrategia de canales digitales del mayor e-commerce de máquinas y herramientas de Brasil, con un equipo de 14 personas.',
-        mark: {
-          value: 'R$ 900 mil',
-          text: 'menos por año al reemplazar una solución de terceros por una ficha técnica propia hecha con IA.',
-        },
+        text: 'Lideré la estrategia de canales digitales (sitio, app, tiendas, PDV y televentas) del mayor e-commerce de máquinas y herramientas de Brasil, con un equipo de 14 personas.',
+        wins: [
+          'Ficha técnica propia hecha con IA: **R$ 900 mil por año** menos en una solución de terceros y **28%** menos tiempo de registro de productos.',
+          'Pagos y antifraude: **+5 p.p.** en tarjeta de crédito, **R$ 1,2 millones** menos en contracargos y conciliación de cobros de **50% a 84%**.',
+          'Motor de crédito propio: **+30%** en las ventas B2B.',
+          'Carrito abandonado vía WhatsApp: **+5 p.p.** de conversión y **+400%** de ingresos.',
+          'Reseñas con fotos, videos y resúmenes generados por IA: **+316%** de reseñas por mes.',
+        ],
       },
       {
-        company: 'Cartão de TODOS y Mais TODOS',
+        company: 'Mais TODOS (Grupo Cartão de TODOS)',
         period: '2019 – 2023',
         place: 'Ribeirão Preto, Brasil',
         role: 'Product Manager → Director de Productos',
-        text: 'Empecé como Product Manager, armé el equipo de producto de Mais TODOS y llegué a director, con 25 personas y toda la línea digital del grupo: app, pagos, crédito y bancos para personas y empresas.',
-        mark: { value: '5M+', text: 'usuarios en el SuperApp Cartão de TODOS, que creamos desde cero.' },
+        text: 'Hice el 0 a 1 de una startup del grupo: estructuré los productos, el flujo de entrega y el área de producto, que llegó a 25 personas.',
+        wins: [
+          'Facturación de **cero a 7 dígitos en 2 años**.',
+          'SuperApp Cartão de TODOS, liderado de **cero a 4 millones de usuarios**, integrado a las clínicas, con **500 mil+** consultas agendadas por mes.',
+          'Todo el ecosistema de pagos: gateway con certificación PCI-DSS, motor de recurrencia que transacciona **10 dígitos por año** y cashback closed loop con private label y POS.',
+          'Motor de crédito B2C para procedimientos médicos y odontológicos (**~R$ 10 millones por año**) y bancos para personas y empresas vía BaaS.',
+        ],
       },
       {
         company: 'Genialsoft',

@@ -327,17 +327,33 @@ button {
   margin-top: 12px;
   max-width: 62ch;
 }
-.passage-body > .mark {
-  margin-top: 18px;
-  padding: 2px 0 2px 16px;
-  border-left: 2px solid var(--accent);
-  color: var(--ink);
+.wins {
+  margin-top: 16px;
+  max-width: 64ch;
 }
-.mark strong {
+.wins li {
+  position: relative;
+  padding-left: 20px;
+  color: var(--text);
+  font-size: 16px;
+  line-height: 1.6;
+}
+.wins li + li {
+  margin-top: 10px;
+}
+.wins li::before {
+  content: '';
+  position: absolute;
+  left: 2px;
+  top: 0.72em;
+  width: 8px;
+  height: 1.5px;
+  background: var(--faint);
+}
+.wins strong {
   color: var(--accent);
-  font-weight: 650;
+  font-weight: 600;
   font-variant-numeric: tabular-nums;
-  white-space: nowrap;
 }
 
 /* ---------- AI Cases ---------- */
