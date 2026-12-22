@@ -9,7 +9,7 @@ const posts = await getPosts();
 const tags = allTags(posts);
 ---
 
-<Base t={t} title={`Blog | ${site.name}`} description={t.blog.intro} ogImage="/og/blog.png">
+<Base t={t} title={`Blog | ${site.name}`} description={t.blog.intro} ogImage="/og/blog.png" noindex={posts.length === 0}>
   <div class="wrap">
     <header class="page-head">
       <h1>Blog</h1>

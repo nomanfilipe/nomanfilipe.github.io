@@ -2,12 +2,14 @@
 import { site, cvPath } from '../i18n/shared';
 import type { Content } from '../i18n/types';
 import { extra } from '../i18n/extra';
+import { getPosts } from '../lib/posts';
 
 interface Props {
   t: Content;
 }
 const { t } = Astro.props;
 const year = new Date().getFullYear();
+const hasPosts = (await getPosts()).length > 0;
 ---
 
 <footer class="site-footer">
@@ -17,9 +19,8 @@ const year = new Date().getFullYear();
       <a href={site.linkedin} rel="me noopener" target="_blank">LinkedIn</a>
       <a href={site.github} rel="me noopener" target="_blank">GitHub</a>
       <a href={cvPath[t.lang]}>{extra[t.lang].cv.nav}</a>
-      <a href="/blog/">{t.nav.blog}</a>
-      <a href="/rss.xml">{t.footer.rss}</a>
-      <a href="/llms.txt">llms.txt</a>
+      {hasPosts && <a href="/blog/">{t.nav.blog}</a>}
+      {hasPosts && <a href="/rss.xml">{t.footer.rss}</a>}
     </nav>
   </div>
 </footer>

@@ -4,7 +4,7 @@ import Base from '../layouts/Base.astro';
 import { site, certifications, tools, cvPath, homePath } from '../i18n/shared';
 import type { Content } from '../i18n/types';
 import { extra } from '../i18n/extra';
-import { person } from '../lib/schema';
+import { cvGraph } from '../lib/schema';
 
 interface Props {
   t: Content;
@@ -12,17 +12,18 @@ interface Props {
 const { t } = Astro.props;
 const cv = extra[t.lang].cv;
 const host = (u: string) => u.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
-const contact = [cv.location, site.email, site.whatsappLabel, host(site.linkedin), host(site.url)].filter(Boolean);
-const jsonLd = { '@context': 'https://schema.org', ...person(t) };
+const contact = [
+  [{ text: cv.location }, { text: site.whatsappLabel, href: site.whatsapp }, ...(site.email ? [{ text: site.email, href: `mailto:${site.email}` }] : [])],
+  [{ text: host(site.linkedin), href: site.linkedin }, { text: host(site.url), href: site.url }],
+] as { text: string; href?: string }[][];
 ---
 
-<Base t={t} title={cv.title} description={cv.description} alternates={cvPath} type="profile" jsonLd={jsonLd}>
+<Base t={t} title={cv.title} description={cv.description} alternates={cvPath} type="profile" jsonLd={cvGraph(t, t.lang)}>
   <div class="wrap cv-wrap">
     <div class="cv-bar">
       <p>{cv.intro}</p>
       <div class="actions">
-        <button class="btn btn--primary btn--small" type="button" id="cv-print">{cv.print}</button>
-        <a class="btn btn--small" href={site.cv} download>{cv.download}</a>
+        <a class="btn btn--primary btn--small" href={site.cv[t.lang]} download>{cv.download}</a>
         <a class="btn btn--small" href={homePath[t.lang]}>{cv.back}</a>
       </div>
     </div>
@@ -31,12 +32,27 @@ const jsonLd = { '@context': 'https://schema.org', ...person(t) };
       <header>
         <h1>{site.name}</h1>
         <p class="cv-role">{t.hero.role}</p>
-        <p class="cv-contact">{contact.join(' | ')}</p>
+        {
+          contact.map((line) => (
+            <p class="cv-contact">{line.map((c, i) => <>{i > 0 && ' | '}{c.href ? <a href={c.href}>{c.text}</a> : c.text}</>)}</p>
+          ))
+        }
       </header>
 
       <section>
         <h2>{cv.summaryTitle}</h2>
         <p>{cv.summary}</p>
+      </section>
+
+      <section>
+        <h2>{cv.skillsTitle}</h2>
+        {
+          t.skills.groups.map((g) => (
+            <p>
+              <strong>{g.name}:</strong> {g.items.join(', ')}.
+            </p>
+          ))
+        }
       </section>
 
       <section>
@@ -76,39 +92,24 @@ const jsonLd = { '@context': 'https://schema.org', ...person(t) };
       </section>
 
       <section>
+        <h2>{cv.languagesTitle}</h2>
+        <p>{t.education.languages.map((l) => `${l.name}: ${l.level}`).join(' | ')}</p>
+      </section>
+
+      <section>
         <h2>{cv.certsTitle}</h2>
-        <ul>{certifications.map((c) => <li>{c}</li>)}</ul>
+        <p>{certifications.join(' | ')}</p>
       </section>
 
       <section>
         <h2>{cv.coursesTitle}</h2>
-        <ul>{t.education.courses.map((c) => <li>{c}</li>)}</ul>
-      </section>
-
-      <section>
-        <h2>{cv.skillsTitle}</h2>
-        {
-          t.skills.groups.map((g) => (
-            <p>
-              <strong>{g.name}:</strong> {g.items.join(', ')}.
-            </p>
-          ))
-        }
+        <p>{t.education.courses.join(' | ')}</p>
       </section>
 
       <section>
         <h2>{cv.toolsTitle}</h2>
         <p>{tools.join(', ')}.</p>
       </section>
-
-      <section>
-        <h2>{cv.languagesTitle}</h2>
-        <p>{t.education.languages.map((l) => `${l.name} (${l.level})`).join(' | ')}</p>
-      </section>
     </article>
   </div>
 </Base>
-
-<script>
-  document.getElementById('cv-print')?.addEventListener('click', () => window.print());
-</script>
