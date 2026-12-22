@@ -37,11 +37,11 @@ const pt: Extra = {
   },
   summary: {
     title: 'Em resumo',
-    text: 'Luiz Filipe Noman é AI Product Lead e Group Product Manager, com mais de 15 anos liderando produtos digitais de alta complexidade em SaaS conversacional, fintech, saúde e e-commerce. Hoje lidera o domínio Cross da Octadesk (LWSA): o WOZ, motor de agentes de IA generativa (LLMs, RAG, tool calling e MCP), a parceria com a Meta, os novos canais, as integrações e os dados. Já estruturou operações de produto do zero e liderou times de até 25 pessoas.',
+    text: 'Luiz Filipe Noman é AI Product Lead e Group Product Manager, com mais de 10 anos liderando produtos digitais de alta complexidade em SaaS conversacional, fintech, saúde e e-commerce. Hoje lidera o domínio Cross da Octadesk (LWSA): o WOZ, motor de agentes de IA generativa (LLMs, RAG, tool calling e MCP), a parceria com a Meta, os novos canais, as integrações e os dados. Já estruturou operações de produto do zero e liderou times de até 25 pessoas.',
     facts: [
       { label: 'Função atual', value: 'Product Lead na Octadesk (LWSA), desde jan/2026' },
       { label: 'Especialidades', value: 'Agentes de IA e IA generativa, SaaS conversacional, pagamentos e crédito, dados e CDP, e-commerce' },
-      { label: 'Trajetória', value: '15+ anos, 40+ projetos liderados, 5M+ usuários impactados' },
+      { label: 'Trajetória', value: '10+ anos, 40+ projetos liderados, 5M+ usuários impactados' },
       { label: 'Formação', value: 'Pós em IA (UFV), MBA em IA e Data Science (PUC-RS), Sistemas de Informação (UFVJM)' },
       { label: 'Localização', value: 'Bebedouro – SP, Brasil' },
       { label: 'Idiomas', value: 'Português (nativo), inglês (intermediário avançado) e espanhol (intermediário)' },
@@ -53,11 +53,11 @@ const pt: Extra = {
     items: [
       {
         q: 'Quem é Luiz Filipe Noman?',
-        a: 'AI Product Lead e Group Product Manager brasileiro, com mais de 15 anos de experiência em SaaS conversacional, fintech, saúde e e-commerce de alto volume. Hoje é Product Lead na Octadesk (grupo LWSA), onde lidera a frente de agentes de IA, a parceria com a Meta e os novos canais.',
+        a: 'AI Product Lead e Group Product Manager brasileiro, com mais de 10 anos de experiência em SaaS conversacional, fintech, saúde e e-commerce de alto volume. Hoje é Product Lead na Octadesk (grupo LWSA), onde lidera a frente de agentes de IA, a parceria com a Meta e os novos canais.',
       },
       {
         q: 'Que experiência ele tem com agentes de IA e LLMs?',
-        a: 'Lidera o WOZ, motor de agentes de IA generativa da Octadesk, e concebeu o WOZ 4: arquitetura de prompt único com tool calling nativo (function calling), RAG e memória de sessão. Também trabalha com multiagentes, MCP, multi-LLM, engenharia de prompt e de contexto, observabilidade e governança de IA com LGPD.',
+        a: 'Lidera o WOZ, motor de agentes de IA generativa da Octadesk, e concebeu o WOZ 4: arquitetura de prompt único com tool calling nativo (function calling), RAG com embeddings e banco vetorial, guardrails e memória de sessão. Também trabalha com multiagentes, MCP, multi-LLM, engenharia de prompt e de contexto, observabilidade e governança de IA com LGPD.',
       },
       {
         q: 'Como ele mede a qualidade de um produto de IA?',
@@ -86,7 +86,7 @@ const pt: Extra = {
     back: 'Voltar ao site',
     summaryTitle: 'Resumo profissional',
     summary:
-      'AI Product Lead e Group Product Manager com mais de 15 anos de experiência em SaaS conversacional, fintech, saúde e e-commerce de alto volume. Lidero estratégia, discovery e entrega de produtos com IA generativa: agentes de IA com LLMs, RAG, tool calling e MCP, com métricas de qualidade, observabilidade, governança e controle do custo de inferência. Experiência sólida em pagamentos, crédito, plataformas de dados (CDP), integrações e automações. Estruturei áreas de produto do zero, liderei times multidisciplinares de até 25 pessoas e entrego resultado medido em conversão, receita e custo.',
+      'AI Product Lead e Group Product Manager com mais de 10 anos de experiência em SaaS conversacional, fintech, saúde e e-commerce de alto volume. Lidero estratégia, discovery e entrega de produtos com IA generativa: agentes de IA com LLMs, RAG, tool calling e MCP, com guardrails, avaliação de qualidade (evals), observabilidade, governança e controle do custo de inferência. Experiência sólida em pagamentos, crédito, plataformas de dados (CDP), integrações e automações. Estruturei áreas de produto do zero, liderei times multidisciplinares de até 25 pessoas e entrego resultado medido em conversão, receita e custo.',
     experienceTitle: 'Experiência profissional',
     educationTitle: 'Formação acadêmica',
     certsTitle: 'Certificações',
@@ -110,11 +110,11 @@ const en: Extra = {
   },
   summary: {
     title: 'In short',
-    text: 'Luiz Filipe Noman is an AI Product Lead and Group Product Manager with 15+ years leading complex digital products in conversational SaaS, fintech, healthcare and e-commerce. He currently leads the Cross domain at Octadesk (LWSA): WOZ, the generative AI agent engine (LLMs, RAG, tool calling and MCP), the Meta partnership, new channels, integrations and data. He has built product operations from scratch and led teams of up to 25 people.',
+    text: 'Luiz Filipe Noman is an AI Product Lead and Group Product Manager with more than 10 years leading complex digital products in conversational SaaS, fintech, healthcare and e-commerce. He currently leads the Cross domain at Octadesk (LWSA): WOZ, the generative AI agent engine (LLMs, RAG, tool calling and MCP), the Meta partnership, new channels, integrations and data. He has built product operations from scratch and led teams of up to 25 people.',
     facts: [
       { label: 'Current role', value: 'Product Lead at Octadesk (LWSA), since Jan/2026' },
       { label: 'Expertise', value: 'AI agents and generative AI, conversational SaaS, payments and credit, data and CDP, e-commerce' },
-      { label: 'Track record', value: '15+ years, 40+ led projects, 5M+ impacted users' },
+      { label: 'Track record', value: '10+ years, 40+ led projects, 5M+ impacted users' },
       { label: 'Education', value: 'Postgraduate in AI (UFV), MBA in AI and Data Science (PUC-RS), Information Systems (UFVJM)' },
       { label: 'Location', value: 'Bebedouro – SP, Brazil' },
       { label: 'Languages', value: 'Portuguese (native), English (upper intermediate) and Spanish (intermediate)' },
@@ -126,11 +126,11 @@ const en: Extra = {
     items: [
       {
         q: 'Who is Luiz Filipe Noman?',
-        a: 'A Brazilian AI Product Lead and Group Product Manager with 15+ years of experience in conversational SaaS, fintech, healthcare and high-volume e-commerce. He is currently Product Lead at Octadesk (LWSA group), where he leads AI agents, the Meta partnership and new channels.',
+        a: 'A Brazilian AI Product Lead and Group Product Manager with more than 10 years of experience in conversational SaaS, fintech, healthcare and high-volume e-commerce. He is currently Product Lead at Octadesk (LWSA group), where he leads AI agents, the Meta partnership and new channels.',
       },
       {
         q: 'What experience does he have with AI agents and LLMs?',
-        a: 'He leads WOZ, Octadesk’s generative AI agent engine, and designed WOZ 4: a single-prompt architecture with native tool calling (function calling), RAG and session memory. He also works with multi-agent systems, MCP, multi-LLM, prompt and context engineering, observability and AI governance under LGPD, Brazil’s data protection law.',
+        a: 'He leads WOZ, Octadesk’s generative AI agent engine, and designed WOZ 4: a single-prompt architecture with native tool calling (function calling), RAG with embeddings and a vector database, guardrails and session memory. He also works with multi-agent systems, MCP, multi-LLM, prompt and context engineering, observability and AI governance under LGPD, Brazil’s data protection law.',
       },
       {
         q: 'How does he measure the quality of an AI product?',
@@ -159,7 +159,7 @@ const en: Extra = {
     back: 'Back to the site',
     summaryTitle: 'Professional summary',
     summary:
-      'AI Product Lead and Group Product Manager with 15+ years of experience in conversational SaaS, fintech, healthcare and high-volume e-commerce. I lead strategy, discovery and delivery of generative AI products: AI agents built on LLMs, RAG, tool calling and MCP, with quality metrics, observability, governance and inference cost control. Solid background in payments, credit, data platforms (CDP), integrations and automation. I have built product organizations from scratch, led cross-functional teams of up to 25 people and deliver results measured in conversion, revenue and cost.',
+      'AI Product Lead and Group Product Manager with more than 10 years of experience in conversational SaaS, fintech, healthcare and high-volume e-commerce. I lead strategy, discovery and delivery of generative AI products: AI agents built on LLMs, RAG, tool calling and MCP, with guardrails, evals, observability, governance and inference cost control. Solid background in payments, credit, data platforms (CDP), integrations and automation. I have built product organizations from scratch, led cross-functional teams of up to 25 people and deliver results measured in conversion, revenue and cost.',
     experienceTitle: 'Professional experience',
     educationTitle: 'Education',
     certsTitle: 'Certifications',
@@ -183,11 +183,11 @@ const es: Extra = {
   },
   summary: {
     title: 'En resumen',
-    text: 'Luiz Filipe Noman es AI Product Lead y Group Product Manager, con más de 15 años liderando productos digitales de alta complejidad en SaaS conversacional, fintech, salud y e-commerce. Hoy lidera el dominio Cross de Octadesk (LWSA): WOZ, el motor de agentes de IA generativa (LLMs, RAG, tool calling y MCP), la alianza con Meta, los nuevos canales, las integraciones y los datos. Ha estructurado operaciones de producto desde cero y liderado equipos de hasta 25 personas.',
+    text: 'Luiz Filipe Noman es AI Product Lead y Group Product Manager, con más de 10 años liderando productos digitales de alta complejidad en SaaS conversacional, fintech, salud y e-commerce. Hoy lidera el dominio Cross de Octadesk (LWSA): WOZ, el motor de agentes de IA generativa (LLMs, RAG, tool calling y MCP), la alianza con Meta, los nuevos canales, las integraciones y los datos. Ha estructurado operaciones de producto desde cero y liderado equipos de hasta 25 personas.',
     facts: [
       { label: 'Rol actual', value: 'Product Lead en Octadesk (LWSA), desde ene/2026' },
       { label: 'Especialidades', value: 'Agentes de IA e IA generativa, SaaS conversacional, pagos y crédito, datos y CDP, e-commerce' },
-      { label: 'Trayectoria', value: '15+ años, 40+ proyectos liderados, 5M+ usuarios impactados' },
+      { label: 'Trayectoria', value: '10+ años, 40+ proyectos liderados, 5M+ usuarios impactados' },
       { label: 'Formación', value: 'Posgrado en IA (UFV), MBA en IA y Data Science (PUC-RS), Sistemas de Información (UFVJM)' },
       { label: 'Ubicación', value: 'Bebedouro – SP, Brasil' },
       { label: 'Idiomas', value: 'Portugués (nativo), inglés (intermedio avanzado) y español (intermedio)' },
@@ -199,11 +199,11 @@ const es: Extra = {
     items: [
       {
         q: '¿Quién es Luiz Filipe Noman?',
-        a: 'AI Product Lead y Group Product Manager brasileño, con más de 15 años de experiencia en SaaS conversacional, fintech, salud y e-commerce de alto volumen. Hoy es Product Lead en Octadesk (grupo LWSA), donde lidera el frente de agentes de IA, la alianza con Meta y los nuevos canales.',
+        a: 'AI Product Lead y Group Product Manager brasileño, con más de 10 años de experiencia en SaaS conversacional, fintech, salud y e-commerce de alto volumen. Hoy es Product Lead en Octadesk (grupo LWSA), donde lidera el frente de agentes de IA, la alianza con Meta y los nuevos canales.',
       },
       {
         q: '¿Qué experiencia tiene con agentes de IA y LLMs?',
-        a: 'Lidera WOZ, el motor de agentes de IA generativa de Octadesk, y diseñó WOZ 4: arquitectura de prompt único con tool calling nativo (function calling), RAG y memoria de sesión. También trabaja con multiagentes, MCP, multi-LLM, ingeniería de prompts y de contexto, observabilidad y gobernanza de IA con LGPD, la ley brasileña de protección de datos.',
+        a: 'Lidera WOZ, el motor de agentes de IA generativa de Octadesk, y diseñó WOZ 4: arquitectura de prompt único con tool calling nativo (function calling), RAG con embeddings y base de datos vectorial, guardrails y memoria de sesión. También trabaja con multiagentes, MCP, multi-LLM, ingeniería de prompts y de contexto, observabilidad y gobernanza de IA con LGPD, la ley brasileña de protección de datos.',
       },
       {
         q: '¿Cómo mide la calidad de un producto de IA?',
@@ -232,7 +232,7 @@ const es: Extra = {
     back: 'Volver al sitio',
     summaryTitle: 'Resumen profesional',
     summary:
-      'AI Product Lead y Group Product Manager con más de 15 años de experiencia en SaaS conversacional, fintech, salud y e-commerce de alto volumen. Lidero estrategia, discovery y entrega de productos con IA generativa: agentes de IA con LLMs, RAG, tool calling y MCP, con métricas de calidad, observabilidad, gobernanza y control del costo de inferencia. Sólida experiencia en pagos, crédito, plataformas de datos (CDP), integraciones y automatizaciones. Estructuré áreas de producto desde cero, lideré equipos multidisciplinarios de hasta 25 personas y entrego resultados medidos en conversión, ingresos y costo.',
+      'AI Product Lead y Group Product Manager con más de 10 años de experiencia en SaaS conversacional, fintech, salud y e-commerce de alto volumen. Lidero estrategia, discovery y entrega de productos con IA generativa: agentes de IA con LLMs, RAG, tool calling y MCP, con guardrails, evaluación de calidad (evals), observabilidad, gobernanza y control del costo de inferencia. Sólida experiencia en pagos, crédito, plataformas de datos (CDP), integraciones y automatizaciones. Estructuré áreas de producto desde cero, lideré equipos multidisciplinarios de hasta 25 personas y entrego resultados medidos en conversión, ingresos y costo.',
     experienceTitle: 'Experiencia profesional',
     educationTitle: 'Formación académica',
     certsTitle: 'Certificaciones',
