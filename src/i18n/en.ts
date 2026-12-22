@@ -325,25 +325,6 @@ const en: Content = {
         ],
         tags: ['SaaS', 'Public API', 'NF-e', 'DANFE', 'VTEX', 'E-commerce', 'Lovable Cloud', 'Edge Functions', 'Open Tool'],
       },
-      {
-        key: 'retiro',
-        title: 'Retiro Mariah 2026',
-        alt: 'Cover of the Retiro Mariah 2026 case',
-        summary:
-          'Implementation of an event one-page + admin panel. Complete landing page for a religious event with online ticket sales.',
-        link: 'https://retiromariah.com.br/',
-        challenge:
-          'Create a professional digital presence for a spiritual retreat that conveyed credibility, facilitated online ticket sales, payment administration, control and custom email sending.',
-        solution:
-          'Development of a responsive landing page with payment gateway integration (Mercado Pago) and design aligned with the event identity. Built with React, TypeScript and Tailwind CSS.',
-        results: [
-          'Site published and functional in less than 48 hours',
-          'Responsive design optimized for mobile and desktop',
-          'Payment system integration for ticket sales',
-          'Complete admin with ticket management, payments and email sending',
-        ],
-        tags: ['One Page', 'Internal Admin', 'UI/UX', 'Mercado Pago', 'Ticket Management', 'Payment Management', 'Custom Email Management'],
-      },
     ],
   },
   skills: {
