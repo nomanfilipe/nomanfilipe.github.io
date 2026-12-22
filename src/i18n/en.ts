@@ -537,7 +537,7 @@ const en: Content = {
   },
   contact: {
     title: "Let's talk?",
-    text: "I'm open to new opportunities and conversations about digital products and projects.",
+    text: 'I enjoy exchanging ideas about product, AI agents and digital projects. Reach me wherever you prefer.',
     email: 'Email',
     whatsapp: 'WhatsApp',
     linkedin: 'LinkedIn',
