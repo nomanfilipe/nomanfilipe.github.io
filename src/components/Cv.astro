@@ -1,10 +1,9 @@
 ---
-// Currículo em texto puro: uma coluna, títulos padrão e datas consistentes, para leitura por ATS e impressão em PDF.
-import Base from '../layouts/Base.astro';
-import { site, certifications, tools, cvPath, homePath } from '../i18n/shared';
+// Modelo do currículo em PDF. Esta página só existe para ser impressa por scripts/cv-pdf.mjs na publicação;
+// no site publicado, /cv/ leva direto para o PDF. Uma coluna, texto selecionável e títulos padrão, para leitura por ATS.
+import { site, certifications, tools, htmlLang } from '../i18n/shared';
 import type { Content } from '../i18n/types';
 import { extra } from '../i18n/extra';
-import { cvGraph } from '../lib/schema';
 
 interface Props {
   t: Content;
@@ -12,107 +11,240 @@ interface Props {
 const { t } = Astro.props;
 const cv = extra[t.lang].cv;
 const host = (u: string) => u.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
-const contact = [
-  [{ text: cv.location }, { text: site.whatsappLabel, href: site.whatsapp }, ...(site.email ? [{ text: site.email, href: `mailto:${site.email}` }] : [])],
-  [{ text: host(site.linkedin), href: site.linkedin }, { text: host(site.url), href: site.url }],
-] as { text: string; href?: string }[][];
+const contact: { text: string; href?: string }[] = [
+  { text: cv.location },
+  { text: site.whatsappLabel, href: site.whatsapp },
+  ...(site.email ? [{ text: site.email, href: `mailto:${site.email}` }] : []),
+  { text: host(site.linkedin), href: site.linkedin },
+  { text: host(site.url), href: site.url },
+];
+// Texto simples com **destaques** (os números). Palavras com hífen (e-commerce, fine-tuning) não quebram de linha.
+const rich = (text: string) =>
+  text
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+    .replace(/[\p{L}\d]+(?:-[\p{L}\d]+)+/gu, '<span class="keep">$&</span>');
 ---
 
-<Base t={t} title={cv.title} description={cv.description} alternates={cvPath} type="profile" jsonLd={cvGraph(t, t.lang)}>
-  <div class="wrap cv-wrap">
-    <div class="cv-bar">
-      <p>{cv.intro}</p>
-      <div class="actions">
-        <a class="btn btn--primary btn--small" href={site.cv[t.lang]} download>{cv.download}</a>
-        <a class="btn btn--small" href={homePath[t.lang]}>{cv.back}</a>
-      </div>
-    </div>
+<!doctype html>
+<html lang={htmlLang[t.lang]}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{cv.title}</title>
+    <meta name="description" content={cv.description} />
+    <meta name="author" content={site.name} />
+    <meta name="robots" content="noindex, follow" />
+  </head>
+  <body>
+    <header>
+      <h1>{site.name}</h1>
+      <p class="role">{t.hero.role}</p>
+      <p class="contact">
+        {contact.map((c, i) => <>{i > 0 && ' | '}<span class="keep">{c.href ? <a href={c.href}>{c.text}</a> : c.text}</span></>)}
+      </p>
+    </header>
 
-    <article class="cv-paper">
-      <header>
-        <h1>{site.name}</h1>
-        <p class="cv-role">{t.hero.role}</p>
-        {
-          contact.map((line) => (
-            <p class="cv-contact">{line.map((c, i) => <>{i > 0 && ' | '}{c.href ? <a href={c.href}>{c.text}</a> : c.text}</>)}</p>
-          ))
-        }
-      </header>
+    <section>
+      <h2>{cv.summaryTitle}</h2>
+      <p set:html={rich(cv.summary)} />
+    </section>
 
-      <section>
-        <h2>{cv.summaryTitle}</h2>
-        <p>{cv.summary}</p>
-      </section>
-
-      <section>
-        <h2>{cv.skillsTitle}</h2>
-        {
-          t.skills.groups.map((g) => (
-            <p>
-              <strong>{g.name}:</strong>{' '}
-              {g.items.map((it, i) => (
-                <Fragment>{i > 0 && ' '}<span class="cv-skill">{it}{i < g.items.length - 1 ? ',' : '.'}</span></Fragment>
-              ))}
-            </p>
-          ))
-        }
-      </section>
-
-      <section>
-        <h2>{cv.experienceTitle}</h2>
-        {
-          t.experience.items.map((job) => (
-            <div>
-              <h3>
-                {job.role} | {job.company}
-              </h3>
-              <p class="cv-meta">
-                {job.location} | {job.period}
-              </p>
-              {job.paragraphs?.map((p) => <p>{p}</p>)}
-              {job.groups?.map((g) => (
-                <>
-                  <h4>{g.title}</h4>
-                  <ul>{g.items.map((i) => <li>{i}</li>)}</ul>
-                </>
-              ))}
+    <section>
+      <h2>{cv.experienceTitle}</h2>
+      {
+        t.experience.items.map((job) => (
+          <article>
+            <div class="job">
+              <h3>{job.role}</h3>
+              <p class="when">{job.period}</p>
             </div>
-          ))
-        }
-      </section>
+            <p class="company"><strong>{job.company}</strong> | {job.location}</p>
+            {job.paragraphs?.map((p) => <p set:html={rich(p)} />)}
+            {job.groups?.map((g) => <ul>{g.items.map((i) => <li set:html={rich(i)} />)}</ul>)}
+          </article>
+        ))
+      }
+    </section>
 
-      <section>
-        <h2>{cv.educationTitle}</h2>
-        <ul>
-          {
-            t.education.academic.map((a) => (
-              <li>
-                <strong>{a.course}</strong>, {a.school} | <span class="cv-skill">{a.period}</span>
-              </li>
-            ))
-          }
-        </ul>
-      </section>
+    <section class="whole">
+      <h2>{cv.skillsTitle}</h2>
+      {
+        t.skills.groups.map((g) => (
+          <p class="skills">
+            <strong>{g.name}:</strong>{' '}
+            {g.items.map((it, i) => <><span class="keep">{it}{i < g.items.length - 1 ? ',' : '.'}</span>{' '}</>)}
+          </p>
+        ))
+      }
+      <p class="skills">
+        <strong>{cv.toolsTitle}:</strong>{' '}
+        {tools.map((it, i) => <><span class="keep">{it}{i < tools.length - 1 ? ',' : '.'}</span>{' '}</>)}
+      </p>
+    </section>
 
-      <section>
-        <h2>{cv.languagesTitle}</h2>
-        <p>{t.education.languages.map((l) => `${l.name}: ${l.level}`).join(' | ')}</p>
-      </section>
+    <section>
+      <h2>{cv.educationTitle}</h2>
+      {
+        t.education.academic.map((a) => (
+          <article class="course">
+            <div class="job">
+              <h3>{a.course}</h3>
+              <p class="when">{a.period}</p>
+            </div>
+            <p class="company">{a.school}</p>
+          </article>
+        ))
+      }
+    </section>
 
-      <section>
-        <h2>{cv.certsTitle}</h2>
-        <p>{certifications.join(' | ')}</p>
-      </section>
+    <section>
+      <h2>{cv.certsTitle}</h2>
+      <p>{certifications.map((c, i) => <><span class="keep">{c}{i < certifications.length - 1 && ' |'}</span>{' '}</>)}</p>
+    </section>
 
-      <section>
-        <h2>{cv.coursesTitle}</h2>
-        <p>{t.education.courses.join(' | ')}</p>
-      </section>
+    <section>
+      <h2>{cv.coursesTitle}</h2>
+      <p>{t.education.courses.map((c, i) => <><span class="keep">{c}{i < t.education.courses.length - 1 && ' |'}</span>{' '}</>)}</p>
+    </section>
 
-      <section>
-        <h2>{cv.toolsTitle}</h2>
-        <p>{tools.join(', ')}.</p>
-      </section>
-    </article>
-  </div>
-</Base>
+    <section>
+      <h2>{cv.languagesTitle}</h2>
+      <p>{t.education.languages.map((l) => `${l.name}: ${l.level}`).join(' | ')}</p>
+    </section>
+  </body>
+</html>
+
+<style is:global>
+  @page {
+    size: A4;
+    margin: 13mm 15mm 13mm;
+  }
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  html {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  body {
+    max-width: 180mm;
+    margin-inline: auto;
+    color: #1d2230;
+    /* Fonte padrão, embutida no PDF como texto comum: qualquer ATS lê. */
+    font-family: Arial, 'Liberation Sans', Helvetica, sans-serif;
+    font-variant-ligatures: none;
+    font-size: 9.6pt;
+    line-height: 1.38;
+  }
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+  strong {
+    font-weight: 700;
+    color: #10131c;
+  }
+  .keep {
+    white-space: nowrap;
+  }
+  header {
+    padding-bottom: 8pt;
+    border-bottom: 1.5pt solid #2f4fe0;
+  }
+  h1 {
+    color: #10131c;
+    font-size: 23pt;
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+  }
+  .role {
+    margin-top: 3pt;
+    color: #2f4fe0;
+    font-size: 12pt;
+    font-weight: 700;
+  }
+  .contact {
+    margin-top: 4pt;
+    color: #4a5163;
+    font-size: 8.8pt;
+  }
+  section {
+    margin-top: 11pt;
+  }
+  .whole {
+    break-inside: avoid;
+  }
+  h2 {
+    margin-bottom: 4pt;
+    color: #2f4fe0;
+    font-size: 9.4pt;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    break-after: avoid;
+  }
+  article {
+    margin-top: 8pt;
+  }
+  h2 + article {
+    margin-top: 0;
+  }
+  .job {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12pt;
+    break-after: avoid;
+  }
+  h3 {
+    color: #10131c;
+    font-size: 10.4pt;
+    font-weight: 700;
+    line-height: 1.3;
+  }
+  .when {
+    flex: none;
+    color: #4a5163;
+    font-size: 8.8pt;
+    font-weight: 700;
+  }
+  .company {
+    color: #4a5163;
+    break-after: avoid;
+  }
+  .company + p {
+    margin-top: 2pt;
+  }
+  ul {
+    margin-top: 2.5pt;
+    padding-left: 11pt;
+    list-style-type: '•  ';
+  }
+  li {
+    margin-top: 1.6pt;
+    break-inside: avoid;
+  }
+  li::marker {
+    color: #2f4fe0;
+  }
+  p {
+    orphans: 3;
+    widows: 3;
+  }
+  .skills + .skills {
+    margin-top: 3pt;
+  }
+  .course {
+    margin-top: 4pt;
+  }
+  .course h3 {
+    font-size: 9.4pt;
+    font-weight: 700;
+  }
+</style>

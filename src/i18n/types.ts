@@ -7,11 +7,9 @@ export type Experience = {
   company: string;
   location: string;
   period: string;
-  /** Parágrafos de resumo (usado na Octadesk). */
+  /** Abertura do cargo. O que estiver entre **asteriscos** sai em negrito no PDF. */
   paragraphs?: string[];
-  /** Primeiro grupo aparece aberto; os demais ficam em "ver mais". */
   groups?: ExperienceGroup[];
-  tags: string[];
 };
 
 export type Case = {

@@ -1,5 +1,5 @@
 ---
-import { site, homePath, cvPath, langs, type Lang } from '../i18n/shared';
+import { site, homePath, langs, type Lang } from '../i18n/shared';
 import type { Content } from '../i18n/types';
 import { home } from '../i18n/home';
 import { getPosts } from '../lib/posts';
@@ -19,7 +19,6 @@ const links = [
   { href: `${base}#trajetoria`, label: n.journey },
   { href: `${base}#cases`, label: n.cases },
   ...(hasPosts ? [{ href: '/blog/', label: n.blog, current: path.startsWith('/blog') }] : []),
-  { href: cvPath[t.lang], label: n.cv, current: path.endsWith('/cv/') },
   { href: `${base}#contato`, label: n.contact },
 ];
 ---
@@ -29,6 +28,8 @@ const links = [
     <a class="brand" href={homePath[t.lang]}>{site.name}</a>
     <nav class="nav" id="site-nav" aria-label={t.ui.menu}>
       {links.map((l) => <a href={l.href} aria-current={l.current ? 'page' : undefined}>{l.label}</a>)}
+      {/* No celular o botão do topo não cabe: o PDF entra no menu. */}
+      <a class="nav-cv" href={site.cv[t.lang]} target="_blank" rel="noopener">{n.cv}</a>
     </nav>
     <div class="tools">
       {
