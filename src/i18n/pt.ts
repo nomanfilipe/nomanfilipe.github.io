@@ -181,7 +181,7 @@ const pt: Content = {
           {
             title: 'Principais entregas e responsabilidades',
             items: [
-              'Criei e lancei os primeiros produtos da companhia (0 a 1), da ideação ao crescimento do faturamento para a escala de R$ 1 bilhão.',
+              'Criei e lancei os primeiros produtos da startup (0 a 1), da ideação ao mercado: de zero a 7 dígitos de faturamento em 2 anos.',
               'Contratei e liderei o time de produto, com foco na jornada do cliente e na experiência omnichannel.',
               'Defini estratégias de personalização, fidelização e satisfação do cliente (Customer Experience).',
               'Implantei métricas de engajamento e satisfação (F4P, CSAT e NPS) para orientar a melhoria contínua dos produtos.',
@@ -284,19 +284,20 @@ const pt: Content = {
     items: [
       {
         key: 'cotacao',
-        title: 'Agente de cotação para farmácias',
+        title: 'Agente de cotação e compras para farmácias',
         alt: 'Comparativo de preços por fornecedor montado pelo agente de cotação',
         summary:
-          'Agente de IA que lê a lista de reposição da farmácia, entra nos sistemas de pedido de mais de 20 fornecedores, consulta o preço de cada medicamento e entrega um comparativo lado a lado. Roda sozinho toda noite e deixa a cotação pronta para a compra do dia seguinte.',
+          'Agente de IA que lê a lista de reposição da farmácia, entra nos sistemas de pedido de mais de 20 fornecedores, consulta o preço de cada medicamento, monta um comparativo lado a lado e faz o pedido. Roda toda noite, da cotação à compra.',
         challenge:
-          'Comprar bem define a margem da farmácia, mas cotar é manual: cada fornecedor tem um portal ou programa de pedido diferente, com login, catálogo e condição de pagamento próprios. Comparar item a item, fornecedor por fornecedor, é um trabalho lento e repetitivo.',
-        solution: 'Agente de IA autônomo que faz a cotação de ponta a ponta:',
+          'Comprar bem define a margem da farmácia, mas cotar e comprar é manual: cada fornecedor tem um portal ou programa de pedido diferente, com login, catálogo e condição de pagamento próprios. Comparar item a item, fornecedor por fornecedor, é um trabalho lento e repetitivo.',
+        solution: 'Agente de IA autônomo que cuida da compra de ponta a ponta:',
         solutionItems: [
           'Lê a lista do que precisa ser comprado direto da tela de reposição do sistema de gestão de compras',
           'Navega nos portais de pedido e em programas instalados no computador, como um comprador faria',
           'Consulta o preço de cada medicamento em mais de 20 fornecedores, com a condição de pagamento de cada um',
           'Monta um relatório com uma coluna de preço por fornecedor e salva em pasta compartilhada',
-          'Roda todos os dias à noite, sem intervenção',
+          'Faz o pedido no sistema do fornecedor',
+          'Roda todos os dias à noite',
         ],
         tags: ['Agentes de IA', 'Automação de navegador', 'Computer use', 'Compras', 'Varejo farmacêutico'],
       },

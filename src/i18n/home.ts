@@ -135,8 +135,8 @@ const pt: HomeContent = {
     items: [
       {
         key: 'cotacao',
-        title: 'Agente de cotação para farmácias',
-        text: 'Agente de IA que lê a lista de reposição da farmácia, entra nos sistemas de pedido de mais de 20 fornecedores, consulta o preço de cada medicamento e entrega um comparativo lado a lado. Roda sozinho toda noite e deixa a cotação pronta para a compra do dia seguinte.',
+        title: 'Agente de cotação e compras para farmácias',
+        text: 'Agente de IA que lê a lista de reposição da farmácia, entra nos sistemas de pedido de mais de 20 fornecedores, consulta o preço de cada medicamento, monta um comparativo lado a lado e faz o pedido. Roda toda noite, da cotação à compra.',
       },
       {
         key: 'voos',
@@ -278,8 +278,8 @@ const en: HomeContent = {
     items: [
       {
         key: 'cotacao',
-        title: 'Price quoting agent for pharmacies',
-        text: 'An AI agent that reads the pharmacy’s restock list, logs into the ordering systems of more than 20 suppliers, checks the price of each medicine and delivers a side-by-side comparison. It runs on its own every night and leaves the quote ready for the next day’s purchase.',
+        title: 'Quoting and purchasing agent for pharmacies',
+        text: 'An AI agent that reads the pharmacy’s restock list, logs into the ordering systems of more than 20 suppliers, checks the price of each medicine, builds a side-by-side comparison and places the order. It runs every night, from quote to purchase.',
       },
       {
         key: 'voos',
@@ -421,8 +421,8 @@ const es: HomeContent = {
     items: [
       {
         key: 'cotacao',
-        title: 'Agente de cotización para farmacias',
-        text: 'Agente de IA que lee la lista de reposición de la farmacia, entra en los sistemas de pedido de más de 20 proveedores, consulta el precio de cada medicamento y entrega un comparativo lado a lado. Funciona solo todas las noches y deja la cotización lista para la compra del día siguiente.',
+        title: 'Agente de cotización y compras para farmacias',
+        text: 'Agente de IA que lee la lista de reposición de la farmacia, entra en los sistemas de pedido de más de 20 proveedores, consulta el precio de cada medicamento, arma un comparativo lado a lado y hace el pedido. Funciona todas las noches, de la cotización a la compra.',
       },
       {
         key: 'voos',
