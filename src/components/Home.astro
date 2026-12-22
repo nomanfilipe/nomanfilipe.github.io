@@ -52,7 +52,7 @@ const icon = {
     <div class="wrap">
       <h1>{site.name}</h1>
       <p class="hero-role">{h.role}</p>
-      <p class="hero-pitch" set:html={rich(h.pitch)} />
+      {h.pitch.split('\n\n').map((para) => <p class="hero-pitch" set:html={rich(para)} />)}
       <div class="hero-actions">
         <a class="btn btn--primary btn--lg" href={site.cv[t.lang]} download><Fragment set:html={icon.download} />{t.hero.cv}</a>
         <a class="btn btn--lg" href="#contato"><Fragment set:html={icon.chat} />{h.cta.talk}</a>

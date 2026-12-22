@@ -49,7 +49,7 @@ export type HomeContent = {
 const pt: HomeContent = {
   role: 'AI Product Lead | Head de Produto',
   pitch:
-    'Sou AI Product Lead e Head de Produto, com mais de 10 anos de experiência em SaaS conversacional, fintech, saúde e e-commerce de alto volume. Hoje lidero o **domínio Cross** da Octadesk (LWSA): **agentes de IA**, **integrações e automações**, a parceria com a **Meta** e os **novos canais**. Já liderei times de produto de até **25 pessoas** e entrego resultado medido em conversão, receita e custo.',
+    'Mais de 10 anos de experiência em gestão de produtos: SaaS conversacional, fintech, saúde, e-commerce e marketplace de alto volume. Atualmente lidero o **domínio Cross** da Octadesk (LWSA): **agentes de IA**, **integrações e automações**, a parceria com a **Meta** e os **novos canais**.\n\nJá montei do zero e liderei times de produto de até **25 pessoas**. Entrego produto com resultado medido em conversão, receita e custo.',
   cta: { talk: 'Vamos conversar', linkedin: 'LinkedIn' },
   nav: { journey: 'Trajetória', cases: 'Cases', blog: 'Blog', cv: 'Currículo', contact: 'Contato' },
   value: {
@@ -268,7 +268,7 @@ const pt: HomeContent = {
 const en: HomeContent = {
   role: 'AI Product Lead | Head of Product',
   pitch:
-    'I am an AI Product Lead and Head of Product with more than 10 years of experience in conversational SaaS, fintech, healthcare and high-volume e-commerce. Today I lead the **Cross domain** at Octadesk (LWSA): **AI agents**, **integrations and automation**, the **Meta** partnership and **new channels**. I have led product teams of up to **25 people** and deliver results measured in conversion, revenue and cost.',
+    'More than 10 years of experience in product management: conversational SaaS, fintech, healthcare, and high-volume e-commerce and marketplaces. I currently lead the **Cross domain** at Octadesk (LWSA): **AI agents**, **integrations and automation**, the **Meta** partnership and **new channels**.\n\nI have built product teams from the ground up and led teams of up to **25 people**. I ship products with results measured in conversion, revenue and cost.',
   cta: { talk: 'Let’s talk', linkedin: 'LinkedIn' },
   nav: { journey: 'Experience', cases: 'Cases', blog: 'Blog', cv: 'Resume', contact: 'Contact' },
   value: {
@@ -487,7 +487,7 @@ const en: HomeContent = {
 const es: HomeContent = {
   role: 'AI Product Lead | Head de Producto',
   pitch:
-    'Soy AI Product Lead y Head de Producto, con más de 10 años de experiencia en SaaS conversacional, fintech, salud y e-commerce de alto volumen. Hoy lidero el **dominio Cross** de Octadesk (LWSA): **agentes de IA**, **integraciones y automatizaciones**, la alianza con **Meta** y los **nuevos canales**. He liderado equipos de producto de hasta **25 personas** y entrego resultados medidos en conversión, ingresos y costo.',
+    'Más de 10 años de experiencia en gestión de productos: SaaS conversacional, fintech, salud, e-commerce y marketplace de alto volumen. Actualmente lidero el **dominio Cross** de Octadesk (LWSA): **agentes de IA**, **integraciones y automatizaciones**, la alianza con **Meta** y los **nuevos canales**.\n\nHe armado desde cero y liderado equipos de producto de hasta **25 personas**. Entrego productos con resultados medidos en conversión, ingresos y costo.',
   cta: { talk: 'Conversemos', linkedin: 'LinkedIn' },
   nav: { journey: 'Trayectoria', cases: 'Cases', blog: 'Blog', cv: 'CV', contact: 'Contacto' },
   value: {
