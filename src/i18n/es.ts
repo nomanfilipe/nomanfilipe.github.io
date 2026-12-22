@@ -41,7 +41,7 @@ const es: Content = {
     ledgerTitle: 'Algunos resultados',
     ledger: [
       { value: '+30 p.p.', label: 'en la tasa de resolución de conversaciones con WOZ 4', where: 'Octadesk' },
-      { value: '−30%', label: 'en el costo mensual del producto WOZ', where: 'Octadesk' },
+      { value: '−35%', label: 'en el costo mensual del producto WOZ', where: 'Octadesk' },
       { value: '5M+', label: 'usuarios en el SuperApp Cartão de TODOS, creado desde cero', where: 'Mais TODOS' },
       { value: 'R$ 900k', label: 'ahorrados por año con una ficha técnica propia hecha con IA', where: 'Loja do Mecânico' },
       { value: '+316%', label: 'en evaluaciones de productos por mes', where: 'Loja do Mecânico' },
@@ -63,7 +63,7 @@ const es: Content = {
           {
             title: 'Principales entregas y resultados',
             items: [
-              'Concepción y liderazgo de WOZ 4, la nueva generación del motor de agentes de IA: reemplacé un pipeline de micro-prompts encadenados (clasificador de intención → recolección → búsqueda → respuesta) por una arquitectura de prompt único con tool-calling nativo (búsqueda semántica en base de conocimiento, recolección de datos, ejecución de tareas automatizadas, transferencia y cierre) y memoria de sesión stateful. Resultado: +30 p.p. en la resolución de conversaciones y reducción del 30% en el costo mensual del producto.',
+              'Concepción y liderazgo de WOZ 4, la nueva generación del motor de agentes de IA: reemplacé un pipeline de micro-prompts encadenados (clasificador de intención → recolección → búsqueda → respuesta) por una arquitectura de prompt único con tool-calling nativo (búsqueda semántica en base de conocimiento, recolección de datos, ejecución de tareas automatizadas, transferencia y cierre) y memoria de sesión stateful. Resultado: +30 p.p. en la resolución de conversaciones y reducción del 35% en el costo mensual del producto.',
               'Asistente de IA: un chat interno que actúa como arquitecto de soluciones conversacional, creando y optimizando agentes de IA con integraciones HTTP.',
               'BYOK, multi-LLM y enrutamiento de LLMs por complejidad.',
               'WhatsApp Payments e integración de pagos en otros canales, como Telegram, RCS e Instagram.',
