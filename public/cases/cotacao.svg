@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Comparativo de preços por fornecedor montado pelo agente de cotação (dados ilustrativos)</title>
+<rect width="960" height="600" fill="#eef4f1"/>
+<text x="40" y="64" font-size="30" font-weight="700" fill="#11141a">Cotação da noite</text>
+<text x="40" y="94" font-size="17" fill="#4d5563">Menor preço de cada item da lista de reposição</text>
+<rect x="742" y="40" width="178" height="40" rx="20" fill="#0f7a46"/>
+<circle cx="764" cy="60" r="6" fill="#b9f0d0"/>
+<text x="780" y="66" font-size="16" font-weight="700" fill="#ffffff">Agente concluiu</text>
+<rect x="40" y="122" width="880" height="396" rx="16" fill="#ffffff" stroke="#dbe5df"/>
+<text x="64" y="160" font-size="15" font-weight="700" fill="#5d6370">Medicamento</text>
+<text x="518" y="160" font-size="15" font-weight="700" fill="#5d6370" text-anchor="end">Fornec. A</text>
+<text x="642" y="160" font-size="15" font-weight="700" fill="#5d6370" text-anchor="end">Fornec. B</text>
+<text x="766" y="160" font-size="15" font-weight="700" fill="#5d6370" text-anchor="end">Fornec. C</text>
+<text x="890" y="160" font-size="15" font-weight="700" fill="#5d6370" text-anchor="end">Fornec. D</text>
+<line x1="64" y1="178" x2="896" y2="178" stroke="#e8edea"/>
+<text x="64" y="212" font-size="18" font-weight="600" fill="#11141a">Losartana 50 mg, 30 comp.</text>
+<text x="518" y="212" font-size="17" font-weight="400" fill="#4d5563" text-anchor="end">R$ 4,18</text>
+<rect x="562" y="188" width="92" height="36" rx="9" fill="#d9f2e3"/>
+<text x="642" y="212" font-size="17" font-weight="700" fill="#0f6b3d" text-anchor="end">R$ 3,92</text>
+<text x="766" y="212" font-size="17" font-weight="400" fill="#4d5563" text-anchor="end">R$ 4,35</text>
+<text x="890" y="212" font-size="17" font-weight="400" fill="#4d5563" text-anchor="end">R$ 4,07</text>
+<line x1="64" y1="233" x2="896" y2="233" stroke="#e8edea"/>
+<text x="64" y="267" font-size="18" font-weight="600" fill="#11141a">Dipirona 500 mg, 20 comp.</text>
+<text x="518" y="267" font-size="17" font-weight="400" fill="#4d5563" text-anchor="end">R$ 3,60</text>
+<text x="642" y="267" font-size="17" font-weight="400" fill="#4d5563" text-anchor="end">R$ 3,74</text>
+<rect x="686" y="243" width="92" height="36" rx="9" fill="#d9f2e3"/>
+<text x="766" y="267" font-size="17" font-weight="700" fill="#0f6b3d" text-anchor="end">R$ 3,29</text>
+<text x="890" y="267" font-size="17" font-weight="400" fill="#4d5563" text-anchor="end">R$ 3,51</text>
+<line x1="64" y1="288" x2="896" y2="288" stroke="#e8edea"/>
+<text x="64" y="322" font-size="18" font-weight="600" fill="#11141a">Omeprazol 20 mg, 28 cáps.</text>
+<text x="518" y="322" font-size="17" font-weight="400" fill="#4d5563" text-anchor="end">R$ 6,12</text>
+<text x="642" y="322" font-size="17" font-weight="400" fill="#4d5563" text-anchor="end">R$ 5,98</text>
+<text x="766" y="322" font-size="17" font-weight="400" fill="#4d5563" text-anchor="end">R$ 6,40</text>
+<rect x="810" y="298" width="92" height="36" rx="9" fill="#d9f2e3"/>
+<text x="890" y="322" font-size="17" font-weight="700" fill="#0f6b3d" text-anchor="end">R$ 5,71</text>
+<line x1="64" y1="343" x2="896" y2="343" stroke="#e8edea"/>
+<text x="64" y="377" font-size="18" font-weight="600" fill="#11141a">Metformina 850 mg, 30 comp.</text>
+<text x="518" y="377" font-size="17" font-weight="400" fill="#4d5563" text-anchor="end">R$ 4,95</text>
+<rect x="562" y="353" width="92" height="36" rx="9" fill="#d9f2e3"/>
+<text x="642" y="377" font-size="17" font-weight="700" fill="#0f6b3d" text-anchor="end">R$ 4,62</text>
+<text x="766" y="377" font-size="17" font-weight="400" fill="#4d5563" text-anchor="end">R$ 4,80</text>
+<text x="890" y="377" font-size="17" font-weight="400" fill="#4d5563" text-anchor="end">R$ 4,88</text>
+<line x1="64" y1="398" x2="896" y2="398" stroke="#e8edea"/>
+<text x="64" y="432" font-size="18" font-weight="600" fill="#11141a">Amoxicilina 500 mg, 21 cáps.</text>
+<text x="518" y="432" font-size="17" font-weight="400" fill="#4d5563" text-anchor="end">R$ 11,30</text>
+<text x="642" y="432" font-size="17" font-weight="400" fill="#4d5563" text-anchor="end">R$ 11,85</text>
+<rect x="686" y="408" width="92" height="36" rx="9" fill="#d9f2e3"/>
+<text x="766" y="432" font-size="17" font-weight="700" fill="#0f6b3d" text-anchor="end">R$ 10,94</text>
+<text x="890" y="432" font-size="17" font-weight="400" fill="#4d5563" text-anchor="end">R$ 11,42</text>
+<line x1="64" y1="453" x2="896" y2="453" stroke="#e8edea"/>
+<text x="64" y="487" font-size="18" font-weight="600" fill="#11141a">Sinvastatina 20 mg, 30 comp.</text>
+<text x="518" y="487" font-size="17" font-weight="400" fill="#4d5563" text-anchor="end">R$ 5,44</text>
+<text x="642" y="487" font-size="17" font-weight="400" fill="#4d5563" text-anchor="end">R$ 5,63</text>
+<text x="766" y="487" font-size="17" font-weight="400" fill="#4d5563" text-anchor="end">R$ 5,70</text>
+<rect x="810" y="463" width="92" height="36" rx="9" fill="#d9f2e3"/>
+<text x="890" y="487" font-size="17" font-weight="700" fill="#0f6b3d" text-anchor="end">R$ 5,27</text>
+<text x="40" y="558" font-size="17" font-weight="700" fill="#11141a">Mais de 20 fornecedores consultados</text>
+<text x="920" y="558" font-size="15" fill="#5d6370" text-anchor="end">Dados ilustrativos</text>
+</svg>
