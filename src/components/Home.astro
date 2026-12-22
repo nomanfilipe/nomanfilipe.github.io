@@ -102,6 +102,29 @@ const icon = {
                 </div>
               </div>
               <p class="role-text">{p.text}</p>
+              {p.steps && (
+                <ol class="steps">
+                  {p.steps.map((s) => (
+                    <li>
+                      <div class="step-head">
+                        <h4>{s.role}</h4>
+                        <span class="step-when">{s.period}</span>
+                      </div>
+                      <p>{s.text}</p>
+                      {s.wins.length > 0 && (
+                        <ul class="wins">
+                          {s.wins.map((w) => (
+                            <li>
+                              <span class="tick" set:html={icon.check} />
+                              <span set:html={richWin(w)} />
+                            </li>
+                          ))}
+                        </ul>
+                      )}
+                    </li>
+                  ))}
+                </ol>
+              )}
               {p.wins && (
                 <>
                   <h4 class="wins-label">{h.journey.winsLabel}</h4>
