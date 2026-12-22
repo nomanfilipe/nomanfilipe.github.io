@@ -1426,7 +1426,7 @@ ul.edu-card li:last-child {
     padding-right: 0;
     font-size: 13.5px;
     letter-spacing: -0.025em;
-    hyphens: auto;
+    hyphens: manual;
     overflow-wrap: anywhere;
   }
   .climb-scope {
