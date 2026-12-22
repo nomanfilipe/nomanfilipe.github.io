@@ -29,7 +29,7 @@ const pt: Content = {
     role: 'AI Product Lead | Head de Produto',
     headline: 'Conecto visão, cliente e execução para entregar resultados',
     intro:
-      'Trabalho na interseção entre IA agêntica e SaaS conversacional de alto volume. Hoje lidero o domínio Cross na Octadesk (LWSA): o WOZ, motor de agentes de IA, as integrações e automações, e os dados.',
+      'Trabalho na interseção entre IA agêntica e SaaS conversacional de alto volume. Hoje lidero o domínio Cross na Octadesk (LWSA): IA, integrações e automações, Meta e canais.',
     cv: 'Baixar CV',
     cases: 'Ver AI Cases',
     blog: 'Ler o blog',
@@ -51,36 +51,55 @@ const pt: Content = {
     title: 'Experiência profissional',
     items: [
       {
-        role: 'Product Lead',
+        role: 'AI Domain Product Lead',
         company: 'Octadesk (grupo LWSA)',
         location: 'São Paulo – SP (híbrido)',
-        period: 'Jan/2026 – Atual',
+        period: 'Set/2026 – Atual',
         paragraphs: [
-          'SaaS B2B de atendimento conversacional e BSP oficial da Meta. Lidero o domínio Cross: agentes de IA (WOZ, motor de IA generativa), parceria com a Meta e seus programas de incentivo, novos canais, integrações, automações e dados (CDP).',
+          'SaaS B2B de atendimento conversacional e BSP oficial da Meta. Lidero todo o domínio Cross, que reúne quatro pods: Inteligência Artificial (WOZ), Integrações e Automações, Meta e Canais.',
+        ],
+        groups: [
+          {
+            title: 'Principais entregas e resultados',
+            items: [
+              'Liderei a criação da plataforma de IA com assistente conversacional que cria, otimiza e testa multiagentes, com BYOK, multi-LLM e roteamento de LLMs por complexidade.',
+              'Conduzo a evolução contínua do motor de IA com reranking e busca híbrida, fine-tuning, testes A/B de prompts e modelos e human-in-the-loop (revisão humana).',
+              'Desenvolvi a análise de conversas com IA (conversation analytics): mineração de todas as conversas, clusterização por tema, classificação em categorias e subcategorias e destaque das que precisam de atenção. No encerramento ou no transbordo, gera resumo com motivo do contato, análise de sentimento e próximos passos, usado como memória do agente na interação seguinte do cliente.',
+              'Lidero as integrações e automações dos agentes com sistemas externos: integrações HTTPS, MCP Client e Server e follow-up automático.',
+              'Lidero os projetos dos programas de incentivo da Meta: WhatsApp Payments (pagamento dentro da conversa), Meta Business Agent e API de orquestração de conversas.',
+              'Lancei novos canais na plataforma omnichannel: RCS e Telegram, com disparo e atendimento conversacional.',
+            ],
+          },
+          {
+            title: 'Responsabilidades',
+            items: [
+              'Defino visão, estratégia de produto e roadmap do domínio Cross: IA, integrações e automações, Meta e canais.',
+              'Lidero pods multidisciplinares de produto, design e engenharia, com go-to-market (GTM) e gestão de stakeholders em Engenharia de Plataforma, Customer Success, Vendas, Marketing, Suporte e C-Level.',
+              'Estruturo a governança de IA: métricas de qualidade, observabilidade de LLMs e política de dados em conformidade com a LGPD.',
+            ],
+          },
+        ],
+        tags: ['AI/ML', 'Agentes de IA', 'LLM', 'MCP', 'SaaS', 'Integrações', 'Automação', 'WhatsApp'],
+      },
+      {
+        role: 'AI Product Lead',
+        company: 'Octadesk (grupo LWSA)',
+        location: 'São Paulo – SP (híbrido)',
+        period: 'Jan/2026 – Ago/2026',
+        paragraphs: [
+          'Liderei a squad de Inteligência Artificial, Integrações e Automações, responsável pelo WOZ, motor de agentes de IA.',
         ],
         groups: [
           {
             title: 'Principais entregas e resultados',
             items: [
               'Concebi e liderei o WOZ 4, nova geração do motor de agentes de IA com LLMs: substituí uma cadeia de micro-prompts (classificador de intenção, coleta, busca e resposta) por uma arquitetura de prompt único com tool calling nativo (function calling), RAG com embeddings e banco vetorial, guardrails e memória de sessão stateful. Resultado: +30 p.p. na taxa de resolução de conversas e redução de 35% no custo mensal do produto.',
-              'Liderei a criação da plataforma de IA com assistente conversacional que cria, otimiza e testa multiagentes, com integrações HTTPS, MCP Client e Server, follow-up, BYOK, multi-LLM e roteamento de LLMs por complexidade.',
-              'Conduzo a evolução contínua do motor de IA com reranking e busca híbrida, fine-tuning, testes A/B de prompts e modelos e human-in-the-loop (revisão humana).',
-              'Desenvolvi a análise de conversas com IA (conversation analytics): mineração de todas as conversas, clusterização por tema, classificação em categorias e subcategorias e destaque das que precisam de atenção. No encerramento ou no transbordo, gera resumo com motivo do contato, análise de sentimento e próximos passos, usado como memória do agente na interação seguinte do cliente.',
-              'Lidero os projetos dos programas de incentivo da Meta: WhatsApp Payments (pagamento dentro da conversa), Meta Business Agent e API de orquestração de conversas.',
-              'Lancei novos canais na plataforma omnichannel: RCS e Telegram, com disparo e atendimento conversacional.',
+              'Evoluí as tarefas automatizadas, em que o agente coleta dados na conversa e consulta sistemas externos via API.',
               'Liderei a construção do CDP (Customer Data Platform) interno, com motor de score e segmentação de clientes.',
             ],
           },
-          {
-            title: 'Responsabilidades',
-            items: [
-              'Defino visão, estratégia de produto e roadmap do domínio Cross na vertical de Inteligência Artificial.',
-              'Lidero squads multidisciplinares de produto, design e engenharia, com go-to-market (GTM) e gestão de stakeholders em Engenharia de Plataforma, Customer Success, Vendas, Marketing, Suporte e C-Level.',
-              'Estruturo a governança de IA: métricas de qualidade de resposta, observabilidade de LLMs e política de dados em conformidade com a LGPD.',
-            ],
-          },
         ],
-        tags: ['AI/ML', 'Agentes de IA', 'LLM', 'Tool calling', 'SaaS', 'Copilot', 'Automação', 'CDP', 'WhatsApp'],
+        tags: ['AI/ML', 'Agentes de IA', 'LLM', 'RAG', 'Tool calling', 'CDP'],
       },
       {
         role: 'Head de Produto (Group Product Manager)',
@@ -100,7 +119,7 @@ const pt: Content = {
               'Criei ficha técnica com IA que classifica produtos, extrai e padroniza os dados do catálogo: economia de R$ 900 mil por ano com solução terceira e 28% menos tempo de cadastro.',
               'Desenvolvi motor de crédito próprio que aumentou em 30% as vendas B2B.',
               'Lancei avaliações de produtos com fotos, vídeos e resumos gerados por IA: +316% de avaliações por mês.',
-              'Liderei o projeto de Martech que unificou os dados cross-channel da companhia: redução de 10% nos custos de marketing.',
+              'Liderei o projeto de Martech que unificou os dados cross-channel da companhia: −10% nos custos de marketing.',
               'Estruturei a governança de projetos e produtos: processos, rituais, métricas, objetivos e gestão de investimentos (CAPEX e OPEX).',
             ],
           },
@@ -187,7 +206,7 @@ const pt: Content = {
               'Fiz o 0 a 1 da startup: criei e lancei os primeiros produtos, da ideação ao mercado, base do crescimento de zero a 7 dígitos de faturamento em 2 anos.',
               'Contratei e liderei o time de produto e estruturei a esteira de discovery e delivery, com foco na jornada do cliente e na experiência omnichannel.',
               'Defini estratégias de personalização, fidelização e satisfação do cliente (Customer Experience).',
-              'Implantei métricas de engajamento e satisfação (F4P, CSAT e NPS) para orientar a melhoria contínua dos produtos.',
+              'Implantei métricas de engajamento e satisfação (F4P, CSAT e NPS) para orientar a melhoria contínua.',
               'Promovi cultura centrada no cliente e decisões data-driven, com insights qualitativos e quantitativos.',
             ],
           },

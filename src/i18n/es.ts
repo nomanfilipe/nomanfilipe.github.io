@@ -29,7 +29,7 @@ const es: Content = {
     role: 'AI Product Lead | Head de Producto',
     headline: 'Conecto visión, cliente y ejecución para entregar resultados',
     intro:
-      'Trabajo en la intersección entre IA agéntica y SaaS conversacional de alto volumen. Hoy lidero el dominio Cross en Octadesk (LWSA): WOZ, el motor de agentes de IA, las integraciones y automatizaciones, y los datos.',
+      'Trabajo en la intersección entre IA agéntica y SaaS conversacional de alto volumen. Hoy lidero el dominio Cross en Octadesk (LWSA): IA, integraciones y automatizaciones, Meta y canales.',
     cv: 'Descargar CV',
     cases: 'Ver AI Cases',
     blog: 'Leer el blog',
@@ -51,36 +51,55 @@ const es: Content = {
     title: 'Experiencia profesional',
     items: [
       {
-        role: 'Product Lead',
+        role: 'AI Domain Product Lead',
         company: 'Octadesk (grupo LWSA)',
         location: 'São Paulo – SP (híbrido)',
-        period: 'Ene/2026 – Actual',
+        period: 'Sep/2026 – Actual',
         paragraphs: [
-          'SaaS B2B de atención conversacional y BSP oficial de Meta. Lidero el dominio Cross: agentes de IA (WOZ, motor de IA generativa), alianza con Meta y sus programas de incentivos, nuevos canales, integraciones, automatizaciones y datos (CDP).',
+          'SaaS B2B de atención conversacional y BSP oficial de Meta. Lidero todo el dominio Cross, que reúne cuatro pods: Inteligencia Artificial (WOZ), Integraciones y Automatizaciones, Meta y Canales.',
         ],
         groups: [
           {
             title: 'Principales logros y resultados',
             items: [
-              'Diseñé y lideré WOZ 4, la nueva generación del motor de agentes de IA con LLMs: reemplacé una cadena de micro-prompts (clasificador de intención, recolección, búsqueda y respuesta) por una arquitectura de prompt único con tool calling nativo (function calling), RAG con embeddings y base de datos vectorial, guardrails y memoria de sesión stateful. Resultado: +30 p.p. en la tasa de resolución de conversaciones y reducción del 35% en el costo mensual del producto.',
-              'Lideré la creación de la plataforma de IA con asistente conversacional que crea, optimiza y prueba multiagentes, con integraciones HTTPS, MCP Client y Server, follow-up, BYOK, multi-LLM y enrutamiento de LLMs por complejidad.',
+              'Lideré la creación de la plataforma de IA con asistente conversacional que crea, optimiza y prueba multiagentes, con BYOK, multi-LLM y enrutamiento de LLMs por complejidad.',
               'Conduzco la evolución continua del motor de IA con reranking y búsqueda híbrida, fine-tuning, pruebas A/B de prompts y modelos y human-in-the-loop (revisión humana).',
               'Desarrollé el análisis de conversaciones con IA (conversation analytics): minería de todas las conversaciones, clusterización por tema, clasificación en categorías y subcategorías y alerta de las que necesitan atención. Al cierre o en la transferencia, genera un resumen con motivo del contacto, análisis de sentimiento y próximos pasos, usado como memoria del agente en la siguiente interacción.',
+              'Lidero las integraciones y automatizaciones de los agentes: HTTPS, MCP Client y Server y follow-up.',
               'Lidero los proyectos de los programas de incentivos de Meta: WhatsApp Payments (pago dentro de la conversación), Meta Business Agent y API de orquestación de conversaciones.',
-              'Lancé nuevos canales en la plataforma omnicanal: RCS y Telegram, con envíos masivos y atención conversacional.',
-              'Lideré la construcción del CDP (Customer Data Platform) interno, con motor de score y segmentación de clientes.',
+              'Lancé RCS y Telegram en la plataforma omnicanal, con envíos masivos y atención conversacional.',
             ],
           },
           {
             title: 'Responsabilidades',
             items: [
-              'Defino visión, estrategia de producto y roadmap del dominio Cross en la vertical de Inteligencia Artificial.',
-              'Lidero squads multidisciplinarios de producto, diseño e ingeniería, con go-to-market (GTM) y gestión de stakeholders en Ingeniería de Plataforma, Customer Success, Ventas, Marketing, Soporte y C-Level.',
-              'Estructuro la gobernanza de IA: métricas de calidad de respuesta, observabilidad de LLMs y política de datos conforme a la LGPD.',
+              'Defino visión, estrategia de producto y roadmap del dominio Cross.',
+              'Lidero pods multidisciplinarios de producto, diseño e ingeniería, con go-to-market (GTM) y gestión de stakeholders en Ingeniería de Plataforma, Customer Success, Ventas, Marketing, Soporte y C-Level.',
+              'Estructuro la gobernanza de IA: métricas de calidad, observabilidad de LLMs y política de datos (LGPD).',
             ],
           },
         ],
-        tags: ['AI/ML', 'Agentes de IA', 'LLM', 'Tool calling', 'SaaS', 'Copilot', 'Automatización', 'CDP', 'WhatsApp'],
+        tags: ['AI/ML', 'Agentes de IA', 'LLM', 'MCP', 'SaaS', 'Integraciones', 'Automatización', 'WhatsApp'],
+      },
+      {
+        role: 'AI Product Lead',
+        company: 'Octadesk (grupo LWSA)',
+        location: 'São Paulo – SP (híbrido)',
+        period: 'Ene/2026 – Ago/2026',
+        paragraphs: [
+          'Lideré el squad de Inteligencia Artificial, Integraciones y Automatizaciones, responsable de WOZ, motor de agentes de IA.',
+        ],
+        groups: [
+          {
+            title: 'Principales logros y resultados',
+            items: [
+              'Diseñé y lideré WOZ 4, la nueva generación del motor de agentes de IA con LLMs: reemplacé una cadena de micro-prompts (clasificador de intención, recolección, búsqueda y respuesta) por una arquitectura de prompt único con tool calling nativo (function calling), RAG con embeddings y base de datos vectorial, guardrails y memoria de sesión stateful. Resultado: +30 p.p. en la tasa de resolución y reducción del 35% en el costo mensual del producto.',
+              'Evolucioné las tareas automatizadas: el agente recopila datos en la conversación y consulta sistemas por API.',
+              'Lideré la construcción del CDP (Customer Data Platform) interno, con motor de score y segmentación de clientes.',
+            ],
+          },
+        ],
+        tags: ['AI/ML', 'Agentes de IA', 'LLM', 'RAG', 'Tool calling', 'CDP'],
       },
       {
         role: 'Head de Producto (Group Product Manager)',
@@ -94,13 +113,13 @@ const es: Content = {
           {
             title: 'Principales logros y resultados',
             items: [
-              'Lancé un asistente de IA conversacional con PLN (NLP) e IA generativa: +5 p.p. de conversión de la página de producto al carrito.',
+              'Lancé un asistente de IA conversacional con PLN (NLP) e IA generativa: +5 p.p. de conversión al carrito.',
               'Lideré la refactorización del flujo de pagos del e-commerce: +5 p.p. en tarjeta de crédito y R$ 1,2 millones menos en contracargos (de 2024 a 2025).',
-              'Implementé la recuperación de carritos abandonados vía WhatsApp (CRM): 5 p.p. de conversión y +400% de ingresos.',
+              'Implementé la recuperación de carritos abandonados por WhatsApp (CRM): 5 p.p. de conversión y +400% de ingresos.',
               'Creé una ficha técnica con IA que clasifica productos, extrae y estandariza los datos del catálogo: ahorro de R$ 900 mil por año en una solución de terceros y 28% menos tiempo de registro.',
               'Desarrollé un motor de crédito propio que aumentó en 30% las ventas B2B.',
-              'Lancé evaluaciones de productos con fotos, videos y resúmenes generados por IA: +316% de evaluaciones por mes.',
-              'Lideré el proyecto de Martech que unificó los datos cross-channel de la compañía: reducción del 10% en los costos de marketing.',
+              'Lancé evaluaciones con fotos, videos y resúmenes generados por IA: +316% de evaluaciones por mes.',
+              'Lideré el proyecto de Martech que unificó los datos cross-channel: −10% en los costos de marketing.',
               'Estructuré la gobernanza de proyectos y productos: procesos, rituales, métricas, objetivos y gestión de inversiones (CAPEX y OPEX).',
             ],
           },
@@ -127,7 +146,7 @@ const es: Content = {
             title: 'Principales logros y resultados',
             items: [
               'Implementé la estrategia de prevención y mitigación de fraudes (antifraude): reducción del 52% en los contracargos aprobados por revisión manual.',
-              'Coordiné equipos multidisciplinarios para reducir pérdidas y elevar la conciliación de cuentas por cobrar de 50% a 84%.',
+              'Coordiné equipos para reducir pérdidas y elevar la conciliación de cuentas por cobrar de 50% a 84%.',
               'Reduje los contracargos en 0,1 p.p. por año.',
             ],
           },
@@ -148,14 +167,14 @@ const es: Content = {
         location: 'Ribeirão Preto – SP',
         period: 'Nov/2020 – May/2023',
         paragraphs: [
-          'Startup de tecnología del Grupo Cartão de TODOS. Llegué a CPO (Chief Product Officer) en menos de dos años en el grupo, después de actuar como Product Manager y Head de Producto, y respondí por toda la línea de productos digitales.',
+          'Startup de tecnología del Grupo Cartão de TODOS. Llegué a CPO (Chief Product Officer) en menos de dos años en el grupo, tras actuar como Product Manager y Head de Producto, y respondí por todos los productos digitales.',
         ],
         groups: [
           {
             title: 'Principales logros y resultados',
             items: [
               'Lideré la creación del SuperApp Cartão de TODOS (wallet B2C), de cero a más de 5 millones de usuarios y 20 millones de beneficiarios, en el nuevo ecosistema tecnológico del grupo, integrado al ERP y a las unidades de negocio.',
-              'Integré la app al ERP de salud de las clínicas médicas: más de 500 mil citas agendadas por mes y resultados de exámenes digitales.',
+              'Integré la app al ERP de salud de las clínicas: más de 500 mil citas agendadas por mes y resultados de exámenes.',
               'Conecté la plataforma por APIs a socios como Raia Drogasil, Ultragaz, TIM y AWIN y creé la plataforma de comercios, con cashback closed loop, private label y POS en toda la red.',
               'Desarrollé un gateway de pagos con certificación PCI-DSS y un motor de recurrencia inteligente, que transacciona valores de 10 dígitos por año.',
               'Desarrollé un motor de crédito B2C conectado a múltiples socios para procedimientos médicos y odontológicos (~R$ 10 millones por año).',
@@ -185,7 +204,7 @@ const es: Content = {
             title: 'Principales logros y responsabilidades',
             items: [
               'Hice el 0 a 1 de la startup: creé y lancé los primeros productos, de la ideación al mercado, base del crecimiento de cero a 7 dígitos de facturación en 2 años.',
-              'Contraté y lideré el equipo de producto y estructuré el flujo de discovery y delivery, con foco en el customer journey y la experiencia omnicanal.',
+              'Contraté y lideré el equipo de producto y estructuré el flujo de discovery y delivery, con foco en el customer journey.',
               'Definí estrategias de personalización, fidelización y satisfacción del cliente (Customer Experience).',
               'Implanté métricas de engagement y satisfacción (F4P, CSAT y NPS) para orientar la mejora continua.',
               'Promoví una cultura centrada en el cliente y decisiones data-driven, con insights cualitativos y cuantitativos.',
