@@ -14,7 +14,7 @@ export type Passage = {
   wins?: string[];
 };
 
-export type HomeCase = { key: 'voos' | 'danfe' | 'retiro'; title: string; text: string; link?: string };
+export type HomeCase = { key: 'cotacao' | 'voos' | 'danfe' | 'retiro'; title: string; text: string; link?: string };
 
 export type HomeContent = {
   role: string;
@@ -133,6 +133,11 @@ const pt: HomeContent = {
     intro: 'Projetos próprios com IA: da ideia ao produto no ar em dias.',
     visit: 'Ver projeto',
     items: [
+      {
+        key: 'cotacao',
+        title: 'Agente de cotação para farmácias',
+        text: 'Agente de IA que lê a lista de reposição da farmácia, entra nos sistemas de pedido de mais de 20 fornecedores, consulta o preço de cada medicamento e entrega um comparativo lado a lado. Roda sozinho toda noite e deixa a cotação pronta para a compra do dia seguinte.',
+      },
       {
         key: 'voos',
         title: 'Monitor de voos de Ribeirão Preto',
@@ -272,6 +277,11 @@ const en: HomeContent = {
     visit: 'See project',
     items: [
       {
+        key: 'cotacao',
+        title: 'Price quoting agent for pharmacies',
+        text: 'An AI agent that reads the pharmacy’s restock list, logs into the ordering systems of more than 20 suppliers, checks the price of each medicine and delivers a side-by-side comparison. It runs on its own every night and leaves the quote ready for the next day’s purchase.',
+      },
+      {
         key: 'voos',
         title: 'Flight monitor from Ribeirão Preto',
         text: 'A Python collector that checks Google Flights 3 times a day for 28 destinations, keeps price history and publishes a dashboard with the lowest fare per destination and price drop alerts. Runs for free on GitHub. From zero to live in one day.',
@@ -409,6 +419,11 @@ const es: HomeContent = {
     intro: 'Proyectos propios con IA: de la idea al producto en línea en días.',
     visit: 'Ver proyecto',
     items: [
+      {
+        key: 'cotacao',
+        title: 'Agente de cotización para farmacias',
+        text: 'Agente de IA que lee la lista de reposición de la farmacia, entra en los sistemas de pedido de más de 20 proveedores, consulta el precio de cada medicamento y entrega un comparativo lado a lado. Funciona solo todas las noches y deja la cotización lista para la compra del día siguiente.',
+      },
       {
         key: 'voos',
         title: 'Monitor de vuelos desde Ribeirão Preto',

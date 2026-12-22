@@ -285,6 +285,24 @@ const pt: Content = {
     visit: 'Acessar site',
     items: [
       {
+        key: 'cotacao',
+        title: 'Agente de cotação para farmácias',
+        alt: 'Comparativo de preços por fornecedor montado pelo agente de cotação',
+        summary:
+          'Agente de IA que lê a lista de reposição da farmácia, entra nos sistemas de pedido de mais de 20 fornecedores, consulta o preço de cada medicamento e entrega um comparativo lado a lado. Roda sozinho toda noite e deixa a cotação pronta para a compra do dia seguinte.',
+        challenge:
+          'Comprar bem define a margem da farmácia, mas cotar é manual: cada fornecedor tem um portal ou programa de pedido diferente, com login, catálogo e condição de pagamento próprios. Comparar item a item, fornecedor por fornecedor, é um trabalho lento e repetitivo.',
+        solution: 'Agente de IA autônomo que faz a cotação de ponta a ponta:',
+        solutionItems: [
+          'Lê a lista do que precisa ser comprado direto da tela de reposição do sistema de gestão de compras',
+          'Navega nos portais de pedido e em programas instalados no computador, como um comprador faria',
+          'Consulta o preço de cada medicamento em mais de 20 fornecedores, com a condição de pagamento de cada um',
+          'Monta um relatório com uma coluna de preço por fornecedor e salva em pasta compartilhada',
+          'Roda todos os dias à noite, sem intervenção',
+        ],
+        tags: ['Agentes de IA', 'Automação de navegador', 'Computer use', 'Compras', 'Varejo farmacêutico'],
+      },
+      {
         key: 'voos',
         title: 'Monitor de voos saindo de Ribeirão Preto',
         alt: 'Painel do monitor de voos saindo de Ribeirão Preto',
