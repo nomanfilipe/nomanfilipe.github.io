@@ -9,9 +9,6 @@ export type Extra = {
     nav: string;
     title: string;
     description: string;
-    intro: string;
-    download: string;
-    back: string;
     summaryTitle: string;
     summary: string;
     experienceTitle: string;
@@ -81,12 +78,9 @@ const pt: Extra = {
     nav: 'Currículo',
     title: 'Currículo de Luiz Filipe Noman | AI Product Lead',
     description: 'Currículo completo: AI Product Lead e Head de Produto com experiência em IA generativa, agentes de IA, LLMs, pagamentos e liderança de produto.',
-    intro: 'Currículo completo de Luiz Filipe Noman, também em PDF.',
-    download: 'Baixar em PDF',
-    back: 'Voltar ao site',
     summaryTitle: 'Resumo profissional',
     summary:
-      'AI Product Lead e Head de Produto com mais de 10 anos de experiência em SaaS conversacional, fintech, saúde e e-commerce de alto volume. Lidero estratégia, discovery e entrega de produtos com IA generativa: agentes de IA com LLMs, RAG, tool calling e MCP, com guardrails, avaliação de qualidade (evals), observabilidade, governança e controle do custo de inferência. Experiência sólida em pagamentos, crédito, plataformas de dados (CDP), integrações e automações. Estruturei áreas de produto do zero, liderei times multidisciplinares de até 25 pessoas e entrego resultado medido em conversão, receita e custo.',
+      'AI Product Lead e Head de Produto com mais de 10 anos de experiência em SaaS conversacional, fintech, saúde e e-commerce de alto volume. Lidero produtos de IA generativa da estratégia à operação: agentes de IA com LLMs, RAG, tool calling e MCP, com guardrails, evals, observabilidade e custo de inferência sob controle. Experiência sólida em pagamentos, crédito, dados (CDP), integrações e automações. Estruturei áreas de produto do zero, liderei times de até 25 pessoas e entrego resultado medido em conversão, receita e custo.',
     experienceTitle: 'Experiência profissional',
     educationTitle: 'Formação acadêmica',
     certsTitle: 'Certificações',
@@ -154,12 +148,9 @@ const en: Extra = {
     nav: 'Resume',
     title: 'Luiz Filipe Noman Resume | AI Product Lead',
     description: 'Full resume: AI Product Lead and Head of Product experienced in generative AI, AI agents, LLMs, payments and product leadership.',
-    intro: 'Luiz Filipe Noman’s full resume, also available as a PDF.',
-    download: 'Download PDF',
-    back: 'Back to the site',
     summaryTitle: 'Professional summary',
     summary:
-      'AI Product Lead and Head of Product with more than 10 years of experience in conversational SaaS, fintech, healthcare and high-volume e-commerce. I lead strategy, discovery and delivery of generative AI products: AI agents built on LLMs, RAG, tool calling and MCP, with guardrails, evals, observability, governance and inference cost control. Solid background in payments, credit, data platforms (CDP), integrations and automation. I have built product organizations from scratch, led cross-functional teams of up to 25 people and deliver results measured in conversion, revenue and cost.',
+      'AI Product Lead and Head of Product with more than 10 years of experience in conversational SaaS, fintech, healthcare and high-volume e-commerce. I lead generative AI products from strategy to operation: AI agents built on LLMs, RAG, tool calling and MCP, with guardrails, evals, observability and inference cost under control. Solid background in payments, credit, data (CDP), integrations and automation. I have built product organizations from scratch, led teams of up to 25 people and deliver results measured in conversion, revenue and cost.',
     experienceTitle: 'Professional experience',
     educationTitle: 'Education',
     certsTitle: 'Certifications',
@@ -227,12 +218,9 @@ const es: Extra = {
     nav: 'CV',
     title: 'CV de Luiz Filipe Noman | AI Product Lead',
     description: 'CV completo: AI Product Lead y Head de Producto con experiencia en IA generativa, agentes de IA, LLMs, pagos y liderazgo de producto.',
-    intro: 'CV completo de Luiz Filipe Noman, también en PDF.',
-    download: 'Descargar en PDF',
-    back: 'Volver al sitio',
     summaryTitle: 'Resumen profesional',
     summary:
-      'AI Product Lead y Head de Producto con más de 10 años de experiencia en SaaS conversacional, fintech, salud y e-commerce de alto volumen. Lidero estrategia, discovery y entrega de productos con IA generativa: agentes de IA con LLMs, RAG, tool calling y MCP, con guardrails, evaluación de calidad (evals), observabilidad, gobernanza y control del costo de inferencia. Sólida experiencia en pagos, crédito, plataformas de datos (CDP), integraciones y automatizaciones. Estructuré áreas de producto desde cero, lideré equipos multidisciplinarios de hasta 25 personas y entrego resultados medidos en conversión, ingresos y costo.',
+      'AI Product Lead y Head de Producto con más de 10 años de experiencia en SaaS conversacional, fintech, salud y e-commerce de alto volumen. Lidero productos de IA generativa de la estrategia a la operación: agentes de IA con LLMs, RAG, tool calling y MCP, con guardrails, evals, observabilidad y costo de inferencia bajo control. Sólida experiencia en pagos, crédito, datos (CDP), integraciones y automatizaciones. Estructuré áreas de producto desde cero, lideré equipos de hasta 25 personas y entrego resultados medidos en conversión, ingresos y costo.',
     experienceTitle: 'Experiencia profesional',
     educationTitle: 'Formación académica',
     certsTitle: 'Certificaciones',
