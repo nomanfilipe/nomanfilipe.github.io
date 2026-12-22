@@ -10,7 +10,7 @@ export const site = {
   whatsappLabel: '+55 16 99271-2512',
   linkedin: 'https://www.linkedin.com/in/filipenoman',
   linkedinLabel: '/filipenoman',
-  /** PDFs gerados a partir das páginas /cv/ a cada publicação (scripts/cv-pdf.mjs). */
+  /** Currículo em PDF, gerado a cada publicação (scripts/cv-pdf.mjs). É a única versão do currículo no site. */
   cv: { pt: '/CV_LuizFilipeNoman.pdf', en: '/CV_LuizFilipeNoman_EN.pdf', es: '/CV_LuizFilipeNoman_ES.pdf' } as Record<Lang, string>,
   github: 'https://github.com/nomanfilipe',
   locality: 'Bebedouro',
@@ -71,7 +71,7 @@ export const tools = [
   'SQL', 'BigQuery', 'Snowflake', 'Metabase', 'Power BI', 'Mixpanel', 'Google Analytics', 'Hotjar', 'Microsoft Clarity',
   'Smartlook', 'Adjust', 'Firebase Remote Config', 'Google Cloud Platform (GCP)', 'GitHub', 'GitLab', 'Postman',
   'Jira', 'Jira Advanced Roadmaps', 'Confluence', 'Notion', 'Trello', 'MS Project', 'Miro', 'Mural',
-  'Figma', 'FigJam', 'Zeplin', 'Maze', 'Typeform', 'SurveyMonkey', 'WhatsApp',
+  'Figma', 'FigJam', 'Zeplin', 'Maze', 'Typeform', 'SurveyMonkey',
 ];
 
 export const testimonialLinks = {

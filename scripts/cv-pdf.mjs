@@ -1,8 +1,9 @@
-// Gera os PDFs do currículo a partir das páginas /cv/, /en/cv/ e /es/cv/ já publicadas em dist/.
-// Assim o PDF do botão "Baixar CV" sempre traz o mesmo texto do site. Usa o Chrome, que já vem no GitHub Actions.
+// Gera os PDFs do currículo a partir das páginas /cv/, /en/cv/ e /es/cv/ montadas em dist/ e depois troca
+// essas páginas por um atalho para o PDF: no site, o currículo existe só em PDF.
+// Usa o Chrome, que já vem no GitHub Actions.
 import { spawn, spawnSync } from 'node:child_process';
 import { createServer } from 'node:http';
-import { existsSync, mkdtempSync, readFileSync, rmSync, statSync } from 'node:fs';
+import { existsSync, mkdtempSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { extname, join } from 'node:path';
 
@@ -51,3 +52,10 @@ for (const [page, name] of pdfs) {
   console.log(`[cv-pdf] ${name} (${Math.round(statSync(out).size / 1024)} KB)`);
 }
 server.close();
+
+for (const [page, name] of pdfs) {
+  writeFileSync(
+    join(dist, page, 'index.html'),
+    `<!doctype html><meta charset="utf-8"><title>CV | Luiz Filipe Noman</title><link rel="canonical" href="https://filipenoman.com.br/${name}"><meta http-equiv="refresh" content="0; url=/${name}"><a href="/${name}">${name}</a>\n`,
+  );
+}

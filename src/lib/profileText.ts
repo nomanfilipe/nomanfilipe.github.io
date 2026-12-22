@@ -3,6 +3,9 @@ import { site, certifications, tools } from '../i18n/shared';
 import type { Content } from '../i18n/types';
 import { extra } from '../i18n/extra';
 
+/** Tira o destaque (**negrito**) usado no PDF. */
+const plain = (s?: string) => s?.replace(/\*\*/g, '');
+
 const bullets = (items: string[]) => items.map((i) => `- ${i}`).join('\n');
 
 export function profileMarkdown(t: Content) {
@@ -74,8 +77,8 @@ export function jsonResume(t: Content) {
       position: j.role,
       location: j.location,
       ...range(j.period),
-      summary: j.paragraphs?.join(' '),
-      highlights: j.groups?.flatMap((g) => g.items) ?? [],
+      summary: plain(j.paragraphs?.join(' ')),
+      highlights: j.groups?.flatMap((g) => g.items.map((i) => plain(i))) ?? [],
     })),
     education: t.education.academic.map((a) => ({
       institution: a.school,

@@ -1,5 +1,5 @@
 // Textos da página inicial. O detalhe completo de cada cargo continua em pt.ts, en.ts e es.ts
-// (usado no currículo em texto /cv/ e no PDF). O que estiver entre **asteriscos** aparece em destaque.
+// (usado no currículo em PDF). O que estiver entre **asteriscos** aparece em destaque.
 import type { Lang } from './shared';
 
 export type Passage = {
@@ -29,7 +29,7 @@ export type HomeCase = { key: 'cotacao' | 'voos' | 'danfe' | 'retiro'; title: st
 export type HomeContent = {
   role: string;
   pitch: string;
-  cta: { talk: string; linkedin: string; resume: string };
+  cta: { talk: string; linkedin: string };
   nav: { journey: string; cases: string; blog: string; cv: string; contact: string };
   /** O que ele faz, em quatro frases, sem números (os números ficam na trajetória). */
   value: { title: string; items: { title: string; text: string }[] };
@@ -50,7 +50,7 @@ const pt: HomeContent = {
   role: 'AI Product Lead | Head de Produto',
   pitch:
     'Sou AI Product Lead e Head de Produto, com mais de 10 anos de experiência em SaaS conversacional, fintech, saúde e e-commerce de alto volume. Hoje lidero o **domínio Cross** da Octadesk (LWSA): **agentes de IA**, **integrações e automações**, a parceria com a **Meta** e os **novos canais**. Já liderei times de produto de até **25 pessoas** e entrego resultado medido em conversão, receita e custo.',
-  cta: { talk: 'Vamos conversar', linkedin: 'LinkedIn', resume: 'Ver currículo completo' },
+  cta: { talk: 'Vamos conversar', linkedin: 'LinkedIn' },
   nav: { journey: 'Trajetória', cases: 'Cases', blog: 'Blog', cv: 'Currículo', contact: 'Contato' },
   value: {
     title: 'O que eu faço',
@@ -275,7 +275,7 @@ const en: HomeContent = {
   role: 'AI Product Lead | Head of Product',
   pitch:
     'I am an AI Product Lead and Head of Product with more than 10 years of experience in conversational SaaS, fintech, healthcare and high-volume e-commerce. Today I lead the **Cross domain** at Octadesk (LWSA): **AI agents**, **integrations and automation**, the **Meta** partnership and **new channels**. I have led product teams of up to **25 people** and deliver results measured in conversion, revenue and cost.',
-  cta: { talk: 'Let’s talk', linkedin: 'LinkedIn', resume: 'View full resume' },
+  cta: { talk: 'Let’s talk', linkedin: 'LinkedIn' },
   nav: { journey: 'Experience', cases: 'Cases', blog: 'Blog', cv: 'Resume', contact: 'Contact' },
   value: {
     title: 'What I do',
@@ -500,7 +500,7 @@ const es: HomeContent = {
   role: 'AI Product Lead | Head de Producto',
   pitch:
     'Soy AI Product Lead y Head de Producto, con más de 10 años de experiencia en SaaS conversacional, fintech, salud y e-commerce de alto volumen. Hoy lidero el **dominio Cross** de Octadesk (LWSA): **agentes de IA**, **integraciones y automatizaciones**, la alianza con **Meta** y los **nuevos canales**. He liderado equipos de producto de hasta **25 personas** y entrego resultados medidos en conversión, ingresos y costo.',
-  cta: { talk: 'Conversemos', linkedin: 'LinkedIn', resume: 'Ver CV completo' },
+  cta: { talk: 'Conversemos', linkedin: 'LinkedIn' },
   nav: { journey: 'Trayectoria', cases: 'Cases', blog: 'Blog', cv: 'CV', contact: 'Contacto' },
   value: {
     title: 'Lo que hago',

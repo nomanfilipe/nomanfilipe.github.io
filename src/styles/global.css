@@ -201,6 +201,9 @@ button {
   color: var(--muted);
   transition: color 0.15s;
 }
+.nav .nav-cv {
+  display: none;
+}
 .nav a:hover,
 .nav a[aria-current='page'] {
   color: var(--ink);
@@ -1229,105 +1232,6 @@ ul.edu-card li:last-child {
   padding: clamp(72px, 12vw, 140px) var(--pad);
 }
 
-/* ---------- Currículo em texto (ATS) ---------- */
-.cv-wrap {
-  padding-top: 40px;
-  padding-bottom: 72px;
-}
-.cv-bar,
-.cv-paper {
-  max-width: 880px;
-  margin-inline: auto;
-}
-.cv-bar {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 14px;
-  margin-bottom: 22px;
-}
-.cv-bar p {
-  max-width: 60ch;
-  color: var(--muted);
-  font-size: 14.5px;
-}
-.cv-bar .actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-.cv-paper {
-  padding: clamp(24px, 5vw, 52px);
-  border: 1px solid var(--line);
-  border-radius: 12px;
-  background: #ffffff;
-  color: #14161c;
-  font-family: Arial, Helvetica, 'Liberation Sans', sans-serif;
-  font-size: 14.5px;
-  line-height: 1.5;
-}
-.cv-paper h1,
-.cv-paper h2,
-.cv-paper h3,
-.cv-paper h4 {
-  color: #14161c;
-  font-weight: 700;
-  letter-spacing: 0;
-  text-wrap: wrap;
-}
-.cv-paper a {
-  color: #14161c;
-}
-.cv-paper h1 {
-  font-size: 26px;
-}
-.cv-paper .cv-role {
-  margin-top: 2px;
-  font-size: 15px;
-  font-weight: 700;
-}
-.cv-paper .cv-contact {
-  margin-top: 4px;
-  font-size: 13.5px;
-}
-.cv-paper h2 {
-  margin-top: 22px;
-  padding-bottom: 4px;
-  border-bottom: 1px solid #14161c;
-  font-size: 14px;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-}
-.cv-paper h3 {
-  margin-top: 14px;
-  font-size: 14.5px;
-}
-.cv-paper .cv-meta {
-  font-size: 13.5px;
-}
-.cv-paper h4 {
-  margin-top: 8px;
-  font-size: 13.5px;
-}
-.cv-paper p {
-  margin-top: 6px;
-}
-/* Cada competência fica inteira na linha: "Fine-tuning" não pode virar "Finetuning" no ATS. */
-@media (min-width: 700px), print {
-  .cv-skill {
-    white-space: nowrap;
-  }
-}
-.cv-paper ul {
-  margin-top: 4px;
-  padding-left: 18px;
-  list-style: disc;
-}
-.cv-paper li {
-  margin-top: 2px;
-}
-
 /* ---------- Telas menores ---------- */
 @media (max-width: 980px) {
   .case-grid,
@@ -1465,78 +1369,7 @@ ul.edu-card li:last-child {
   .header-cv {
     display: none;
   }
-}
-
-/* ---------- Impressão do currículo ---------- */
-@media print {
-  @page {
-    size: A4;
-    margin: 11mm 13mm 12mm;
-  }
-  .site-header,
-  .site-footer,
-  .cv-bar,
-  .skip {
-    display: none !important;
-  }
-  .cv-wrap {
-    padding: 0;
-  }
-  .wrap {
-    max-width: none;
-    padding: 0;
-  }
-  .cv-paper {
-    max-width: none;
-    padding: 0;
-    border: 0;
-    border-radius: 0;
-    font-size: 10pt;
-    line-height: 1.3;
-  }
-  .cv-paper h1 {
-    font-size: 18pt;
-  }
-  .cv-paper .cv-role {
-    font-size: 11pt;
-  }
-  .cv-paper .cv-contact,
-  .cv-paper .cv-meta {
-    margin-top: 2pt;
-    font-size: 10pt;
-  }
-  .cv-paper h2 {
-    margin-top: 11pt;
-    font-size: 10.5pt;
-    break-after: avoid;
-  }
-  .cv-paper h3 {
-    margin-top: 8pt;
-    font-size: 10.5pt;
-  }
-  .cv-paper h4 {
-    margin-top: 4pt;
-    font-size: 10pt;
-  }
-  .cv-paper h3,
-  .cv-paper h4,
-  .cv-paper .cv-meta {
-    break-after: avoid;
-  }
-  .cv-paper p {
-    margin-top: 3pt;
-  }
-  .cv-paper ul {
-    margin-top: 2pt;
-    padding-left: 13pt;
-    list-style-type: '•  ';
-  }
-  .cv-paper li {
-    margin-top: 1pt;
-  }
-  .cv-paper li,
-  .cv-paper p {
-    orphans: 3;
-    widows: 3;
+  .nav .nav-cv {
+    display: block;
   }
 }
