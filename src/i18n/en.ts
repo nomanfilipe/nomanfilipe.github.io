@@ -285,6 +285,24 @@ const en: Content = {
     visit: 'Visit site',
     items: [
       {
+        key: 'cotacao',
+        title: 'Price quoting agent for pharmacies',
+        alt: 'Price comparison by supplier built by the quoting agent',
+        summary:
+          'An AI agent that reads the pharmacy’s restock list, logs into the ordering systems of more than 20 suppliers, checks the price of each medicine and delivers a side-by-side comparison. It runs on its own every night and leaves the quote ready for the next day’s purchase.',
+        challenge:
+          'Buying well defines a pharmacy’s margin, but quoting is manual: each supplier has a different ordering portal or program, with its own login, catalog and payment terms. Comparing item by item, supplier by supplier, is slow and repetitive work.',
+        solution: 'An autonomous AI agent that handles quoting end to end:',
+        solutionItems: [
+          'Reads the list of what needs to be bought straight from the restock screen of the purchasing system',
+          'Navigates ordering portals and programs installed on the computer, as a buyer would',
+          'Checks the price of each medicine across more than 20 suppliers, with each one’s payment terms',
+          'Builds a report with one price column per supplier and saves it to a shared folder',
+          'Runs every night, with no intervention',
+        ],
+        tags: ['AI agents', 'Browser automation', 'Computer use', 'Procurement', 'Pharmacy retail'],
+      },
+      {
         key: 'voos',
         title: 'Flight monitor from Ribeirão Preto',
         alt: 'Dashboard of the flight monitor from Ribeirão Preto',
