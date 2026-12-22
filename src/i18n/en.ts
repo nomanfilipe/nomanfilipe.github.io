@@ -29,7 +29,7 @@ const en: Content = {
     role: 'AI Product Lead | Head of Product',
     headline: 'Connecting vision, customer and execution to deliver results',
     intro:
-      'I work at the intersection of agentic AI and high-volume conversational SaaS. Today I lead the Cross domain at Octadesk (LWSA): WOZ, the AI agent engine, integrations and automations, and data.',
+      'I work at the intersection of agentic AI and high-volume conversational SaaS. Today I lead the Cross domain at Octadesk (LWSA): AI, integrations and automation, Meta and channels.',
     cv: 'Download CV',
     cases: 'See AI Cases',
     blog: 'Read the blog',
@@ -51,36 +51,55 @@ const en: Content = {
     title: 'Professional experience',
     items: [
       {
-        role: 'Product Lead',
+        role: 'AI Domain Product Lead',
         company: 'Octadesk (LWSA group)',
         location: 'São Paulo – SP (hybrid)',
-        period: 'Jan/2026 – Present',
+        period: 'Sep/2026 – Present',
         paragraphs: [
-          'B2B conversational customer service SaaS and official Meta BSP. I lead the Cross domain: AI agents (WOZ, the generative AI engine), the Meta partnership and its incentive programs, new channels, integrations, automation and data (CDP).',
+          'B2B conversational customer service SaaS and official Meta BSP. I lead the entire Cross domain, which brings together four pods: Artificial Intelligence (WOZ), Integrations and Automation, Meta and Channels.',
+        ],
+        groups: [
+          {
+            title: 'Key achievements',
+            items: [
+              'Led the creation of the AI platform with a conversational assistant that builds, optimizes and tests multi-agents, with BYOK, multi-LLM and LLM routing by complexity.',
+              'Drive the continuous improvement of the AI engine with reranking and hybrid search, fine-tuning, A/B testing of prompts and models and human-in-the-loop review.',
+              'Developed AI conversation analytics: mining of every conversation, topic clustering, classification into categories and subcategories and flagging of the ones that need attention. At closing or handoff, it generates a summary with contact reason, sentiment analysis and next steps, used as agent memory in the customer’s next interaction.',
+              'Lead agent integrations and automation: HTTPS integrations, MCP Client and Server and automatic follow-up.',
+              'Lead the projects under Meta’s incentive programs: WhatsApp Payments (in-chat payments), Meta Business Agent and the conversation orchestration API.',
+              'Launched RCS and Telegram on the omnichannel platform, for outbound and conversational messaging.',
+            ],
+          },
+          {
+            title: 'Responsibilities',
+            items: [
+              'Define product vision, product strategy and roadmap for the Cross domain: AI, integrations and automation, Meta and channels.',
+              'Lead cross-functional pods of product, design and engineering, with go-to-market (GTM) and stakeholder management across Platform Engineering, Customer Success, Sales, Marketing, Support and the C-level.',
+              'Structure AI governance: answer-quality metrics, LLM observability and data policy in compliance with LGPD (Brazil’s data protection law).',
+            ],
+          },
+        ],
+        tags: ['AI/ML', 'AI Agents', 'LLM', 'MCP', 'SaaS', 'Integrations', 'Automation', 'WhatsApp'],
+      },
+      {
+        role: 'AI Product Lead',
+        company: 'Octadesk (LWSA group)',
+        location: 'São Paulo – SP (hybrid)',
+        period: 'Jan/2026 – Aug/2026',
+        paragraphs: [
+          'Led the Artificial Intelligence, Integrations and Automation squad, responsible for WOZ, the AI agent engine.',
         ],
         groups: [
           {
             title: 'Key achievements',
             items: [
               'Designed and led WOZ 4, the new generation of the LLM-based AI agent engine: replaced a chain of micro-prompts (intent classifier, collection, search and answer) with a single-prompt architecture with native tool calling (function calling), RAG with embeddings and a vector database, guardrails and stateful session memory. Result: +30 p.p. in conversation resolution rate and a 35% reduction in the product’s monthly cost.',
-              'Led the creation of the AI platform with a conversational assistant that builds, optimizes and tests multi-agents, with HTTPS integrations, MCP Client and Server, follow-up, BYOK, multi-LLM and LLM routing by complexity.',
-              'Drive the continuous improvement of the AI engine with reranking and hybrid search, fine-tuning, A/B testing of prompts and models and human-in-the-loop review.',
-              'Developed AI conversation analytics: mining of every conversation, topic clustering, classification into categories and subcategories and flagging of the ones that need attention. At closing or handoff, it generates a summary with contact reason, sentiment analysis and next steps, used as agent memory in the customer’s next interaction.',
-              'Lead the projects under Meta’s incentive programs: WhatsApp Payments (in-chat payments), Meta Business Agent and the conversation orchestration API.',
-              'Launched new channels on the omnichannel platform: RCS and Telegram, for outbound and conversational messaging.',
+              'Evolved the automated tasks, in which the agent collects data in the conversation and queries external systems through APIs.',
               'Led the build of the internal CDP (Customer Data Platform), with a scoring and customer segmentation engine.',
             ],
           },
-          {
-            title: 'Responsibilities',
-            items: [
-              'Define product vision, product strategy and roadmap for the Cross domain within the Artificial Intelligence vertical.',
-              'Lead cross-functional squads of product, design and engineering, with go-to-market (GTM) and stakeholder management across Platform Engineering, Customer Success, Sales, Marketing, Support and the C-level.',
-              'Structure AI governance: answer-quality metrics, LLM observability and data policy in compliance with LGPD (Brazil’s data protection law).',
-            ],
-          },
         ],
-        tags: ['AI/ML', 'AI Agents', 'LLM', 'Tool calling', 'SaaS', 'Copilot', 'Automation', 'CDP', 'WhatsApp'],
+        tags: ['AI/ML', 'AI Agents', 'LLM', 'RAG', 'Tool calling', 'CDP'],
       },
       {
         role: 'Head of Product (Group Product Manager)',
@@ -187,7 +206,7 @@ const en: Content = {
               'Took the startup from 0 to 1: created and launched the first products, from ideation to market, the foundation for growth from zero to 7-digit revenue in 2 years.',
               'Hired and led the product team and set up the discovery and delivery pipeline, focused on the customer journey and the omnichannel experience.',
               'Defined personalization, loyalty and customer satisfaction strategies (Customer Experience).',
-              'Implemented engagement and satisfaction metrics (F4P, CSAT and NPS) to guide continuous product improvement.',
+              'Implemented engagement and satisfaction metrics (F4P, CSAT and NPS) to guide continuous improvement.',
               'Fostered a customer-centric culture and data-driven decisions, with qualitative and quantitative insights.',
             ],
           },
