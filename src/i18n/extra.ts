@@ -37,7 +37,7 @@ const pt: Extra = {
   },
   summary: {
     title: 'Em resumo',
-    text: 'Luiz Filipe Noman é AI Product Lead e Group Product Manager, com mais de 10 anos liderando produtos digitais de alta complexidade em SaaS conversacional, fintech, saúde e e-commerce. Hoje lidera o domínio Cross da Octadesk (LWSA): o WOZ, motor de agentes de IA generativa (LLMs, RAG, tool calling e MCP), a parceria com a Meta, os novos canais, as integrações e os dados. Já estruturou operações de produto do zero e liderou times de até 25 pessoas.',
+    text: 'Luiz Filipe Noman é AI Product Lead e Head de Produto, com mais de 10 anos liderando produtos digitais de alta complexidade em SaaS conversacional, fintech, saúde e e-commerce. Hoje lidera o domínio Cross da Octadesk (LWSA): o WOZ, motor de agentes de IA generativa (LLMs, RAG, tool calling e MCP), a parceria com a Meta, os novos canais, as integrações e os dados. Já estruturou operações de produto do zero e liderou times de até 25 pessoas.',
     facts: [
       { label: 'Função atual', value: 'Product Lead na Octadesk (LWSA), desde jan/2026' },
       { label: 'Especialidades', value: 'Agentes de IA e IA generativa, SaaS conversacional, pagamentos e crédito, dados e CDP, e-commerce' },
@@ -53,7 +53,7 @@ const pt: Extra = {
     items: [
       {
         q: 'Quem é Luiz Filipe Noman?',
-        a: 'AI Product Lead e Group Product Manager brasileiro, com mais de 10 anos de experiência em SaaS conversacional, fintech, saúde e e-commerce de alto volume. Hoje é Product Lead na Octadesk (grupo LWSA), onde lidera a frente de agentes de IA, a parceria com a Meta e os novos canais.',
+        a: 'AI Product Lead e Head de Produto brasileiro, com mais de 10 anos de experiência em SaaS conversacional, fintech, saúde e e-commerce de alto volume. Hoje é Product Lead na Octadesk (grupo LWSA), onde lidera a frente de agentes de IA, a parceria com a Meta e os novos canais.',
       },
       {
         q: 'Que experiência ele tem com agentes de IA e LLMs?',
@@ -80,13 +80,13 @@ const pt: Extra = {
   cv: {
     nav: 'Currículo',
     title: 'Currículo de Luiz Filipe Noman | AI Product Lead',
-    description: 'Currículo completo: AI Product Lead e Group Product Manager com experiência em IA generativa, agentes de IA, LLMs, pagamentos e liderança de produto.',
+    description: 'Currículo completo: AI Product Lead e Head de Produto com experiência em IA generativa, agentes de IA, LLMs, pagamentos e liderança de produto.',
     intro: 'Currículo completo de Luiz Filipe Noman, também em PDF.',
     download: 'Baixar em PDF',
     back: 'Voltar ao site',
     summaryTitle: 'Resumo profissional',
     summary:
-      'AI Product Lead e Group Product Manager com mais de 10 anos de experiência em SaaS conversacional, fintech, saúde e e-commerce de alto volume. Lidero estratégia, discovery e entrega de produtos com IA generativa: agentes de IA com LLMs, RAG, tool calling e MCP, com guardrails, avaliação de qualidade (evals), observabilidade, governança e controle do custo de inferência. Experiência sólida em pagamentos, crédito, plataformas de dados (CDP), integrações e automações. Estruturei áreas de produto do zero, liderei times multidisciplinares de até 25 pessoas e entrego resultado medido em conversão, receita e custo.',
+      'AI Product Lead e Head de Produto com mais de 10 anos de experiência em SaaS conversacional, fintech, saúde e e-commerce de alto volume. Lidero estratégia, discovery e entrega de produtos com IA generativa: agentes de IA com LLMs, RAG, tool calling e MCP, com guardrails, avaliação de qualidade (evals), observabilidade, governança e controle do custo de inferência. Experiência sólida em pagamentos, crédito, plataformas de dados (CDP), integrações e automações. Estruturei áreas de produto do zero, liderei times multidisciplinares de até 25 pessoas e entrego resultado medido em conversão, receita e custo.',
     experienceTitle: 'Experiência profissional',
     educationTitle: 'Formação acadêmica',
     certsTitle: 'Certificações',
@@ -110,7 +110,7 @@ const en: Extra = {
   },
   summary: {
     title: 'In short',
-    text: 'Luiz Filipe Noman is an AI Product Lead and Group Product Manager with more than 10 years leading complex digital products in conversational SaaS, fintech, healthcare and e-commerce. He currently leads the Cross domain at Octadesk (LWSA): WOZ, the generative AI agent engine (LLMs, RAG, tool calling and MCP), the Meta partnership, new channels, integrations and data. He has built product operations from scratch and led teams of up to 25 people.',
+    text: 'Luiz Filipe Noman is an AI Product Lead and Head of Product with more than 10 years leading complex digital products in conversational SaaS, fintech, healthcare and e-commerce. He currently leads the Cross domain at Octadesk (LWSA): WOZ, the generative AI agent engine (LLMs, RAG, tool calling and MCP), the Meta partnership, new channels, integrations and data. He has built product operations from scratch and led teams of up to 25 people.',
     facts: [
       { label: 'Current role', value: 'Product Lead at Octadesk (LWSA), since Jan/2026' },
       { label: 'Expertise', value: 'AI agents and generative AI, conversational SaaS, payments and credit, data and CDP, e-commerce' },
@@ -126,7 +126,7 @@ const en: Extra = {
     items: [
       {
         q: 'Who is Luiz Filipe Noman?',
-        a: 'A Brazilian AI Product Lead and Group Product Manager with more than 10 years of experience in conversational SaaS, fintech, healthcare and high-volume e-commerce. He is currently Product Lead at Octadesk (LWSA group), where he leads AI agents, the Meta partnership and new channels.',
+        a: 'A Brazilian AI Product Lead and Head of Product with more than 10 years of experience in conversational SaaS, fintech, healthcare and high-volume e-commerce. He is currently Product Lead at Octadesk (LWSA group), where he leads AI agents, the Meta partnership and new channels.',
       },
       {
         q: 'What experience does he have with AI agents and LLMs?',
@@ -153,13 +153,13 @@ const en: Extra = {
   cv: {
     nav: 'Resume',
     title: 'Luiz Filipe Noman Resume | AI Product Lead',
-    description: 'Full resume: AI Product Lead and Group Product Manager experienced in generative AI, AI agents, LLMs, payments and product leadership.',
+    description: 'Full resume: AI Product Lead and Head of Product experienced in generative AI, AI agents, LLMs, payments and product leadership.',
     intro: 'Luiz Filipe Noman’s full resume, also available as a PDF.',
     download: 'Download PDF',
     back: 'Back to the site',
     summaryTitle: 'Professional summary',
     summary:
-      'AI Product Lead and Group Product Manager with more than 10 years of experience in conversational SaaS, fintech, healthcare and high-volume e-commerce. I lead strategy, discovery and delivery of generative AI products: AI agents built on LLMs, RAG, tool calling and MCP, with guardrails, evals, observability, governance and inference cost control. Solid background in payments, credit, data platforms (CDP), integrations and automation. I have built product organizations from scratch, led cross-functional teams of up to 25 people and deliver results measured in conversion, revenue and cost.',
+      'AI Product Lead and Head of Product with more than 10 years of experience in conversational SaaS, fintech, healthcare and high-volume e-commerce. I lead strategy, discovery and delivery of generative AI products: AI agents built on LLMs, RAG, tool calling and MCP, with guardrails, evals, observability, governance and inference cost control. Solid background in payments, credit, data platforms (CDP), integrations and automation. I have built product organizations from scratch, led cross-functional teams of up to 25 people and deliver results measured in conversion, revenue and cost.',
     experienceTitle: 'Professional experience',
     educationTitle: 'Education',
     certsTitle: 'Certifications',
@@ -183,7 +183,7 @@ const es: Extra = {
   },
   summary: {
     title: 'En resumen',
-    text: 'Luiz Filipe Noman es AI Product Lead y Group Product Manager, con más de 10 años liderando productos digitales de alta complejidad en SaaS conversacional, fintech, salud y e-commerce. Hoy lidera el dominio Cross de Octadesk (LWSA): WOZ, el motor de agentes de IA generativa (LLMs, RAG, tool calling y MCP), la alianza con Meta, los nuevos canales, las integraciones y los datos. Ha estructurado operaciones de producto desde cero y liderado equipos de hasta 25 personas.',
+    text: 'Luiz Filipe Noman es AI Product Lead y Head de Producto, con más de 10 años liderando productos digitales de alta complejidad en SaaS conversacional, fintech, salud y e-commerce. Hoy lidera el dominio Cross de Octadesk (LWSA): WOZ, el motor de agentes de IA generativa (LLMs, RAG, tool calling y MCP), la alianza con Meta, los nuevos canales, las integraciones y los datos. Ha estructurado operaciones de producto desde cero y liderado equipos de hasta 25 personas.',
     facts: [
       { label: 'Rol actual', value: 'Product Lead en Octadesk (LWSA), desde ene/2026' },
       { label: 'Especialidades', value: 'Agentes de IA e IA generativa, SaaS conversacional, pagos y crédito, datos y CDP, e-commerce' },
@@ -199,7 +199,7 @@ const es: Extra = {
     items: [
       {
         q: '¿Quién es Luiz Filipe Noman?',
-        a: 'AI Product Lead y Group Product Manager brasileño, con más de 10 años de experiencia en SaaS conversacional, fintech, salud y e-commerce de alto volumen. Hoy es Product Lead en Octadesk (grupo LWSA), donde lidera el frente de agentes de IA, la alianza con Meta y los nuevos canales.',
+        a: 'AI Product Lead y Head de Producto brasileño, con más de 10 años de experiencia en SaaS conversacional, fintech, salud y e-commerce de alto volumen. Hoy es Product Lead en Octadesk (grupo LWSA), donde lidera el frente de agentes de IA, la alianza con Meta y los nuevos canales.',
       },
       {
         q: '¿Qué experiencia tiene con agentes de IA y LLMs?',
@@ -226,13 +226,13 @@ const es: Extra = {
   cv: {
     nav: 'CV',
     title: 'CV de Luiz Filipe Noman | AI Product Lead',
-    description: 'CV completo: AI Product Lead y Group Product Manager con experiencia en IA generativa, agentes de IA, LLMs, pagos y liderazgo de producto.',
+    description: 'CV completo: AI Product Lead y Head de Producto con experiencia en IA generativa, agentes de IA, LLMs, pagos y liderazgo de producto.',
     intro: 'CV completo de Luiz Filipe Noman, también en PDF.',
     download: 'Descargar en PDF',
     back: 'Volver al sitio',
     summaryTitle: 'Resumen profesional',
     summary:
-      'AI Product Lead y Group Product Manager con más de 10 años de experiencia en SaaS conversacional, fintech, salud y e-commerce de alto volumen. Lidero estrategia, discovery y entrega de productos con IA generativa: agentes de IA con LLMs, RAG, tool calling y MCP, con guardrails, evaluación de calidad (evals), observabilidad, gobernanza y control del costo de inferencia. Sólida experiencia en pagos, crédito, plataformas de datos (CDP), integraciones y automatizaciones. Estructuré áreas de producto desde cero, lideré equipos multidisciplinarios de hasta 25 personas y entrego resultados medidos en conversión, ingresos y costo.',
+      'AI Product Lead y Head de Producto con más de 10 años de experiencia en SaaS conversacional, fintech, salud y e-commerce de alto volumen. Lidero estrategia, discovery y entrega de productos con IA generativa: agentes de IA con LLMs, RAG, tool calling y MCP, con guardrails, evaluación de calidad (evals), observabilidad, gobernanza y control del costo de inferencia. Sólida experiencia en pagos, crédito, plataformas de datos (CDP), integraciones y automatizaciones. Estructuré áreas de producto desde cero, lideré equipos multidisciplinarios de hasta 25 personas y entrego resultados medidos en conversión, ingresos y costo.',
     experienceTitle: 'Experiencia profesional',
     educationTitle: 'Formación académica',
     certsTitle: 'Certificaciones',

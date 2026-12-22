@@ -13,7 +13,14 @@ export type Passage = {
   text: string;
   wins?: string[];
   /** Evolução de cargos dentro da empresa, do primeiro ao último. */
-  steps?: { period: string; role: string; text: string; wins: string[] }[];
+  steps?: {
+    period: string;
+    role: string;
+    text: string;
+    wins: string[];
+    /** Texto curto do degrau na escada de cargos. */
+    climb: { role: string; when: string; scope: string };
+  }[];
 };
 
 export type HomeCase = { key: 'cotacao' | 'voos' | 'danfe' | 'retiro'; title: string; text: string; link?: string };
@@ -25,7 +32,7 @@ export type HomeContent = {
   nav: { journey: string; cases: string; blog: string; cv: string; contact: string };
   /** O que ele faz, em quatro frases, sem números (os números ficam na trajetória). */
   value: { title: string; items: { title: string; text: string }[] };
-  journey: { title: string; intro: string; winsLabel: string; items: Passage[] };
+  journey: { title: string; intro: string; winsLabel: string; climbLabel: string; items: Passage[] };
   cases: { title: string; intro: string; visit: string; items: HomeCase[] };
   education: {
     title: string;
@@ -39,9 +46,9 @@ export type HomeContent = {
 };
 
 const pt: HomeContent = {
-  role: 'AI Product Lead | Group Product Manager',
+  role: 'AI Product Lead | Head de Produto',
   pitch:
-    'Sou AI Product Lead e Group Product Manager, com mais de 10 anos de experiência em SaaS conversacional, fintech, saúde e e-commerce de alto volume. Hoje lidero a frente de **agentes de IA** da Octadesk (LWSA), a parceria com a **Meta** e os **novos canais**. Já liderei times de produto de até **25 pessoas** e entrego resultado medido em conversão, receita e custo.',
+    'Sou AI Product Lead e Head de Produto, com mais de 10 anos de experiência em SaaS conversacional, fintech, saúde e e-commerce de alto volume. Hoje lidero a frente de **agentes de IA** da Octadesk (LWSA), a parceria com a **Meta** e os **novos canais**. Já liderei times de produto de até **25 pessoas** e entrego resultado medido em conversão, receita e custo.',
   cta: { talk: 'Vamos conversar', linkedin: 'LinkedIn', resume: 'Ver currículo completo' },
   nav: { journey: 'Trajetória', cases: 'Cases', blog: 'Blog', cv: 'Currículo', contact: 'Contato' },
   value: {
@@ -69,6 +76,7 @@ const pt: HomeContent = {
     title: 'Trajetória',
     intro: 'O que construí, liderei e coloquei no ar em cada empresa.',
     winsLabel: 'Principais entregas',
+    climbLabel: 'Evolução de cargos',
     items: [
       {
         company: 'Octadesk (LWSA)',
@@ -93,12 +101,13 @@ const pt: HomeContent = {
         tone: 'orange',
         period: '2023 – 2025',
         place: 'Barueri – SP',
-        role: 'De Product Manager a Head de Produto',
+        role: 'Head de Produto (Group Product Manager)',
         text: 'Entrei como Product Manager de produtos financeiros e, em cinco meses, cheguei a Head de Produto do maior e-commerce de máquinas e ferramentas do Brasil.',
         steps: [
           {
             period: 'Out/2023 – Mar/2024',
             role: 'Product Manager',
+            climb: { role: 'Product Manager', when: '2023 – 2024', scope: 'Produtos financeiros' },
             text: 'Assumi os produtos financeiros. Consolidei a área, unindo pagamentos, processos e equipes, e cuidei do backlog e do roadmap do ERP B2B.',
             wins: [
               '**Antifraude e conciliação:** reduzi em **52%** o chargeback aprovado pela mesa manual e elevei a conciliação de recebíveis de **50% para 84%**.',
@@ -107,6 +116,7 @@ const pt: HomeContent = {
           {
             period: 'Mar/2024 – Out/2025',
             role: 'Head de Produto (Group Product Manager)',
+            climb: { role: 'Head de Produto', when: '2024 – 2025', scope: 'Canais digitais, 14 pessoas' },
             text: 'Respondi pela estratégia de produto dos canais digitais e omnichannel (e-commerce, app, lojas físicas, PDV e televendas). Liderei 14 pessoas entre PMs, POs e UX/UI Designers, com roadmap guiado por OKRs e gestão de CAPEX e OPEX.',
             wins: [
               '**IA conversacional:** lancei assistente com PLN (NLP) e IA generativa na página de produto: **+5 p.p.** de conversão para o carrinho.',
@@ -126,18 +136,20 @@ const pt: HomeContent = {
         tone: 'green',
         period: '2019 – 2023',
         place: 'Ribeirão Preto – SP',
-        role: 'De Product Manager a CPO',
+        role: 'CPO (Diretor de Produtos)',
         text: 'Entrei no grupo como Product Manager e, em menos de dois anos, cheguei a CPO da Mais TODOS, a startup de tecnologia do Cartão de TODOS. No caminho, fiz o 0 a 1 do negócio e montei a área de produto.',
         steps: [
           {
             period: 'Fev/2019 – Set/2019',
             role: 'Product Manager',
+            climb: { role: 'Product Manager', when: '2019', scope: 'Visão e discovery' },
             text: 'Comecei no Cartão de TODOS. Defini a visão de produto, priorizei o backlog e conduzi product discovery e lean inception, alinhando negócio e times ágeis.',
             wins: [],
           },
           {
             period: 'Set/2019 – Nov/2020',
             role: 'Head de Produto (Group Product Manager)',
+            climb: { role: 'Head de Produto', when: '2019 – 2020', scope: '0 a 1 da startup' },
             text: 'Assumi o 0 a 1 da startup. Contratei o time de produto, estruturei discovery e delivery e implantei métricas como CSAT e NPS.',
             wins: [
               '**Crescimento:** lancei os primeiros produtos, base para a startup ir de **zero a 7 dígitos de faturamento em 2 anos**.',
@@ -146,6 +158,7 @@ const pt: HomeContent = {
           {
             period: 'Nov/2020 – Mai/2023',
             role: 'CPO (Diretor de Produtos)',
+            climb: { role: 'CPO', when: '2020 – 2023', scope: 'Todo o portfólio, 25 pessoas' },
             text: 'Respondi por toda a linha de produtos digitais do grupo e levei a área a 25 pessoas (PMs, POs, QA, UX, UI, UX Writing e UX Research).',
             wins: [
               '**SuperApp:** criei a wallet B2C Cartão de TODOS, do **zero a 5 milhões de usuários**, integrada ao ERP de saúde, com **500 mil+** consultas agendadas por mês e resultados de exames no app.',
@@ -218,9 +231,9 @@ const pt: HomeContent = {
 };
 
 const en: HomeContent = {
-  role: 'AI Product Lead | Group Product Manager',
+  role: 'AI Product Lead | Head of Product',
   pitch:
-    'I am an AI Product Lead and Group Product Manager with more than 10 years of experience in conversational SaaS, fintech, healthcare and high-volume e-commerce. Today I lead **AI agents** at Octadesk (LWSA), the **Meta** partnership and **new channels**. I have led product teams of up to **25 people** and deliver results measured in conversion, revenue and cost.',
+    'I am an AI Product Lead and Head of Product with more than 10 years of experience in conversational SaaS, fintech, healthcare and high-volume e-commerce. Today I lead **AI agents** at Octadesk (LWSA), the **Meta** partnership and **new channels**. I have led product teams of up to **25 people** and deliver results measured in conversion, revenue and cost.',
   cta: { talk: 'Let’s talk', linkedin: 'LinkedIn', resume: 'View full resume' },
   nav: { journey: 'Experience', cases: 'Cases', blog: 'Blog', cv: 'Resume', contact: 'Contact' },
   value: {
@@ -248,6 +261,7 @@ const en: HomeContent = {
     title: 'Experience',
     intro: 'What I built, led and shipped at each company.',
     winsLabel: 'Key results',
+    climbLabel: 'Career progression',
     items: [
       {
         company: 'Octadesk (LWSA)',
@@ -272,12 +286,13 @@ const en: HomeContent = {
         tone: 'orange',
         period: '2023 – 2025',
         place: 'Barueri, Brazil',
-        role: 'From Product Manager to Head of Product',
+        role: 'Head of Product (Group Product Manager)',
         text: 'I joined as Product Manager for financial products and, within five months, became Head of Product at Brazil’s largest machinery and tools e-commerce.',
         steps: [
           {
             period: 'Oct 2023 – Mar 2024',
             role: 'Product Manager',
+            climb: { role: 'Product Manager', when: '2023 – 2024', scope: 'Financial products' },
             text: 'I took on financial products. I consolidated the area, bringing together payments, processes and teams, and managed the backlog and roadmap of the B2B ERP.',
             wins: [
               '**Fraud prevention and reconciliation:** I cut chargebacks approved by manual review by **52%** and raised receivables reconciliation from **50% to 84%**.',
@@ -286,6 +301,7 @@ const en: HomeContent = {
           {
             period: 'Mar 2024 – Oct 2025',
             role: 'Head of Product (Group Product Manager)',
+            climb: { role: 'Head of Product', when: '2024 – 2025', scope: 'Digital channels, 14 people' },
             text: 'I owned product strategy for the digital and omnichannel channels (e-commerce, app, stores, POS and telesales). I led 14 people across PMs, POs and UX/UI designers, with an OKR-driven roadmap and CAPEX and OPEX management.',
             wins: [
               '**Conversational AI:** I launched an NLP and generative AI assistant on product pages: **+5 p.p.** conversion to cart.',
@@ -305,18 +321,20 @@ const en: HomeContent = {
         tone: 'green',
         period: '2019 – 2023',
         place: 'Ribeirão Preto, Brazil',
-        role: 'From Product Manager to CPO',
+        role: 'CPO (Director of Products)',
         text: 'I joined the group as a Product Manager and, in less than two years, became CPO of Mais TODOS, the technology startup of Cartão de TODOS. Along the way, I took the business from 0 to 1 and built the product organization.',
         steps: [
           {
             period: 'Feb 2019 – Sep 2019',
             role: 'Product Manager',
+            climb: { role: 'Product Manager', when: '2019', scope: 'Vision and discovery' },
             text: 'I started at Cartão de TODOS. I defined the product vision, prioritized the backlog and ran product discovery and lean inception, aligning business and agile teams.',
             wins: [],
           },
           {
             period: 'Sep 2019 – Nov 2020',
             role: 'Head of Product (Group Product Manager)',
+            climb: { role: 'Head of Product', when: '2019 – 2020', scope: 'Startup from 0 to 1' },
             text: 'I took on the startup’s 0 to 1. I hired the product team, set up discovery and delivery and implemented metrics such as CSAT and NPS.',
             wins: [
               '**Growth:** I launched the first products, the foundation for the startup to go from **zero to 7-digit revenue in 2 years**.',
@@ -325,6 +343,7 @@ const en: HomeContent = {
           {
             period: 'Nov 2020 – May 2023',
             role: 'CPO (Director of Products)',
+            climb: { role: 'CPO', when: '2020 – 2023', scope: 'Entire portfolio, 25 people' },
             text: 'I owned the group’s entire digital product line and grew the team to 25 people (PMs, POs, QA, UX, UI, UX writing and UX research).',
             wins: [
               '**SuperApp:** I created the Cartão de TODOS B2C wallet, from **zero to 5 million users**, integrated with the healthcare ERP, with **500k+** appointments booked per month and test results in the app.',
@@ -397,9 +416,9 @@ const en: HomeContent = {
 };
 
 const es: HomeContent = {
-  role: 'AI Product Lead | Group Product Manager',
+  role: 'AI Product Lead | Head de Producto',
   pitch:
-    'Soy AI Product Lead y Group Product Manager, con más de 10 años de experiencia en SaaS conversacional, fintech, salud y e-commerce de alto volumen. Hoy lidero el frente de **agentes de IA** de Octadesk (LWSA), la alianza con **Meta** y los **nuevos canales**. He liderado equipos de producto de hasta **25 personas** y entrego resultados medidos en conversión, ingresos y costo.',
+    'Soy AI Product Lead y Head de Producto, con más de 10 años de experiencia en SaaS conversacional, fintech, salud y e-commerce de alto volumen. Hoy lidero el frente de **agentes de IA** de Octadesk (LWSA), la alianza con **Meta** y los **nuevos canales**. He liderado equipos de producto de hasta **25 personas** y entrego resultados medidos en conversión, ingresos y costo.',
   cta: { talk: 'Conversemos', linkedin: 'LinkedIn', resume: 'Ver CV completo' },
   nav: { journey: 'Trayectoria', cases: 'Cases', blog: 'Blog', cv: 'CV', contact: 'Contacto' },
   value: {
@@ -427,6 +446,7 @@ const es: HomeContent = {
     title: 'Trayectoria',
     intro: 'Lo que construí, lideré y puse en producción en cada empresa.',
     winsLabel: 'Principales entregas',
+    climbLabel: 'Evolución de cargos',
     items: [
       {
         company: 'Octadesk (LWSA)',
@@ -451,12 +471,13 @@ const es: HomeContent = {
         tone: 'orange',
         period: '2023 – 2025',
         place: 'Barueri, Brasil',
-        role: 'De Product Manager a Head de Producto',
+        role: 'Head de Producto (Group Product Manager)',
         text: 'Entré como Product Manager de productos financieros y, en cinco meses, llegué a Head de Producto del mayor e-commerce de máquinas y herramientas de Brasil.',
         steps: [
           {
             period: 'Oct/2023 – Mar/2024',
             role: 'Product Manager',
+            climb: { role: 'Product Manager', when: '2023 – 2024', scope: 'Productos financieros' },
             text: 'Asumí los productos financieros. Consolidé el área, uniendo pagos, procesos y equipos, y gestioné el backlog y el roadmap del ERP B2B.',
             wins: [
               '**Antifraude y conciliación:** reduje en **52%** los contracargos aprobados por revisión manual y elevé la conciliación de cobros de **50% a 84%**.',
@@ -465,6 +486,7 @@ const es: HomeContent = {
           {
             period: 'Mar/2024 – Oct/2025',
             role: 'Head de Producto (Group Product Manager)',
+            climb: { role: 'Head de Producto', when: '2024 – 2025', scope: 'Canales digitales, 14 personas' },
             text: 'Respondí por la estrategia de producto de los canales digitales y omnicanal (e-commerce, app, tiendas, PDV y televentas). Lideré a 14 personas entre PMs, POs y UX/UI Designers, con roadmap guiado por OKRs y gestión de CAPEX y OPEX.',
             wins: [
               '**IA conversacional:** lancé un asistente con PLN (NLP) e IA generativa en la página de producto: **+5 p.p.** de conversión al carrito.',
@@ -484,18 +506,20 @@ const es: HomeContent = {
         tone: 'green',
         period: '2019 – 2023',
         place: 'Ribeirão Preto, Brasil',
-        role: 'De Product Manager a CPO',
+        role: 'CPO (Director de Productos)',
         text: 'Entré al grupo como Product Manager y, en menos de dos años, llegué a CPO de Mais TODOS, la startup de tecnología de Cartão de TODOS. En el camino, hice el 0 a 1 del negocio y armé el área de producto.',
         steps: [
           {
             period: 'Feb/2019 – Sep/2019',
             role: 'Product Manager',
+            climb: { role: 'Product Manager', when: '2019', scope: 'Visión y discovery' },
             text: 'Empecé en Cartão de TODOS. Definí la visión de producto, prioricé el backlog y conduje product discovery y lean inception, alineando negocio y equipos ágiles.',
             wins: [],
           },
           {
             period: 'Sep/2019 – Nov/2020',
             role: 'Head de Producto (Group Product Manager)',
+            climb: { role: 'Head de Producto', when: '2019 – 2020', scope: '0 a 1 de la startup' },
             text: 'Asumí el 0 a 1 de la startup. Contraté al equipo de producto, estructuré discovery y delivery e implanté métricas como CSAT y NPS.',
             wins: [
               '**Crecimiento:** lancé los primeros productos, base para que la startup pasara de **cero a 7 dígitos de facturación en 2 años**.',
@@ -504,6 +528,7 @@ const es: HomeContent = {
           {
             period: 'Nov/2020 – May/2023',
             role: 'CPO (Director de Productos)',
+            climb: { role: 'CPO', when: '2020 – 2023', scope: 'Todo el portafolio, 25 personas' },
             text: 'Respondí por toda la línea de productos digitales del grupo y llevé el área a 25 personas (PMs, POs, QA, UX, UI, UX Writing y UX Research).',
             wins: [
               '**SuperApp:** creé la wallet B2C Cartão de TODOS, de **cero a 5 millones de usuarios**, integrada al ERP de salud, con **500 mil+** consultas agendadas por mes y resultados de exámenes en la app.',
