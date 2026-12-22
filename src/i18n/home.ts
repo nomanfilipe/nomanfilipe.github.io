@@ -56,7 +56,7 @@ const pt: HomeContent = {
     items: [
       {
         title: 'Agentes de IA que funcionam em produção',
-        text: 'Da estratégia de IA generativa à operação: orquestração de multiagentes com LLMs, RAG e tool calling, integrações por APIs, webhooks e MCP (Client e Server) e automação de processos com workflows agênticos. Tudo com guardrails, avaliação de qualidade (evals), observabilidade e custo de inferência sob controle.',
+        text: 'Da estratégia de IA generativa à operação: orquestração de multiagentes com LLMs, RAG e tool calling, integrações por APIs, webhooks e MCP (Client e Server) e automação de processos com workflows agênticos no-code/low-code. Tudo com guardrails, avaliação de qualidade (evals), observabilidade e custo de inferência sob controle.',
       },
       {
         title: 'Produto do zero à escala',
@@ -241,7 +241,7 @@ const en: HomeContent = {
     items: [
       {
         title: 'AI agents that work in production',
-        text: 'From generative AI strategy to operations: multi-agent orchestration with LLMs, RAG and tool calling, integrations through APIs, webhooks and MCP (Client and Server) and process automation with agentic workflows. All with guardrails, evals, observability and inference cost under control.',
+        text: 'From generative AI strategy to operations: multi-agent orchestration with LLMs, RAG and tool calling, integrations through APIs, webhooks and MCP (Client and Server) and process automation with no-code/low-code agentic workflows. All with guardrails, evals, observability and inference cost under control.',
       },
       {
         title: 'Products from zero to scale',
@@ -426,7 +426,7 @@ const es: HomeContent = {
     items: [
       {
         title: 'Agentes de IA que funcionan en producción',
-        text: 'De la estrategia de IA generativa a la operación: orquestación de multiagentes con LLMs, RAG y tool calling, integraciones por APIs, webhooks y MCP (Client y Server) y automatización de procesos con workflows agénticos. Todo con guardrails, evaluación de calidad (evals), observabilidad y costo de inferencia bajo control.',
+        text: 'De la estrategia de IA generativa a la operación: orquestación de multiagentes con LLMs, RAG y tool calling, integraciones por APIs, webhooks y MCP (Client y Server) y automatización de procesos con workflows agénticos no-code/low-code. Todo con guardrails, evaluación de calidad (evals), observabilidad y costo de inferencia bajo control.',
       },
       {
         title: 'Producto de cero a escala',
