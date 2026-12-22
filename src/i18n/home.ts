@@ -93,17 +93,31 @@ const pt: HomeContent = {
         tone: 'orange',
         period: '2023 – 2025',
         place: 'Barueri – SP',
-        role: 'De Product Manager a Group Product Manager',
-        text: 'Entrei como Product Manager de produtos financeiros e, em cinco meses, assumi como Group Product Manager a estratégia dos canais digitais e omnichannel (e-commerce, app, lojas físicas, PDV e televendas) do maior e-commerce de máquinas e ferramentas do Brasil. Liderei 14 pessoas entre PMs, POs e UX/UI Designers, com roadmap guiado por OKRs e gestão de CAPEX e OPEX.',
-        wins: [
-          '**IA conversacional:** lancei assistente com PLN (NLP) e IA generativa na página de produto: **+5 p.p.** de conversão para o carrinho.',
-          '**Catálogo com IA:** criei a ficha técnica que classifica produtos, extrai e padroniza dados: **R$ 900 mil por ano** de economia com solução terceira e **28%** menos tempo de cadastro.',
-          '**Pagamentos:** refatorei o fluxo de pagamentos do e-commerce: **+5 p.p.** em cartão de crédito e **R$ 1,2 milhão** a menos em chargeback.',
-          '**Antifraude e conciliação:** reduzi em **52%** o chargeback aprovado pela mesa manual e elevei a conciliação de recebíveis de **50% para 84%**.',
-          '**Crédito B2B:** desenvolvi motor de crédito próprio que aumentou as vendas B2B em **30%**.',
-          '**CRM no WhatsApp:** implementei a recuperação de carrinhos abandonados, com **+400%** de receita.',
-          '**Martech:** unifiquei os dados cross-channel da companhia, com **−10%** nos custos de marketing.',
-          '**Avaliações com IA:** lancei reviews com fotos, vídeos e resumos gerados por IA: **+316%** de avaliações por mês.',
+        role: 'De Product Manager a Head de Produto',
+        text: 'Entrei como Product Manager de produtos financeiros e, em cinco meses, cheguei a Head de Produto do maior e-commerce de máquinas e ferramentas do Brasil.',
+        steps: [
+          {
+            period: 'Out/2023 – Mar/2024',
+            role: 'Product Manager',
+            text: 'Assumi os produtos financeiros. Consolidei a área, unindo pagamentos, processos e equipes, e cuidei do backlog e do roadmap do ERP B2B.',
+            wins: [
+              '**Antifraude e conciliação:** reduzi em **52%** o chargeback aprovado pela mesa manual e elevei a conciliação de recebíveis de **50% para 84%**.',
+            ],
+          },
+          {
+            period: 'Mar/2024 – Out/2025',
+            role: 'Head de Produto (Group Product Manager)',
+            text: 'Respondi pela estratégia de produto dos canais digitais e omnichannel (e-commerce, app, lojas físicas, PDV e televendas). Liderei 14 pessoas entre PMs, POs e UX/UI Designers, com roadmap guiado por OKRs e gestão de CAPEX e OPEX.',
+            wins: [
+              '**IA conversacional:** lancei assistente com PLN (NLP) e IA generativa na página de produto: **+5 p.p.** de conversão para o carrinho.',
+              '**Catálogo com IA:** criei a ficha técnica que classifica produtos, extrai e padroniza dados: **R$ 900 mil por ano** de economia com solução terceira e **28%** menos tempo de cadastro.',
+              '**Pagamentos:** refatorei o fluxo de pagamentos do e-commerce: **+5 p.p.** em cartão de crédito e **R$ 1,2 milhão** a menos em chargeback.',
+              '**Crédito B2B:** desenvolvi motor de crédito próprio que aumentou as vendas B2B em **30%**.',
+              '**CRM no WhatsApp:** implementei a recuperação de carrinhos abandonados, com **+400%** de receita.',
+              '**Martech:** unifiquei os dados cross-channel da companhia, com **−10%** nos custos de marketing.',
+              '**Avaliações com IA:** lancei reviews com fotos, vídeos e resumos gerados por IA: **+316%** de avaliações por mês.',
+            ],
+          },
         ],
       },
       {
@@ -123,7 +137,7 @@ const pt: HomeContent = {
           },
           {
             period: 'Set/2019 – Nov/2020',
-            role: 'Group Product Manager',
+            role: 'Head de Produto (Group Product Manager)',
             text: 'Assumi o 0 a 1 da startup. Contratei o time de produto, estruturei discovery e delivery e implantei métricas como CSAT e NPS.',
             wins: [
               '**Crescimento:** lancei os primeiros produtos, base para a startup ir de **zero a 7 dígitos de faturamento em 2 anos**.',
@@ -258,17 +272,31 @@ const en: HomeContent = {
         tone: 'orange',
         period: '2023 – 2025',
         place: 'Barueri, Brazil',
-        role: 'From Product Manager to Group Product Manager',
-        text: 'I joined as Product Manager for financial products and, within five months, took over as Group Product Manager the strategy for the digital and omnichannel channels (e-commerce, app, stores, POS and telesales) of Brazil’s largest machinery and tools e-commerce. I led 14 people across PMs, POs and UX/UI designers, with an OKR-driven roadmap and CAPEX and OPEX management.',
-        wins: [
-          '**Conversational AI:** I launched an NLP and generative AI assistant on product pages: **+5 p.p.** conversion to cart.',
-          '**AI catalog:** I built the product data sheet that classifies products and extracts and standardizes data: **R$ 900k per year** saved on a third-party tool and **28%** less time to register products.',
-          '**Payments:** I refactored the e-commerce payment flow: **+5 p.p.** in credit card payments and **R$ 1.2 million** less in chargebacks.',
-          '**Fraud prevention and reconciliation:** I cut chargebacks approved by manual review by **52%** and raised receivables reconciliation from **50% to 84%**.',
-          '**B2B credit:** I developed an in-house credit engine that grew B2B sales by **30%**.',
-          '**CRM on WhatsApp:** I implemented abandoned cart recovery, with **+400%** revenue.',
-          '**Martech:** I unified the company’s cross-channel data, cutting marketing costs by **10%**.',
-          '**AI-powered reviews:** I launched reviews with photos, videos and AI-generated summaries: **+316%** reviews per month.',
+        role: 'From Product Manager to Head of Product',
+        text: 'I joined as Product Manager for financial products and, within five months, became Head of Product at Brazil’s largest machinery and tools e-commerce.',
+        steps: [
+          {
+            period: 'Oct 2023 – Mar 2024',
+            role: 'Product Manager',
+            text: 'I took on financial products. I consolidated the area, bringing together payments, processes and teams, and managed the backlog and roadmap of the B2B ERP.',
+            wins: [
+              '**Fraud prevention and reconciliation:** I cut chargebacks approved by manual review by **52%** and raised receivables reconciliation from **50% to 84%**.',
+            ],
+          },
+          {
+            period: 'Mar 2024 – Oct 2025',
+            role: 'Head of Product (Group Product Manager)',
+            text: 'I owned product strategy for the digital and omnichannel channels (e-commerce, app, stores, POS and telesales). I led 14 people across PMs, POs and UX/UI designers, with an OKR-driven roadmap and CAPEX and OPEX management.',
+            wins: [
+              '**Conversational AI:** I launched an NLP and generative AI assistant on product pages: **+5 p.p.** conversion to cart.',
+              '**AI catalog:** I built the product data sheet that classifies products and extracts and standardizes data: **R$ 900k per year** saved on a third-party tool and **28%** less time to register products.',
+              '**Payments:** I refactored the e-commerce payment flow: **+5 p.p.** in credit card payments and **R$ 1.2 million** less in chargebacks.',
+              '**B2B credit:** I developed an in-house credit engine that grew B2B sales by **30%**.',
+              '**CRM on WhatsApp:** I implemented abandoned cart recovery, with **+400%** revenue.',
+              '**Martech:** I unified the company’s cross-channel data, cutting marketing costs by **10%**.',
+              '**AI-powered reviews:** I launched reviews with photos, videos and AI-generated summaries: **+316%** reviews per month.',
+            ],
+          },
         ],
       },
       {
@@ -288,7 +316,7 @@ const en: HomeContent = {
           },
           {
             period: 'Sep 2019 – Nov 2020',
-            role: 'Group Product Manager',
+            role: 'Head of Product (Group Product Manager)',
             text: 'I took on the startup’s 0 to 1. I hired the product team, set up discovery and delivery and implemented metrics such as CSAT and NPS.',
             wins: [
               '**Growth:** I launched the first products, the foundation for the startup to go from **zero to 7-digit revenue in 2 years**.',
@@ -423,17 +451,31 @@ const es: HomeContent = {
         tone: 'orange',
         period: '2023 – 2025',
         place: 'Barueri, Brasil',
-        role: 'De Product Manager a Group Product Manager',
-        text: 'Entré como Product Manager de productos financieros y, en cinco meses, asumí como Group Product Manager la estrategia de los canales digitales y omnicanal (e-commerce, app, tiendas, PDV y televentas) del mayor e-commerce de máquinas y herramientas de Brasil. Lideré a 14 personas entre PMs, POs y UX/UI Designers, con roadmap guiado por OKRs y gestión de CAPEX y OPEX.',
-        wins: [
-          '**IA conversacional:** lancé un asistente con PLN (NLP) e IA generativa en la página de producto: **+5 p.p.** de conversión al carrito.',
-          '**Catálogo con IA:** creé la ficha técnica que clasifica productos, extrae y estandariza datos: **R$ 900 mil por año** de ahorro en una solución de terceros y **28%** menos tiempo de registro.',
-          '**Pagos:** refactoricé el flujo de pagos del e-commerce: **+5 p.p.** en tarjeta de crédito y **R$ 1,2 millones** menos en contracargos.',
-          '**Antifraude y conciliación:** reduje en **52%** los contracargos aprobados por revisión manual y elevé la conciliación de cobros de **50% a 84%**.',
-          '**Crédito B2B:** desarrollé un motor de crédito propio que aumentó las ventas B2B en un **30%**.',
-          '**CRM en WhatsApp:** implementé la recuperación de carritos abandonados, con **+400%** de ingresos.',
-          '**Martech:** unifiqué los datos cross-channel de la compañía, con **−10%** en costos de marketing.',
-          '**Reseñas con IA:** lancé reseñas con fotos, videos y resúmenes generados por IA: **+316%** de reseñas por mes.',
+        role: 'De Product Manager a Head de Producto',
+        text: 'Entré como Product Manager de productos financieros y, en cinco meses, llegué a Head de Producto del mayor e-commerce de máquinas y herramientas de Brasil.',
+        steps: [
+          {
+            period: 'Oct/2023 – Mar/2024',
+            role: 'Product Manager',
+            text: 'Asumí los productos financieros. Consolidé el área, uniendo pagos, procesos y equipos, y gestioné el backlog y el roadmap del ERP B2B.',
+            wins: [
+              '**Antifraude y conciliación:** reduje en **52%** los contracargos aprobados por revisión manual y elevé la conciliación de cobros de **50% a 84%**.',
+            ],
+          },
+          {
+            period: 'Mar/2024 – Oct/2025',
+            role: 'Head de Producto (Group Product Manager)',
+            text: 'Respondí por la estrategia de producto de los canales digitales y omnicanal (e-commerce, app, tiendas, PDV y televentas). Lideré a 14 personas entre PMs, POs y UX/UI Designers, con roadmap guiado por OKRs y gestión de CAPEX y OPEX.',
+            wins: [
+              '**IA conversacional:** lancé un asistente con PLN (NLP) e IA generativa en la página de producto: **+5 p.p.** de conversión al carrito.',
+              '**Catálogo con IA:** creé la ficha técnica que clasifica productos, extrae y estandariza datos: **R$ 900 mil por año** de ahorro en una solución de terceros y **28%** menos tiempo de registro.',
+              '**Pagos:** refactoricé el flujo de pagos del e-commerce: **+5 p.p.** en tarjeta de crédito y **R$ 1,2 millones** menos en contracargos.',
+              '**Crédito B2B:** desarrollé un motor de crédito propio que aumentó las ventas B2B en un **30%**.',
+              '**CRM en WhatsApp:** implementé la recuperación de carritos abandonados, con **+400%** de ingresos.',
+              '**Martech:** unifiqué los datos cross-channel de la compañía, con **−10%** en costos de marketing.',
+              '**Reseñas con IA:** lancé reseñas con fotos, videos y resúmenes generados por IA: **+316%** de reseñas por mes.',
+            ],
+          },
         ],
       },
       {
@@ -453,7 +495,7 @@ const es: HomeContent = {
           },
           {
             period: 'Sep/2019 – Nov/2020',
-            role: 'Group Product Manager',
+            role: 'Head de Producto (Group Product Manager)',
             text: 'Asumí el 0 a 1 de la startup. Contraté al equipo de producto, estructuré discovery y delivery e implanté métricas como CSAT y NPS.',
             wins: [
               '**Crecimiento:** lancé los primeros productos, base para que la startup pasara de **cero a 7 dígitos de facturación en 2 años**.',
