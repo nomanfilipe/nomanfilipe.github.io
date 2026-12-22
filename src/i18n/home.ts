@@ -24,7 +24,7 @@ export type Passage = {
   }[];
 };
 
-export type HomeCase = { key: 'cotacao' | 'voos' | 'danfe' | 'retiro'; title: string; text: string; link?: string };
+export type HomeCase = { key: 'cotacao' | 'voos' | 'danfe'; title: string; text: string; link?: string };
 
 export type HomeContent = {
   role: string;
@@ -241,12 +241,6 @@ const pt: HomeContent = {
         title: 'XML de NF-e em PDF',
         text: 'Ferramenta e API pública gratuitas que transformam o XML da nota fiscal em PDF do DANFE com link público. MVP no ar em menos de 24 horas.',
         link: 'https://danfe-magic-maker.lovable.app/',
-      },
-      {
-        key: 'retiro',
-        title: 'Retiro Mariah 2026',
-        text: 'Site de evento com venda de ingressos, pagamento pelo Mercado Pago e painel de administração. No ar em 48 horas.',
-        link: 'https://retiromariah.com.br/',
       },
     ],
   },
@@ -467,12 +461,6 @@ const en: HomeContent = {
         text: 'A free tool and public API that turn Brazilian invoice XML into a DANFE PDF with a public link. MVP live in under 24 hours.',
         link: 'https://danfe-magic-maker.lovable.app/',
       },
-      {
-        key: 'retiro',
-        title: 'Retiro Mariah 2026',
-        text: 'Event website with ticket sales, Mercado Pago payments and an admin panel. Live in 48 hours.',
-        link: 'https://retiromariah.com.br/',
-      },
     ],
   },
   education: {
@@ -691,12 +679,6 @@ const es: HomeContent = {
         title: 'XML de NF-e a PDF',
         text: 'Herramienta y API pública gratuitas que convierten el XML de la factura brasileña en PDF del DANFE con enlace público. MVP en línea en menos de 24 horas.',
         link: 'https://danfe-magic-maker.lovable.app/',
-      },
-      {
-        key: 'retiro',
-        title: 'Retiro Mariah 2026',
-        text: 'Sitio de evento con venta de entradas, pagos por Mercado Pago y panel de administración. En línea en 48 horas.',
-        link: 'https://retiromariah.com.br/',
       },
     ],
   },
