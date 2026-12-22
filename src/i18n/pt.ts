@@ -41,7 +41,7 @@ const pt: Content = {
     ledgerTitle: 'Alguns resultados',
     ledger: [
       { value: '+30 p.p.', label: 'na taxa de resolução de conversas com o WOZ 4', where: 'Octadesk' },
-      { value: '−30%', label: 'no custo mensal do produto WOZ', where: 'Octadesk' },
+      { value: '−35%', label: 'no custo mensal do produto WOZ', where: 'Octadesk' },
       { value: '5M+', label: 'usuários no SuperApp Cartão de TODOS, criado do zero', where: 'Mais TODOS' },
       { value: 'R$ 900k', label: 'por ano economizados com ficha técnica própria feita com IA', where: 'Loja do Mecânico' },
       { value: '+316%', label: 'em avaliações de produtos por mês', where: 'Loja do Mecânico' },
@@ -63,7 +63,7 @@ const pt: Content = {
           {
             title: 'Principais entregas e resultados',
             items: [
-              'Concepção e liderança do WOZ 4, nova geração do motor de agentes de IA: troquei um pipeline de micro-prompts encadeados (classificador de intenção → coleta → busca → resposta) por uma arquitetura de prompt único com tool-calling nativo (busca semântica em base de conhecimento, coleta de dados, execução de tarefas automatizadas, transferência e encerramento) e memória de sessão stateful. Resultado: +30 p.p. na resolução de conversas e redução de 30% no custo mensal do produto.',
+              'Concepção e liderança do WOZ 4, nova geração do motor de agentes de IA: troquei um pipeline de micro-prompts encadeados (classificador de intenção → coleta → busca → resposta) por uma arquitetura de prompt único com tool-calling nativo (busca semântica em base de conhecimento, coleta de dados, execução de tarefas automatizadas, transferência e encerramento) e memória de sessão stateful. Resultado: +30 p.p. na resolução de conversas e redução de 35% no custo mensal do produto.',
               'Assistente de IA: chat interno que atua como arquiteto de soluções conversacional, criando e otimizando agentes de IA com integrações HTTP.',
               'BYOK, multi-LLM e roteamento de LLMs por complexidade.',
               'WhatsApp Payments e integração de pagamentos em outros canais, como Telegram, RCS e Instagram.',
