@@ -12,6 +12,8 @@ export type Passage = {
   role: string;
   text: string;
   wins?: string[];
+  /** Evolução de cargos dentro da empresa, do primeiro ao último. */
+  steps?: { period: string; role: string; text: string; wins: string[] }[];
 };
 
 export type HomeCase = { key: 'cotacao' | 'voos' | 'danfe' | 'retiro'; title: string; text: string; link?: string };
@@ -91,15 +93,17 @@ const pt: HomeContent = {
         tone: 'orange',
         period: '2023 – 2025',
         place: 'Barueri – SP',
-        role: 'Group Product Manager (antes Product Manager)',
-        text: 'Liderei a estratégia de produto e o roadmap dos canais digitais e omnichannel (e-commerce, app, lojas físicas, PDV e televendas) do maior e-commerce de máquinas e ferramentas do Brasil, com time de 14 pessoas (PMs, POs e UX/UI), OKRs, product discovery e gestão de CAPEX e OPEX.',
+        role: 'De Product Manager a Group Product Manager',
+        text: 'Entrei como Product Manager de produtos financeiros e, em cinco meses, assumi como Group Product Manager a estratégia dos canais digitais e omnichannel (e-commerce, app, lojas físicas, PDV e televendas) do maior e-commerce de máquinas e ferramentas do Brasil. Liderei 14 pessoas entre PMs, POs e UX/UI Designers, com roadmap guiado por OKRs e gestão de CAPEX e OPEX.',
         wins: [
-          '**IA no catálogo:** criei ficha técnica com IA que classifica produtos, extrai e padroniza dados: economia de **R$ 900 mil por ano** com solução terceira e **28%** menos tempo de cadastro.',
           '**IA conversacional:** lancei assistente com PLN (NLP) e IA generativa na página de produto: **+5 p.p.** de conversão para o carrinho.',
-          '**Pagamentos e antifraude:** refatorei o fluxo de pagamentos: **+5 p.p.** em cartão de crédito, **R$ 1,2 milhão** a menos em chargeback e conciliação de recebíveis de **50% para 84%**.',
+          '**Catálogo com IA:** criei a ficha técnica que classifica produtos, extrai e padroniza dados: **R$ 900 mil por ano** de economia com solução terceira e **28%** menos tempo de cadastro.',
+          '**Pagamentos:** refatorei o fluxo de pagamentos do e-commerce: **+5 p.p.** em cartão de crédito e **R$ 1,2 milhão** a menos em chargeback.',
+          '**Antifraude e conciliação:** reduzi em **52%** o chargeback aprovado pela mesa manual e elevei a conciliação de recebíveis de **50% para 84%**.',
           '**Crédito B2B:** desenvolvi motor de crédito próprio que aumentou as vendas B2B em **30%**.',
-          '**CRM e Martech:** implementei a recuperação de carrinho abandonado via WhatsApp, com **+400%** de receita, e unifiquei os dados cross-channel, com **−10%** nos custos de marketing.',
-          '**UGC com IA:** lancei avaliações de produtos com fotos, vídeos e resumos gerados por IA: **+316%** de avaliações por mês.',
+          '**CRM no WhatsApp:** implementei a recuperação de carrinhos abandonados, com **+400%** de receita.',
+          '**Martech:** unifiquei os dados cross-channel da companhia, com **−10%** nos custos de marketing.',
+          '**Avaliações com IA:** lancei reviews com fotos, vídeos e resumos gerados por IA: **+316%** de avaliações por mês.',
         ],
       },
       {
@@ -108,13 +112,33 @@ const pt: HomeContent = {
         tone: 'green',
         period: '2019 – 2023',
         place: 'Ribeirão Preto – SP',
-        role: 'Diretor de Produtos (antes Group PM e Product Manager)',
-        text: 'Fiz o 0 a 1 da startup de tecnologia do grupo. Estruturei o portfólio de produtos, o product discovery, o delivery e a área de produto, que chegou a 25 pessoas (PMs, POs, QA, UX, UI, UX Writing e UX Research), com reporte direto ao C-Level.',
-        wins: [
-          '**Crescimento:** levei a startup de **zero a 7 dígitos de faturamento em 2 anos**.',
-          '**SuperApp:** criei a wallet B2C Cartão de TODOS, do **zero a 5 milhões de usuários**, integrada ao ERP de saúde, com **500 mil+** consultas agendadas por mês e resultados de exames no app.',
-          '**Pagamentos:** desenvolvi todo o ecossistema: gateway com certificação PCI-DSS, motor de recorrência que transaciona **10 dígitos por ano** e cashback closed loop com private label, POS e parceiros como Raia Drogasil, Ultragaz e TIM.',
-          '**Crédito e banking:** desenvolvi motor de crédito B2C para procedimentos médicos e odontológicos (**~R$ 10 milhões por ano**) e contas digitais PF e PJ via BaaS (Banking as a Service).',
+        role: 'De Product Manager a CPO',
+        text: 'Entrei no grupo como Product Manager e, em menos de dois anos, cheguei a CPO da Mais TODOS, a startup de tecnologia do Cartão de TODOS. No caminho, fiz o 0 a 1 do negócio e montei a área de produto.',
+        steps: [
+          {
+            period: 'Fev/2019 – Set/2019',
+            role: 'Product Manager',
+            text: 'Comecei no Cartão de TODOS. Defini a visão de produto, priorizei o backlog e conduzi product discovery e lean inception, alinhando negócio e times ágeis.',
+            wins: [],
+          },
+          {
+            period: 'Set/2019 – Nov/2020',
+            role: 'Group Product Manager',
+            text: 'Assumi o 0 a 1 da startup. Contratei o time de produto, estruturei discovery e delivery e implantei métricas como CSAT e NPS.',
+            wins: [
+              '**Crescimento:** lancei os primeiros produtos, base para a startup ir de **zero a 7 dígitos de faturamento em 2 anos**.',
+            ],
+          },
+          {
+            period: 'Nov/2020 – Mai/2023',
+            role: 'CPO (Diretor de Produtos)',
+            text: 'Respondi por toda a linha de produtos digitais do grupo e levei a área a 25 pessoas (PMs, POs, QA, UX, UI, UX Writing e UX Research).',
+            wins: [
+              '**SuperApp:** criei a wallet B2C Cartão de TODOS, do **zero a 5 milhões de usuários**, integrada ao ERP de saúde, com **500 mil+** consultas agendadas por mês e resultados de exames no app.',
+              '**Pagamentos:** desenvolvi todo o ecossistema: gateway com certificação PCI-DSS, motor de recorrência que transaciona **10 dígitos por ano** e cashback closed loop com private label, POS e parceiros como Raia Drogasil, Ultragaz e TIM.',
+              '**Crédito e banking:** desenvolvi motor de crédito B2C para procedimentos médicos e odontológicos (**~R$ 10 milhões por ano**) e contas digitais PF e PJ via BaaS (Banking as a Service).',
+            ],
+          },
         ],
       },
       {
@@ -234,15 +258,17 @@ const en: HomeContent = {
         tone: 'orange',
         period: '2023 – 2025',
         place: 'Barueri, Brazil',
-        role: 'Group Product Manager (previously Product Manager)',
-        text: 'I led product strategy and roadmap for the digital and omnichannel channels (e-commerce, app, stores, POS and telesales) of Brazil’s largest machinery and tools e-commerce, with a 14-person team (PMs, POs and UX/UI), OKRs, product discovery and CAPEX and OPEX management.',
+        role: 'From Product Manager to Group Product Manager',
+        text: 'I joined as Product Manager for financial products and, within five months, took over as Group Product Manager the strategy for the digital and omnichannel channels (e-commerce, app, stores, POS and telesales) of Brazil’s largest machinery and tools e-commerce. I led 14 people across PMs, POs and UX/UI designers, with an OKR-driven roadmap and CAPEX and OPEX management.',
         wins: [
-          '**AI in the catalog:** I built an AI product data sheet that classifies products and extracts and standardizes data: **R$ 900k per year** saved on a third-party tool and **28%** less time to register products.',
           '**Conversational AI:** I launched an NLP and generative AI assistant on product pages: **+5 p.p.** conversion to cart.',
-          '**Payments and anti-fraud:** I refactored the payment flow: **+5 p.p.** in credit card payments, **R$ 1.2 million** less in chargebacks and receivables reconciliation from **50% to 84%**.',
+          '**AI catalog:** I built the product data sheet that classifies products and extracts and standardizes data: **R$ 900k per year** saved on a third-party tool and **28%** less time to register products.',
+          '**Payments:** I refactored the e-commerce payment flow: **+5 p.p.** in credit card payments and **R$ 1.2 million** less in chargebacks.',
+          '**Fraud prevention and reconciliation:** I cut chargebacks approved by manual review by **52%** and raised receivables reconciliation from **50% to 84%**.',
           '**B2B credit:** I developed an in-house credit engine that grew B2B sales by **30%**.',
-          '**CRM and martech:** I implemented abandoned cart recovery via WhatsApp, with **+400%** revenue, and unified cross-channel data, cutting marketing costs by **10%**.',
-          '**AI-powered UGC:** I launched product reviews with photos, videos and AI-generated summaries: **+316%** reviews per month.',
+          '**CRM on WhatsApp:** I implemented abandoned cart recovery, with **+400%** revenue.',
+          '**Martech:** I unified the company’s cross-channel data, cutting marketing costs by **10%**.',
+          '**AI-powered reviews:** I launched reviews with photos, videos and AI-generated summaries: **+316%** reviews per month.',
         ],
       },
       {
@@ -251,13 +277,33 @@ const en: HomeContent = {
         tone: 'green',
         period: '2019 – 2023',
         place: 'Ribeirão Preto, Brazil',
-        role: 'Director of Products (previously Group PM and Product Manager)',
-        text: 'I took the group’s technology startup from 0 to 1. I set up the product portfolio, product discovery, delivery and the product organization, which grew to 25 people (PMs, POs, QA, UX, UI, UX writing and UX research), reporting directly to the C-level.',
-        wins: [
-          '**Growth:** I took the startup from **zero to 7-digit revenue in 2 years**.',
-          '**SuperApp:** I created the Cartão de TODOS B2C wallet, from **zero to 5 million users**, integrated with the healthcare ERP, with **500k+** appointments booked per month and test results in the app.',
-          '**Payments:** I developed the whole ecosystem: a PCI-DSS certified gateway, a recurring payments engine processing **10 digits a year** and closed-loop cashback with private label, POS and partners such as Raia Drogasil, Ultragaz and TIM.',
-          '**Credit and banking:** I developed a B2C credit engine for medical and dental procedures (**~R$ 10 million a year**) and personal and business digital accounts via BaaS (Banking as a Service).',
+        role: 'From Product Manager to CPO',
+        text: 'I joined the group as a Product Manager and, in less than two years, became CPO of Mais TODOS, the technology startup of Cartão de TODOS. Along the way, I took the business from 0 to 1 and built the product organization.',
+        steps: [
+          {
+            period: 'Feb 2019 – Sep 2019',
+            role: 'Product Manager',
+            text: 'I started at Cartão de TODOS. I defined the product vision, prioritized the backlog and ran product discovery and lean inception, aligning business and agile teams.',
+            wins: [],
+          },
+          {
+            period: 'Sep 2019 – Nov 2020',
+            role: 'Group Product Manager',
+            text: 'I took on the startup’s 0 to 1. I hired the product team, set up discovery and delivery and implemented metrics such as CSAT and NPS.',
+            wins: [
+              '**Growth:** I launched the first products, the foundation for the startup to go from **zero to 7-digit revenue in 2 years**.',
+            ],
+          },
+          {
+            period: 'Nov 2020 – May 2023',
+            role: 'CPO (Director of Products)',
+            text: 'I owned the group’s entire digital product line and grew the team to 25 people (PMs, POs, QA, UX, UI, UX writing and UX research).',
+            wins: [
+              '**SuperApp:** I created the Cartão de TODOS B2C wallet, from **zero to 5 million users**, integrated with the healthcare ERP, with **500k+** appointments booked per month and test results in the app.',
+              '**Payments:** I developed the whole ecosystem: a PCI-DSS certified gateway, a recurring payments engine processing **10 digits a year** and closed-loop cashback with private label, POS and partners such as Raia Drogasil, Ultragaz and TIM.',
+              '**Credit and banking:** I developed a B2C credit engine for medical and dental procedures (**~R$ 10 million a year**) and personal and business digital accounts via BaaS (Banking as a Service).',
+            ],
+          },
         ],
       },
       {
@@ -377,15 +423,17 @@ const es: HomeContent = {
         tone: 'orange',
         period: '2023 – 2025',
         place: 'Barueri, Brasil',
-        role: 'Group Product Manager (antes Product Manager)',
-        text: 'Lideré la estrategia de producto y el roadmap de los canales digitales y omnicanal (e-commerce, app, tiendas, PDV y televentas) del mayor e-commerce de máquinas y herramientas de Brasil, con un equipo de 14 personas (PMs, POs y UX/UI), OKRs, product discovery y gestión de CAPEX y OPEX.',
+        role: 'De Product Manager a Group Product Manager',
+        text: 'Entré como Product Manager de productos financieros y, en cinco meses, asumí como Group Product Manager la estrategia de los canales digitales y omnicanal (e-commerce, app, tiendas, PDV y televentas) del mayor e-commerce de máquinas y herramientas de Brasil. Lideré a 14 personas entre PMs, POs y UX/UI Designers, con roadmap guiado por OKRs y gestión de CAPEX y OPEX.',
         wins: [
-          '**IA en el catálogo:** creé una ficha técnica con IA que clasifica productos, extrae y estandariza datos: ahorro de **R$ 900 mil por año** en una solución de terceros y **28%** menos tiempo de registro.',
           '**IA conversacional:** lancé un asistente con PLN (NLP) e IA generativa en la página de producto: **+5 p.p.** de conversión al carrito.',
-          '**Pagos y antifraude:** refactoricé el flujo de pagos: **+5 p.p.** en tarjeta de crédito, **R$ 1,2 millones** menos en contracargos y conciliación de cobros de **50% a 84%**.',
+          '**Catálogo con IA:** creé la ficha técnica que clasifica productos, extrae y estandariza datos: **R$ 900 mil por año** de ahorro en una solución de terceros y **28%** menos tiempo de registro.',
+          '**Pagos:** refactoricé el flujo de pagos del e-commerce: **+5 p.p.** en tarjeta de crédito y **R$ 1,2 millones** menos en contracargos.',
+          '**Antifraude y conciliación:** reduje en **52%** los contracargos aprobados por revisión manual y elevé la conciliación de cobros de **50% a 84%**.',
           '**Crédito B2B:** desarrollé un motor de crédito propio que aumentó las ventas B2B en un **30%**.',
-          '**CRM y Martech:** implementé la recuperación de carritos abandonados vía WhatsApp, con **+400%** de ingresos, y unifiqué los datos cross-channel, con **−10%** en costos de marketing.',
-          '**UGC con IA:** lancé reseñas de productos con fotos, videos y resúmenes generados por IA: **+316%** de reseñas por mes.',
+          '**CRM en WhatsApp:** implementé la recuperación de carritos abandonados, con **+400%** de ingresos.',
+          '**Martech:** unifiqué los datos cross-channel de la compañía, con **−10%** en costos de marketing.',
+          '**Reseñas con IA:** lancé reseñas con fotos, videos y resúmenes generados por IA: **+316%** de reseñas por mes.',
         ],
       },
       {
@@ -394,13 +442,33 @@ const es: HomeContent = {
         tone: 'green',
         period: '2019 – 2023',
         place: 'Ribeirão Preto, Brasil',
-        role: 'Director de Productos (antes Group PM y Product Manager)',
-        text: 'Hice el 0 a 1 de la startup de tecnología del grupo. Estructuré el portafolio de productos, el product discovery, el delivery y el área de producto, que llegó a 25 personas (PMs, POs, QA, UX, UI, UX Writing y UX Research), con reporte directo al C-Level.',
-        wins: [
-          '**Crecimiento:** llevé la startup de **cero a 7 dígitos de facturación en 2 años**.',
-          '**SuperApp:** creé la wallet B2C Cartão de TODOS, de **cero a 5 millones de usuarios**, integrada al ERP de salud, con **500 mil+** consultas agendadas por mes y resultados de exámenes en la app.',
-          '**Pagos:** desarrollé todo el ecosistema: gateway con certificación PCI-DSS, motor de recurrencia que transacciona **10 dígitos por año** y cashback closed loop con private label, POS y socios como Raia Drogasil, Ultragaz y TIM.',
-          '**Crédito y banca:** desarrollé un motor de crédito B2C para procedimientos médicos y odontológicos (**~R$ 10 millones por año**) y cuentas digitales para personas y empresas vía BaaS (Banking as a Service).',
+        role: 'De Product Manager a CPO',
+        text: 'Entré al grupo como Product Manager y, en menos de dos años, llegué a CPO de Mais TODOS, la startup de tecnología de Cartão de TODOS. En el camino, hice el 0 a 1 del negocio y armé el área de producto.',
+        steps: [
+          {
+            period: 'Feb/2019 – Sep/2019',
+            role: 'Product Manager',
+            text: 'Empecé en Cartão de TODOS. Definí la visión de producto, prioricé el backlog y conduje product discovery y lean inception, alineando negocio y equipos ágiles.',
+            wins: [],
+          },
+          {
+            period: 'Sep/2019 – Nov/2020',
+            role: 'Group Product Manager',
+            text: 'Asumí el 0 a 1 de la startup. Contraté al equipo de producto, estructuré discovery y delivery e implanté métricas como CSAT y NPS.',
+            wins: [
+              '**Crecimiento:** lancé los primeros productos, base para que la startup pasara de **cero a 7 dígitos de facturación en 2 años**.',
+            ],
+          },
+          {
+            period: 'Nov/2020 – May/2023',
+            role: 'CPO (Director de Productos)',
+            text: 'Respondí por toda la línea de productos digitales del grupo y llevé el área a 25 personas (PMs, POs, QA, UX, UI, UX Writing y UX Research).',
+            wins: [
+              '**SuperApp:** creé la wallet B2C Cartão de TODOS, de **cero a 5 millones de usuarios**, integrada al ERP de salud, con **500 mil+** consultas agendadas por mes y resultados de exámenes en la app.',
+              '**Pagos:** desarrollé todo el ecosistema: gateway con certificación PCI-DSS, motor de recurrencia que transacciona **10 dígitos por año** y cashback closed loop con private label, POS y socios como Raia Drogasil, Ultragaz y TIM.',
+              '**Crédito y banca:** desarrollé un motor de crédito B2C para procedimientos médicos y odontológicos (**~R$ 10 millones por año**) y cuentas digitales para personas y empresas vía BaaS (Banking as a Service).',
+            ],
+          },
         ],
       },
       {

@@ -88,16 +88,16 @@ const pt: Content = {
         location: 'Barueri – SP',
         period: 'Mar/2024 – Out/2025',
         paragraphs: [
-          'Maior e-commerce de máquinas e ferramentas do Brasil, com operação omnichannel: site, app, lojas físicas, PDV e televendas.',
+          'Maior e-commerce de máquinas e ferramentas do Brasil, com operação omnichannel: site, app, lojas físicas, PDV e televendas. Assumi a posição após cinco meses como Product Manager.',
         ],
         groups: [
           {
             title: 'Principais entregas e resultados',
             items: [
-              'Lancei IA conversacional com PLN (NLP) e IA generativa na jornada de compra: +5 p.p. de conversão da página de produto ao carrinho.',
+              'Lancei assistente de IA conversacional com PLN (NLP) e IA generativa: +5 p.p. de conversão da página de produto ao carrinho.',
               'Liderei a refatoração do fluxo de pagamentos do e-commerce: +5 p.p. em cartão de crédito e redução de R$ 1,2 milhão em chargeback (de 2024 para 2025).',
               'Implementei a recuperação de carrinhos abandonados via WhatsApp (CRM): 5 p.p. de conversão e +400% de receita.',
-              'Criei ficha técnica própria com IA para classificação de produtos, extração e padronização de dados do catálogo: economia de R$ 900 mil por ano com solução terceira e 28% menos tempo de cadastro.',
+              'Criei ficha técnica com IA que classifica produtos, extrai e padroniza os dados do catálogo: economia de R$ 900 mil por ano com solução terceira e 28% menos tempo de cadastro.',
               'Desenvolvi motor de crédito próprio que aumentou em 30% as vendas B2B.',
               'Lancei avaliações de produtos com fotos, vídeos e resumos gerados por IA: +316% de avaliações por mês.',
               'Liderei o projeto de Martech que unificou os dados cross-channel da companhia: redução de 10% nos custos de marketing.',
@@ -108,8 +108,8 @@ const pt: Content = {
             title: 'Responsabilidades',
             items: [
               'Defini a estratégia de produto e o roadmap dos canais digitais, da concepção ao lançamento e à otimização contínua, alinhados às metas de negócio.',
-              'Liderei time de 14 pessoas (Product Managers, Product Owners e UX/UI Designers), com gestão de pessoas e alinhamento estratégico.',
-              'Desdobrei metas estratégicas (OKRs) em iniciativas, KPIs e backlog priorizado por impacto em conversão, vendas e experiência do cliente.',
+              'Liderei time de 14 pessoas (Product Managers, Product Owners e UX/UI Designers), com gestão de pessoas e execução dos roadmaps.',
+              'Traduzi as necessidades dos clientes do varejo em roadmap e desdobrei metas estratégicas (OKRs) em iniciativas e KPIs, priorizados por impacto em conversão, vendas e experiência do cliente.',
               'Conduzi product discovery com dados de mercado, comportamento do consumidor e métricas de performance para identificar oportunidades de inovação.',
               'Fiz a gestão de stakeholders de tecnologia, marketing, operações e vendas em todo o ciclo de desenvolvimento.',
             ],
@@ -126,7 +126,7 @@ const pt: Content = {
           {
             title: 'Principais entregas e resultados',
             items: [
-              'Implementei estratégia de prevenção a fraudes (antifraude): redução de 52% no chargeback aprovado pela mesa manual.',
+              'Implementei a estratégia de prevenção e mitigação de fraudes (antifraude): redução de 52% no chargeback aprovado pela mesa manual.',
               'Coordenei times multidisciplinares para reduzir perdas e elevar a conciliação de recebíveis de 50% para 84%.',
               'Reduzi o chargeback em 0,1 p.p. ao ano.',
             ],
@@ -143,10 +143,13 @@ const pt: Content = {
         tags: ['Product Management', 'Payments', 'Fraud Prevention', 'ERP'],
       },
       {
-        role: 'Diretor de Produtos',
+        role: 'CPO (Diretor de Produtos)',
         company: 'Mais TODOS (Grupo Cartão de TODOS)',
         location: 'Ribeirão Preto – SP',
         period: 'Nov/2020 – Mai/2023',
+        paragraphs: [
+          'Startup de tecnologia do Grupo Cartão de TODOS. Cheguei a CPO (Chief Product Officer) em menos de dois anos no grupo, depois de atuar como Product Manager e Group Product Manager, e respondi por toda a linha de produtos digitais.',
+        ],
         groups: [
           {
             title: 'Principais entregas e resultados',
@@ -163,9 +166,9 @@ const pt: Content = {
           {
             title: 'Responsabilidades',
             items: [
-              'Liderei área de produto com 25 pessoas (Product Managers, Product Owners, QA, UX, UI, UX Writing e UX Research), com desenvolvimento de talentos e cultura de alta performance.',
+              'Estruturei e liderei a área de produto, com 25 pessoas (Product Managers, Product Owners, QA, UX, UI, UX Writing e UX Research), com desenvolvimento de talentos e cultura de alta performance.',
               'Defini visão, estratégia e roadmap do portfólio de produtos digitais: app B2C, bancos PF e PJ, gateway, motor de pagamentos e portais B2B.',
-              'Conduzi reuniões estratégicas com o C-Level de tecnologia, marketing, operações e vendas.',
+              'Conduzi reuniões estratégicas de C-Level com tecnologia, marketing, operações e vendas.',
               'Gerenciei o ciclo de vida completo dos produtos, com análise de mercado e de comportamento do consumidor para identificar tendências e oportunidades de diferenciação.',
             ],
           },
@@ -181,8 +184,8 @@ const pt: Content = {
           {
             title: 'Principais entregas e responsabilidades',
             items: [
-              'Criei e lancei os primeiros produtos da startup (0 a 1), da ideação ao mercado: de zero a 7 dígitos de faturamento em 2 anos.',
-              'Contratei e liderei o time de produto, com foco na jornada do cliente e na experiência omnichannel.',
+              'Fiz o 0 a 1 da startup: criei e lancei os primeiros produtos, da ideação ao mercado, base do crescimento de zero a 7 dígitos de faturamento em 2 anos.',
+              'Contratei e liderei o time de produto e estruturei a esteira de discovery e delivery, com foco na jornada do cliente e na experiência omnichannel.',
               'Defini estratégias de personalização, fidelização e satisfação do cliente (Customer Experience).',
               'Implantei métricas de engajamento e satisfação (F4P, CSAT e NPS) para orientar a melhoria contínua dos produtos.',
               'Promovi cultura centrada no cliente e decisões data-driven, com insights qualitativos e quantitativos.',
@@ -193,7 +196,7 @@ const pt: Content = {
       },
       {
         role: 'Product Manager',
-        company: 'Cartão de Todos',
+        company: 'Cartão de TODOS',
         location: 'Ribeirão Preto – SP',
         period: 'Fev/2019 – Set/2019',
         groups: [
