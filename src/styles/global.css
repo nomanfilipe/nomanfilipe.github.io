@@ -6,7 +6,7 @@
   --ink: #11141a;
   --text: #2b2f38;
   --muted: #5d6370;
-  --faint: #8a909c;
+  --faint: #6b7280;
   --line: #e5e7eb;
   --line-strong: #d5d9e0;
   --accent: #2f4fe0;
@@ -15,7 +15,7 @@
   --shadow: 0 1px 2px rgba(17, 20, 26, 0.04), 0 12px 32px -18px rgba(17, 20, 26, 0.16);
   --w: 1120px;
   --pad: 24px;
-  --font: 'Geist', 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --font: 'Inter Variable', 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
   color-scheme: light;
 }
 
@@ -381,6 +381,87 @@ button {
   max-width: 56ch;
   color: var(--muted);
   font-size: 18px;
+}
+
+/* ---------- O que eu levo ---------- */
+.section--value {
+  padding-top: 0;
+}
+.value-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 36px 56px;
+}
+.value-grid li {
+  padding-top: 22px;
+  border-top: 2px solid var(--ink);
+}
+.value-grid h3 {
+  font-size: 20px;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+}
+.value-grid p {
+  margin-top: 10px;
+  max-width: 58ch;
+  color: var(--text);
+  font-size: 16.5px;
+  line-height: 1.7;
+}
+
+/* ---------- Perguntas frequentes ---------- */
+.faq-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 7fr);
+  gap: 24px 56px;
+  align-items: start;
+}
+.faq details {
+  border-bottom: 1px solid var(--line);
+}
+.faq details:first-child {
+  border-top: 1px solid var(--line);
+}
+.faq summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 18px 2px;
+  cursor: pointer;
+  list-style: none;
+}
+.faq summary::-webkit-details-marker {
+  display: none;
+}
+.faq summary::after {
+  content: '';
+  flex: none;
+  width: 9px;
+  height: 9px;
+  margin-right: 4px;
+  border-right: 2px solid var(--muted);
+  border-bottom: 2px solid var(--muted);
+  transform: translateY(-2px) rotate(45deg);
+  transition: transform 0.15s;
+}
+.faq details[open] summary::after {
+  transform: translateY(2px) rotate(225deg);
+}
+.faq h3 {
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.4;
+}
+.faq summary:hover h3 {
+  color: var(--accent);
+}
+.faq details p {
+  padding: 0 40px 22px 2px;
+  color: var(--text);
+  font-size: 16.5px;
+  line-height: 1.7;
 }
 
 /* ---------- Trajetória ---------- */
@@ -1089,7 +1170,7 @@ ul.edu-card li:last-child {
   font-weight: 700;
 }
 .cv-paper .cv-contact {
-  margin-top: 6px;
+  margin-top: 4px;
   font-size: 13.5px;
 }
 .cv-paper h2 {
@@ -1129,7 +1210,8 @@ ul.edu-card li:last-child {
   .quotes {
     grid-template-columns: minmax(0, 1fr);
   }
-  .edu-grid {
+  .edu-grid,
+  .faq-grid {
     grid-template-columns: minmax(0, 1fr);
   }
 }
@@ -1169,6 +1251,13 @@ ul.edu-card li:last-child {
   }
 }
 @media (max-width: 700px) {
+  .value-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+  .faq details p {
+    padding-right: 0;
+  }
   body {
     font-size: 16.5px;
   }
@@ -1233,7 +1322,7 @@ ul.edu-card li:last-child {
 @media print {
   @page {
     size: A4;
-    margin: 14mm 14mm 16mm;
+    margin: 11mm 13mm 12mm;
   }
   .site-header,
   .site-footer,
@@ -1249,21 +1338,52 @@ ul.edu-card li:last-child {
     padding: 0;
   }
   .cv-paper {
+    max-width: none;
     padding: 0;
     border: 0;
     border-radius: 0;
-    font-size: 10.5pt;
+    font-size: 10pt;
+    line-height: 1.3;
   }
   .cv-paper h1 {
     font-size: 18pt;
   }
+  .cv-paper .cv-role {
+    font-size: 11pt;
+  }
+  .cv-paper .cv-contact,
+  .cv-paper .cv-meta {
+    margin-top: 2pt;
+    font-size: 10pt;
+  }
   .cv-paper h2 {
+    margin-top: 11pt;
     font-size: 10.5pt;
     break-after: avoid;
   }
-  .cv-paper h3,
+  .cv-paper h3 {
+    margin-top: 8pt;
+    font-size: 10.5pt;
+  }
   .cv-paper h4 {
+    margin-top: 4pt;
+    font-size: 10pt;
+  }
+  .cv-paper h3,
+  .cv-paper h4,
+  .cv-paper .cv-meta {
     break-after: avoid;
+  }
+  .cv-paper p {
+    margin-top: 3pt;
+  }
+  .cv-paper ul {
+    margin-top: 2pt;
+    padding-left: 13pt;
+    list-style-type: '•  ';
+  }
+  .cv-paper li {
+    margin-top: 1pt;
   }
   .cv-paper li,
   .cv-paper p {

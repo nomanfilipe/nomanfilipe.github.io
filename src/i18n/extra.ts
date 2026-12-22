@@ -10,7 +10,6 @@ export type Extra = {
     title: string;
     description: string;
     intro: string;
-    print: string;
     download: string;
     back: string;
     summaryTitle: string;
@@ -24,20 +23,6 @@ export type Extra = {
     languagesTitle: string;
     location: string;
   };
-  palette: {
-    open: string;
-    placeholder: string;
-    empty: string;
-    hint: string;
-    go: string;
-    cvPdf: string;
-    cvText: string;
-    blog: string;
-    theme: string;
-    linkedin: string;
-    whatsapp: string;
-  };
-  heroNote: string;
 };
 
 const pt: Extra = {
@@ -52,57 +37,56 @@ const pt: Extra = {
   },
   summary: {
     title: 'Em resumo',
-    text: 'Luiz Filipe Noman é AI Product Lead e Group Product Manager, com mais de 15 anos liderando produtos digitais de alta complexidade em SaaS conversacional, fintech e varejo omnichannel. Hoje lidera o domínio Cross da Octadesk (LWSA): o WOZ, motor de agentes de IA, as integrações e automações, os novos canais e os dados. Já estruturou operações de produto do zero e liderou times de até 25 pessoas.',
+    text: 'Luiz Filipe Noman é AI Product Lead e Group Product Manager, com mais de 15 anos liderando produtos digitais de alta complexidade em SaaS conversacional, fintech, saúde e e-commerce. Hoje lidera o domínio Cross da Octadesk (LWSA): o WOZ, motor de agentes de IA generativa (LLMs, RAG, tool calling e MCP), a parceria com a Meta, os novos canais, as integrações e os dados. Já estruturou operações de produto do zero e liderou times de até 25 pessoas.',
     facts: [
       { label: 'Função atual', value: 'Product Lead na Octadesk (LWSA), desde jan/2026' },
       { label: 'Especialidades', value: 'Agentes de IA e IA generativa, SaaS conversacional, pagamentos e crédito, dados e CDP, e-commerce' },
       { label: 'Trajetória', value: '15+ anos, 40+ projetos liderados, 5M+ usuários impactados' },
       { label: 'Formação', value: 'Pós em IA (UFV), MBA em IA e Data Science (PUC-RS), Sistemas de Informação (UFVJM)' },
       { label: 'Localização', value: 'Bebedouro – SP, Brasil' },
-      { label: 'Idiomas', value: 'Português (nativo), inglês e espanhol (intermediário)' },
+      { label: 'Idiomas', value: 'Português (nativo), inglês (intermediário avançado) e espanhol (intermediário)' },
     ],
   },
   faq: {
     title: 'Perguntas frequentes',
-    intro: 'Respostas diretas sobre a minha trajetória.',
+    intro: 'Respostas diretas para quem está contratando.',
     items: [
       {
         q: 'Quem é Luiz Filipe Noman?',
-        a: 'AI Product Lead e Group Product Manager brasileiro, com mais de 15 anos em produtos digitais de SaaS conversacional, fintech e varejo omnichannel. Hoje é Product Lead na Octadesk (grupo LWSA), onde lidera o WOZ, motor de agentes de IA, além de integrações, automações, novos canais e dados.',
+        a: 'AI Product Lead e Group Product Manager brasileiro, com mais de 15 anos de experiência em SaaS conversacional, fintech, saúde e e-commerce de alto volume. Hoje é Product Lead na Octadesk (grupo LWSA), onde lidera a frente de agentes de IA, a parceria com a Meta e os novos canais.',
       },
       {
-        q: 'Qual é a especialidade dele?',
-        a: 'Produto com IA: concepção e escala de motores de agentes conversacionais (como o WOZ 4, com tool-calling nativo e memória de sessão), automação, dados e CDP, pagamentos e crédito, sempre ligando estratégia, discovery e execução a métricas de negócio.',
+        q: 'Que experiência ele tem com agentes de IA e LLMs?',
+        a: 'Lidera o WOZ, motor de agentes de IA generativa da Octadesk, e concebeu o WOZ 4: arquitetura de prompt único com tool calling nativo (function calling), RAG e memória de sessão. Também trabalha com multiagentes, MCP, multi-LLM, engenharia de prompt e de contexto, observabilidade e governança de IA com LGPD.',
       },
       {
-        q: 'Quais resultados ele já entregou?',
-        a: '+30 p.p. na resolução de conversas e redução de 35% no custo mensal com o WOZ 4 (Octadesk); um SuperApp criado do zero que passou de 5 milhões de usuários (Cartão de TODOS); +316% em avaliações de produtos por mês e R$ 900 mil por ano economizados com IA (Loja do Mecânico).',
+        q: 'Como ele mede a qualidade de um produto de IA?',
+        a: 'Com métricas de qualidade de resposta, taxa de resolução e custo mensal, apoiadas em testes dos agentes (evals) e observabilidade do pipeline. O roteamento de modelos por complexidade equilibra qualidade e custo de inferência.',
       },
       {
-        q: 'Onde ele trabalha hoje?',
-        a: 'Na Octadesk, empresa do grupo LWSA e BSP oficial da Meta, como Product Lead do domínio Cross desde janeiro de 2026.',
+        q: 'Em quais setores ele já atuou?',
+        a: 'SaaS B2B de atendimento conversacional, fintech (pagamentos, crédito, antifraude e banking), saúde, e-commerce e varejo omnichannel, em operações B2B, B2C e B2B2C.',
       },
       {
-        q: 'Quais certificações ele tem?',
-        a: 'PMP e CAPM (PMI), SAFe 6 Agilist, CSPO (Scrum Alliance), PSM I (Scrum.org), Flight Levels (FLSA e FL2D), UX-PM Level 1, F4P (Kanban University), ISO/IEC 27001 ISFS e DevOps Professional (EXIN).',
+        q: 'Que times ele já liderou?',
+        a: 'Uma área de produto de 25 pessoas na Mais TODOS, com PMs, POs, QA, UX, UI, UX Writing e UX Research, e um time de 14 pessoas na Loja do Mecânico. Hoje lidera squads de produto, design e engenharia na Octadesk.',
       },
       {
-        q: 'Como entrar em contato?',
-        a: 'Pelo LinkedIn (linkedin.com/in/filipenoman), pelo WhatsApp +55 16 99271-2512 ou pelo e-mail da seção Contato. O currículo completo, em texto, está em filipenoman.com.br/cv/.',
+        q: 'Qual é a formação dele e quais idiomas ele fala?',
+        a: 'Pós-graduação em Inteligência Artificial na UFV (em andamento), MBA em IA, Data Science e Big Data pela PUC-RS e graduação em Sistemas de Informação pela UFVJM. Tem certificações como PMP, SAFe 6 Agilist, CSPO e PSM I. Fala português (nativo), inglês (intermediário avançado) e espanhol (intermediário).',
       },
     ],
   },
   cv: {
     nav: 'Currículo',
-    title: 'Currículo | Luiz Filipe Noman | AI Product Lead',
-    description: 'Currículo de Luiz Filipe Noman em texto: AI Product Lead e Group Product Manager com 15+ anos em SaaS conversacional, fintech e varejo.',
-    intro: 'Versão em texto, fácil de ler por pessoas e por sistemas de recrutamento (ATS). Use o botão para imprimir ou salvar em PDF.',
-    print: 'Imprimir ou salvar em PDF',
-    download: 'Baixar PDF original',
+    title: 'Currículo de Luiz Filipe Noman | AI Product Lead',
+    description: 'Currículo completo: AI Product Lead e Group Product Manager com experiência em IA generativa, agentes de IA, LLMs, pagamentos e liderança de produto.',
+    intro: 'Currículo completo de Luiz Filipe Noman, também em PDF.',
+    download: 'Baixar em PDF',
     back: 'Voltar ao site',
     summaryTitle: 'Resumo profissional',
     summary:
-      'AI Product Lead com mais de 15 anos de experiência liderando projetos e produtos digitais de alta complexidade em fintech, varejo omnichannel e SaaS conversacional. Expertise na concepção, implementação e escala de motores de agentes conversacionais de IA, soluções de crédito e de pagamentos, plataformas de dados, integrações e automações. Background técnico sólido e histórico comprovado na estruturação de operações de produto do zero, liderando times multidisciplinares de até 25 pessoas, e na entrega de resultados de negócio em ambientes de alto volume e alta complexidade.',
+      'AI Product Lead e Group Product Manager com mais de 15 anos de experiência em SaaS conversacional, fintech, saúde e e-commerce de alto volume. Lidero estratégia, discovery e entrega de produtos com IA generativa: agentes de IA com LLMs, RAG, tool calling e MCP, com métricas de qualidade, observabilidade, governança e controle do custo de inferência. Experiência sólida em pagamentos, crédito, plataformas de dados (CDP), integrações e automações. Estruturei áreas de produto do zero, liderei times multidisciplinares de até 25 pessoas e entrego resultado medido em conversão, receita e custo.',
     experienceTitle: 'Experiência profissional',
     educationTitle: 'Formação acadêmica',
     certsTitle: 'Certificações',
@@ -112,20 +96,6 @@ const pt: Extra = {
     languagesTitle: 'Idiomas',
     location: 'Bebedouro – SP, Brasil',
   },
-  palette: {
-    open: 'Buscar',
-    placeholder: 'Ir para uma seção, baixar o CV, trocar idioma…',
-    empty: 'Nada encontrado. Tente "cv", "blog" ou "cases".',
-    hint: 'Atalho: Ctrl K ou /',
-    go: 'Ir para',
-    cvPdf: 'Baixar currículo (PDF)',
-    cvText: 'Abrir currículo em texto (ATS)',
-    blog: 'Ler o blog',
-    theme: 'Alternar tema claro/escuro',
-    linkedin: 'Abrir LinkedIn',
-    whatsapp: 'Conversar no WhatsApp',
-  },
-  heroNote: 'Disponível para conversas sobre produto, IA e projetos digitais.',
 };
 
 const en: Extra = {
@@ -140,57 +110,56 @@ const en: Extra = {
   },
   summary: {
     title: 'In short',
-    text: 'Luiz Filipe Noman is an AI Product Lead and Group Product Manager with 15+ years leading complex digital products in conversational SaaS, fintech and omnichannel retail. He currently leads the Cross domain at Octadesk (LWSA): WOZ, the AI agent engine, integrations and automations, new channels and data. He has built product operations from scratch and led teams of up to 25 people.',
+    text: 'Luiz Filipe Noman is an AI Product Lead and Group Product Manager with 15+ years leading complex digital products in conversational SaaS, fintech, healthcare and e-commerce. He currently leads the Cross domain at Octadesk (LWSA): WOZ, the generative AI agent engine (LLMs, RAG, tool calling and MCP), the Meta partnership, new channels, integrations and data. He has built product operations from scratch and led teams of up to 25 people.',
     facts: [
       { label: 'Current role', value: 'Product Lead at Octadesk (LWSA), since Jan/2026' },
       { label: 'Expertise', value: 'AI agents and generative AI, conversational SaaS, payments and credit, data and CDP, e-commerce' },
       { label: 'Track record', value: '15+ years, 40+ led projects, 5M+ impacted users' },
       { label: 'Education', value: 'Postgraduate in AI (UFV), MBA in AI and Data Science (PUC-RS), Information Systems (UFVJM)' },
       { label: 'Location', value: 'Bebedouro – SP, Brazil' },
-      { label: 'Languages', value: 'Portuguese (native), English and Spanish (intermediate)' },
+      { label: 'Languages', value: 'Portuguese (native), English (upper intermediate) and Spanish (intermediate)' },
     ],
   },
   faq: {
     title: 'Frequently asked questions',
-    intro: 'Straight answers about my career.',
+    intro: 'Straight answers for hiring teams.',
     items: [
       {
         q: 'Who is Luiz Filipe Noman?',
-        a: 'A Brazilian AI Product Lead and Group Product Manager with 15+ years in digital products across conversational SaaS, fintech and omnichannel retail. He is currently Product Lead at Octadesk (LWSA group), where he leads WOZ, the AI agent engine, plus integrations, automations, new channels and data.',
+        a: 'A Brazilian AI Product Lead and Group Product Manager with 15+ years of experience in conversational SaaS, fintech, healthcare and high-volume e-commerce. He is currently Product Lead at Octadesk (LWSA group), where he leads AI agents, the Meta partnership and new channels.',
       },
       {
-        q: 'What is his expertise?',
-        a: 'AI products: designing and scaling conversational agent engines (such as WOZ 4, with native tool calling and session memory), automation, data and CDP, payments and credit, always tying strategy, discovery and execution to business metrics.',
+        q: 'What experience does he have with AI agents and LLMs?',
+        a: 'He leads WOZ, Octadesk’s generative AI agent engine, and designed WOZ 4: a single-prompt architecture with native tool calling (function calling), RAG and session memory. He also works with multi-agent systems, MCP, multi-LLM, prompt and context engineering, observability and AI governance under LGPD, Brazil’s data protection law.',
       },
       {
-        q: 'What results has he delivered?',
-        a: '+30 p.p. in conversation resolution and a 35% cut in monthly cost with WOZ 4 (Octadesk); a SuperApp built from scratch that passed 5 million users (Cartão de TODOS); +316% product reviews per month and R$ 900k saved per year with AI (Loja do Mecânico).',
+        q: 'How does he measure the quality of an AI product?',
+        a: 'With answer-quality metrics, resolution rate and monthly cost, supported by agent testing (evals) and pipeline observability. Model routing by complexity balances quality and inference cost.',
       },
       {
-        q: 'Where does he work now?',
-        a: 'At Octadesk, part of the LWSA group and an official Meta BSP, as Product Lead of the Cross domain since January 2026.',
+        q: 'Which industries has he worked in?',
+        a: 'B2B conversational customer service SaaS, fintech (payments, credit, fraud prevention and banking), healthcare, e-commerce and omnichannel retail, across B2B, B2C and B2B2C operations.',
       },
       {
-        q: 'Which certifications does he hold?',
-        a: 'PMP and CAPM (PMI), SAFe 6 Agilist, CSPO (Scrum Alliance), PSM I (Scrum.org), Flight Levels (FLSA and FL2D), UX-PM Level 1, F4P (Kanban University), ISO/IEC 27001 ISFS and DevOps Professional (EXIN).',
+        q: 'What teams has he led?',
+        a: 'A 25-person product organization at Mais TODOS, with PMs, POs, QA, UX, UI, UX Writing and UX Research, and a 14-person team at Loja do Mecânico. Today he leads product, design and engineering squads at Octadesk.',
       },
       {
-        q: 'How can I get in touch?',
-        a: 'On LinkedIn (linkedin.com/in/filipenoman), on WhatsApp +55 16 99271-2512 or by the email in the Contact section. The full text resume is at filipenoman.com.br/en/cv/.',
+        q: 'What is his education and which languages does he speak?',
+        a: 'Postgraduate studies in Artificial Intelligence at UFV (in progress), an MBA in AI, Data Science and Big Data from PUC-RS and a bachelor’s degree in Information Systems from UFVJM. Certifications include PMP, SAFe 6 Agilist, CSPO and PSM I. He speaks Portuguese (native), English (upper intermediate) and Spanish (intermediate).',
       },
     ],
   },
   cv: {
     nav: 'Resume',
-    title: 'Resume | Luiz Filipe Noman | AI Product Lead',
-    description: 'Text resume of Luiz Filipe Noman: AI Product Lead and Group Product Manager with 15+ years in conversational SaaS, fintech and retail.',
-    intro: 'Plain-text version, easy to read for people and applicant tracking systems (ATS). Use the button to print or save as PDF.',
-    print: 'Print or save as PDF',
-    download: 'Download original PDF (Portuguese)',
+    title: 'Luiz Filipe Noman Resume | AI Product Lead',
+    description: 'Full resume: AI Product Lead and Group Product Manager experienced in generative AI, AI agents, LLMs, payments and product leadership.',
+    intro: 'Luiz Filipe Noman’s full resume, also available as a PDF.',
+    download: 'Download PDF',
     back: 'Back to the site',
     summaryTitle: 'Professional summary',
     summary:
-      'AI Product Lead with 15+ years of experience leading highly complex digital projects and products in fintech, omnichannel retail and conversational SaaS. Expertise in designing, implementing and scaling conversational AI agent engines, credit and payment solutions, data platforms, integrations and automations. Solid technical background and a proven track record of building product operations from scratch, leading multidisciplinary teams of up to 25 people and delivering business results in high-volume, high-complexity environments.',
+      'AI Product Lead and Group Product Manager with 15+ years of experience in conversational SaaS, fintech, healthcare and high-volume e-commerce. I lead strategy, discovery and delivery of generative AI products: AI agents built on LLMs, RAG, tool calling and MCP, with quality metrics, observability, governance and inference cost control. Solid background in payments, credit, data platforms (CDP), integrations and automation. I have built product organizations from scratch, led cross-functional teams of up to 25 people and deliver results measured in conversion, revenue and cost.',
     experienceTitle: 'Professional experience',
     educationTitle: 'Education',
     certsTitle: 'Certifications',
@@ -200,20 +169,6 @@ const en: Extra = {
     languagesTitle: 'Languages',
     location: 'Bebedouro – SP, Brazil',
   },
-  palette: {
-    open: 'Search',
-    placeholder: 'Jump to a section, download the resume, switch language…',
-    empty: 'Nothing found. Try "cv", "blog" or "cases".',
-    hint: 'Shortcut: Ctrl K or /',
-    go: 'Go to',
-    cvPdf: 'Download resume (PDF)',
-    cvText: 'Open text resume (ATS)',
-    blog: 'Read the blog',
-    theme: 'Toggle light/dark theme',
-    linkedin: 'Open LinkedIn',
-    whatsapp: 'Chat on WhatsApp',
-  },
-  heroNote: 'Open to conversations about product, AI and digital projects.',
 };
 
 const es: Extra = {
@@ -228,57 +183,56 @@ const es: Extra = {
   },
   summary: {
     title: 'En resumen',
-    text: 'Luiz Filipe Noman es AI Product Lead y Group Product Manager, con más de 15 años liderando productos digitales de alta complejidad en SaaS conversacional, fintech y retail omnicanal. Hoy lidera el dominio Cross de Octadesk (LWSA): WOZ, el motor de agentes de IA, las integraciones y automatizaciones, los nuevos canales y los datos. Ha estructurado operaciones de producto desde cero y liderado equipos de hasta 25 personas.',
+    text: 'Luiz Filipe Noman es AI Product Lead y Group Product Manager, con más de 15 años liderando productos digitales de alta complejidad en SaaS conversacional, fintech, salud y e-commerce. Hoy lidera el dominio Cross de Octadesk (LWSA): WOZ, el motor de agentes de IA generativa (LLMs, RAG, tool calling y MCP), la alianza con Meta, los nuevos canales, las integraciones y los datos. Ha estructurado operaciones de producto desde cero y liderado equipos de hasta 25 personas.',
     facts: [
       { label: 'Rol actual', value: 'Product Lead en Octadesk (LWSA), desde ene/2026' },
       { label: 'Especialidades', value: 'Agentes de IA e IA generativa, SaaS conversacional, pagos y crédito, datos y CDP, e-commerce' },
       { label: 'Trayectoria', value: '15+ años, 40+ proyectos liderados, 5M+ usuarios impactados' },
       { label: 'Formación', value: 'Posgrado en IA (UFV), MBA en IA y Data Science (PUC-RS), Sistemas de Información (UFVJM)' },
       { label: 'Ubicación', value: 'Bebedouro – SP, Brasil' },
-      { label: 'Idiomas', value: 'Portugués (nativo), inglés y español (intermedio)' },
+      { label: 'Idiomas', value: 'Portugués (nativo), inglés (intermedio avanzado) y español (intermedio)' },
     ],
   },
   faq: {
     title: 'Preguntas frecuentes',
-    intro: 'Respuestas directas sobre mi trayectoria.',
+    intro: 'Respuestas directas para quien está contratando.',
     items: [
       {
         q: '¿Quién es Luiz Filipe Noman?',
-        a: 'AI Product Lead y Group Product Manager brasileño, con más de 15 años en productos digitales de SaaS conversacional, fintech y retail omnicanal. Hoy es Product Lead en Octadesk (grupo LWSA), donde lidera WOZ, el motor de agentes de IA, además de integraciones, automatizaciones, nuevos canales y datos.',
+        a: 'AI Product Lead y Group Product Manager brasileño, con más de 15 años de experiencia en SaaS conversacional, fintech, salud y e-commerce de alto volumen. Hoy es Product Lead en Octadesk (grupo LWSA), donde lidera el frente de agentes de IA, la alianza con Meta y los nuevos canales.',
       },
       {
-        q: '¿Cuál es su especialidad?',
-        a: 'Producto con IA: concepción y escala de motores de agentes conversacionales (como WOZ 4, con tool-calling nativo y memoria de sesión), automatización, datos y CDP, pagos y crédito, siempre conectando estrategia, discovery y ejecución con métricas de negocio.',
+        q: '¿Qué experiencia tiene con agentes de IA y LLMs?',
+        a: 'Lidera WOZ, el motor de agentes de IA generativa de Octadesk, y diseñó WOZ 4: arquitectura de prompt único con tool calling nativo (function calling), RAG y memoria de sesión. También trabaja con multiagentes, MCP, multi-LLM, ingeniería de prompts y de contexto, observabilidad y gobernanza de IA con LGPD, la ley brasileña de protección de datos.',
       },
       {
-        q: '¿Qué resultados ha entregado?',
-        a: '+30 p.p. en la resolución de conversaciones y reducción del 35% en el costo mensual con WOZ 4 (Octadesk); un SuperApp creado desde cero que superó los 5 millones de usuarios (Cartão de TODOS); +316% en evaluaciones de productos por mes y R$ 900 mil ahorrados por año con IA (Loja do Mecânico).',
+        q: '¿Cómo mide la calidad de un producto de IA?',
+        a: 'Con métricas de calidad de respuesta, tasa de resolución y costo mensual, apoyadas en pruebas de los agentes (evals) y observabilidad del pipeline. El enrutamiento de modelos por complejidad equilibra calidad y costo de inferencia.',
       },
       {
-        q: '¿Dónde trabaja hoy?',
-        a: 'En Octadesk, empresa del grupo LWSA y BSP oficial de Meta, como Product Lead del dominio Cross desde enero de 2026.',
+        q: '¿En qué sectores ha trabajado?',
+        a: 'SaaS B2B de atención conversacional, fintech (pagos, crédito, antifraude y banking), salud, e-commerce y retail omnicanal, en operaciones B2B, B2C y B2B2C.',
       },
       {
-        q: '¿Qué certificaciones tiene?',
-        a: 'PMP y CAPM (PMI), SAFe 6 Agilist, CSPO (Scrum Alliance), PSM I (Scrum.org), Flight Levels (FLSA y FL2D), UX-PM Level 1, F4P (Kanban University), ISO/IEC 27001 ISFS y DevOps Professional (EXIN).',
+        q: '¿Qué equipos ha liderado?',
+        a: 'Un área de producto de 25 personas en Mais TODOS, con PMs, POs, QA, UX, UI, UX Writing y UX Research, y un equipo de 14 personas en Loja do Mecânico. Hoy lidera squads de producto, diseño e ingeniería en Octadesk.',
       },
       {
-        q: '¿Cómo ponerse en contacto?',
-        a: 'Por LinkedIn (linkedin.com/in/filipenoman), por WhatsApp +55 16 99271-2512 o por el email de la sección Contacto. El CV completo, en texto, está en filipenoman.com.br/es/cv/.',
+        q: '¿Cuál es su formación y qué idiomas habla?',
+        a: 'Posgrado en Inteligencia Artificial en la UFV (en curso), MBA en IA, Data Science y Big Data por la PUC-RS y grado en Sistemas de Información por la UFVJM. Tiene certificaciones como PMP, SAFe 6 Agilist, CSPO y PSM I. Habla portugués (nativo), inglés (intermedio avanzado) y español (intermedio).',
       },
     ],
   },
   cv: {
     nav: 'CV',
-    title: 'CV | Luiz Filipe Noman | AI Product Lead',
-    description: 'CV de Luiz Filipe Noman en texto: AI Product Lead y Group Product Manager con 15+ años en SaaS conversacional, fintech y retail.',
-    intro: 'Versión en texto, fácil de leer para personas y para sistemas de reclutamiento (ATS). Usa el botón para imprimir o guardar en PDF.',
-    print: 'Imprimir o guardar en PDF',
-    download: 'Descargar PDF original (portugués)',
+    title: 'CV de Luiz Filipe Noman | AI Product Lead',
+    description: 'CV completo: AI Product Lead y Group Product Manager con experiencia en IA generativa, agentes de IA, LLMs, pagos y liderazgo de producto.',
+    intro: 'CV completo de Luiz Filipe Noman, también en PDF.',
+    download: 'Descargar en PDF',
     back: 'Volver al sitio',
     summaryTitle: 'Resumen profesional',
     summary:
-      'AI Product Lead con más de 15 años de experiencia liderando proyectos y productos digitales de alta complejidad en fintech, retail omnicanal y SaaS conversacional. Experiencia en la concepción, implementación y escala de motores de agentes conversacionales de IA, soluciones de crédito y pagos, plataformas de datos, integraciones y automatizaciones. Sólido background técnico e historial comprobado en la estructuración de operaciones de producto desde cero, liderando equipos multidisciplinarios de hasta 25 personas, y en la entrega de resultados de negocio en entornos de alto volumen y alta complejidad.',
+      'AI Product Lead y Group Product Manager con más de 15 años de experiencia en SaaS conversacional, fintech, salud y e-commerce de alto volumen. Lidero estrategia, discovery y entrega de productos con IA generativa: agentes de IA con LLMs, RAG, tool calling y MCP, con métricas de calidad, observabilidad, gobernanza y control del costo de inferencia. Sólida experiencia en pagos, crédito, plataformas de datos (CDP), integraciones y automatizaciones. Estructuré áreas de producto desde cero, lideré equipos multidisciplinarios de hasta 25 personas y entrego resultados medidos en conversión, ingresos y costo.',
     experienceTitle: 'Experiencia profesional',
     educationTitle: 'Formación académica',
     certsTitle: 'Certificaciones',
@@ -288,20 +242,6 @@ const es: Extra = {
     languagesTitle: 'Idiomas',
     location: 'Bebedouro – SP, Brasil',
   },
-  palette: {
-    open: 'Buscar',
-    placeholder: 'Ir a una sección, descargar el CV, cambiar idioma…',
-    empty: 'Nada encontrado. Prueba "cv", "blog" o "cases".',
-    hint: 'Atajo: Ctrl K o /',
-    go: 'Ir a',
-    cvPdf: 'Descargar CV (PDF)',
-    cvText: 'Abrir CV en texto (ATS)',
-    blog: 'Leer el blog',
-    theme: 'Cambiar tema claro/oscuro',
-    linkedin: 'Abrir LinkedIn',
-    whatsapp: 'Conversar por WhatsApp',
-  },
-  heroNote: 'Abierto a conversaciones sobre producto, IA y proyectos digitales.',
 };
 
 export const extra: Record<Lang, Extra> = { pt, en, es };

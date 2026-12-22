@@ -4,6 +4,7 @@ import PostList from './PostList.astro';
 import { site, certifications, testimonialLinks, caseImages, homePath, cvPath } from '../i18n/shared';
 import type { Content } from '../i18n/types';
 import { home } from '../i18n/home';
+import { extra } from '../i18n/extra';
 import { homeGraph } from '../lib/schema';
 import { getPosts } from '../lib/posts';
 
@@ -12,6 +13,7 @@ interface Props {
 }
 const { t } = Astro.props;
 const h = home[t.lang];
+const faq = extra[t.lang].faq;
 const posts = (await getPosts()).slice(0, 3);
 const people = Object.fromEntries(t.testimonials.items.map((p) => [p.key, p]));
 const certs = certifications.map((c) => c.replace(/\s–\s[\d/]+$/, ''));
@@ -52,11 +54,29 @@ const icon = {
       <p class="hero-role">{h.role}</p>
       <p class="hero-pitch" set:html={rich(h.pitch)} />
       <div class="hero-actions">
-        <a class="btn btn--primary btn--lg" href={site.cv} download><Fragment set:html={icon.download} />{t.hero.cv}</a>
+        <a class="btn btn--primary btn--lg" href={site.cv[t.lang]} download><Fragment set:html={icon.download} />{t.hero.cv}</a>
         <a class="btn btn--lg" href="#contato"><Fragment set:html={icon.chat} />{h.cta.talk}</a>
         <a class="btn btn--lg" href={site.linkedin} target="_blank" rel="me noopener"><Fragment set:html={icon.linkedin} />{h.cta.linkedin}</a>
         <a class="link" href={cvPath[t.lang]}>{h.cta.resume}</a>
       </div>
+    </div>
+  </section>
+
+  <section class="section section--value" id="valor" aria-labelledby="valor-h">
+    <div class="wrap">
+      <header class="section-head">
+        <h2 id="valor-h">{h.value.title}</h2>
+      </header>
+      <ul class="value-grid">
+        {
+          h.value.items.map((v) => (
+            <li>
+              <h3>{v.title}</h3>
+              <p>{v.text}</p>
+            </li>
+          ))
+        }
+      </ul>
     </div>
   </section>
 
@@ -102,7 +122,40 @@ const icon = {
     </div>
   </section>
 
-  <section class="section" id="cases" aria-labelledby="cases-h">
+  <section class="section" id="depoimentos" aria-labelledby="depoimentos-h">
+    <div class="wrap">
+      <header class="section-head">
+        <h2 id="depoimentos-h">{h.quotes.title}</h2>
+        <p>{h.quotes.intro}</p>
+      </header>
+      <ul class="quotes">
+        {
+          h.quotes.keys.map((k) => {
+            const p = people[k];
+            return (
+              <li class="quote-card">
+                <span class="quote-mark" aria-hidden="true">“</span>
+                <blockquote>
+                  <p>{p.quote}</p>
+                </blockquote>
+                <div class="quote-by">
+                  <span class="avatar avatar--sm" aria-hidden="true">{initials(p.name)}</span>
+                  <p>
+                    <a href={testimonialLinks[k]} target="_blank" rel="noopener">
+                      {p.name}
+                    </a>
+                    <span>{p.role}</span>
+                  </p>
+                </div>
+              </li>
+            );
+          })
+        }
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--tight" id="cases" aria-labelledby="cases-h">
     <div class="wrap">
       <header class="section-head">
         <h2 id="cases-h">{h.cases.title}</h2>
@@ -161,36 +214,22 @@ const icon = {
     </div>
   </section>
 
-  <section class="section section--tight" id="depoimentos" aria-labelledby="depoimentos-h">
-    <div class="wrap">
+  <section class="section section--tight" id="perguntas" aria-labelledby="perguntas-h">
+    <div class="wrap faq-grid">
       <header class="section-head">
-        <h2 id="depoimentos-h">{h.quotes.title}</h2>
-        <p>{h.quotes.intro}</p>
+        <h2 id="perguntas-h">{faq.title}</h2>
+        <p>{faq.intro}</p>
       </header>
-      <ul class="quotes">
+      <div class="faq">
         {
-          h.quotes.keys.map((k) => {
-            const p = people[k];
-            return (
-              <li class="quote-card">
-                <span class="quote-mark" aria-hidden="true">“</span>
-                <blockquote>
-                  <p>{p.quote}</p>
-                </blockquote>
-                <div class="quote-by">
-                  <span class="avatar avatar--sm" aria-hidden="true">{initials(p.name)}</span>
-                  <p>
-                    <a href={testimonialLinks[k]} target="_blank" rel="noopener">
-                      {p.name}
-                    </a>
-                    <span>{p.role}</span>
-                  </p>
-                </div>
-              </li>
-            );
-          })
+          faq.items.map((f) => (
+            <details>
+              <summary><h3>{f.q}</h3></summary>
+              <p>{f.a}</p>
+            </details>
+          ))
         }
-      </ul>
+      </div>
     </div>
   </section>
 
@@ -218,9 +257,13 @@ const icon = {
           <p>{h.contact.text}</p>
         </div>
         <div class="cta-actions">
+          <a class="btn btn--primary" href={site.cv[t.lang]} download>
+            <Fragment set:html={icon.download} />
+            {t.hero.cv}
+          </a>
           {
             site.email && (
-              <a class="btn btn--primary" href={`mailto:${site.email}`}>
+              <a class="btn" href={`mailto:${site.email}`}>
                 <Fragment set:html={icon.mail} />
                 {site.email}
               </a>
