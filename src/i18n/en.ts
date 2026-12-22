@@ -181,7 +181,7 @@ const en: Content = {
           {
             title: 'Key achievements and responsibilities',
             items: [
-              'Created and launched the company’s first products (0 to 1), from ideation to revenue growth at the R$ 1 billion scale.',
+              'Created and launched the startup’s first products (0 to 1), from ideation to market: from zero to 7-digit revenue in 2 years.',
               'Hired and led the product team, focused on the customer journey and the omnichannel experience.',
               'Defined personalization, loyalty and customer satisfaction strategies (Customer Experience).',
               'Implemented engagement and satisfaction metrics (F4P, CSAT and NPS) to guide continuous product improvement.',
@@ -284,19 +284,20 @@ const en: Content = {
     items: [
       {
         key: 'cotacao',
-        title: 'Price quoting agent for pharmacies',
+        title: 'Quoting and purchasing agent for pharmacies',
         alt: 'Price comparison by supplier built by the quoting agent',
         summary:
-          'An AI agent that reads the pharmacy’s restock list, logs into the ordering systems of more than 20 suppliers, checks the price of each medicine and delivers a side-by-side comparison. It runs on its own every night and leaves the quote ready for the next day’s purchase.',
+          'An AI agent that reads the pharmacy’s restock list, logs into the ordering systems of more than 20 suppliers, checks the price of each medicine, builds a side-by-side comparison and places the order. It runs every night, from quote to purchase.',
         challenge:
-          'Buying well defines a pharmacy’s margin, but quoting is manual: each supplier has a different ordering portal or program, with its own login, catalog and payment terms. Comparing item by item, supplier by supplier, is slow and repetitive work.',
-        solution: 'An autonomous AI agent that handles quoting end to end:',
+          'Buying well defines a pharmacy’s margin, but quoting and buying is manual: each supplier has a different ordering portal or program, with its own login, catalog and payment terms. Comparing item by item, supplier by supplier, is slow and repetitive work.',
+        solution: 'An autonomous AI agent that handles purchasing end to end:',
         solutionItems: [
           'Reads the list of what needs to be bought straight from the restock screen of the purchasing system',
           'Navigates ordering portals and programs installed on the computer, as a buyer would',
           'Checks the price of each medicine across more than 20 suppliers, with each one’s payment terms',
           'Builds a report with one price column per supplier and saves it to a shared folder',
-          'Runs every night, with no intervention',
+          'Places the order in the supplier’s system',
+          'Runs every night',
         ],
         tags: ['AI agents', 'Browser automation', 'Computer use', 'Procurement', 'Pharmacy retail'],
       },

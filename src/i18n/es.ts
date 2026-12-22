@@ -181,7 +181,7 @@ const es: Content = {
           {
             title: 'Principales logros y responsabilidades',
             items: [
-              'Creé y lancé los primeros productos de la compañía (0 a 1), de la ideación al crecimiento de la facturación hasta la escala de R$ 1.000 millones.',
+              'Creé y lancé los primeros productos de la startup (0 a 1), de la ideación al mercado: de cero a 7 dígitos de facturación en 2 años.',
               'Contraté y lideré el equipo de producto, con foco en el customer journey y la experiencia omnicanal.',
               'Definí estrategias de personalización, fidelización y satisfacción del cliente (Customer Experience).',
               'Implanté métricas de engagement y satisfacción (F4P, CSAT y NPS) para orientar la mejora continua de los productos.',
@@ -284,19 +284,20 @@ const es: Content = {
     items: [
       {
         key: 'cotacao',
-        title: 'Agente de cotización para farmacias',
+        title: 'Agente de cotización y compras para farmacias',
         alt: 'Comparativo de precios por proveedor armado por el agente de cotización',
         summary:
-          'Agente de IA que lee la lista de reposición de la farmacia, entra en los sistemas de pedido de más de 20 proveedores, consulta el precio de cada medicamento y entrega un comparativo lado a lado. Funciona solo todas las noches y deja la cotización lista para la compra del día siguiente.',
+          'Agente de IA que lee la lista de reposición de la farmacia, entra en los sistemas de pedido de más de 20 proveedores, consulta el precio de cada medicamento, arma un comparativo lado a lado y hace el pedido. Funciona todas las noches, de la cotización a la compra.',
         challenge:
-          'Comprar bien define el margen de la farmacia, pero cotizar es manual: cada proveedor tiene un portal o programa de pedidos diferente, con acceso, catálogo y condición de pago propios. Comparar artículo por artículo, proveedor por proveedor, es un trabajo lento y repetitivo.',
-        solution: 'Agente de IA autónomo que hace la cotización de punta a punta:',
+          'Comprar bien define el margen de la farmacia, pero cotizar y comprar es manual: cada proveedor tiene un portal o programa de pedidos diferente, con acceso, catálogo y condición de pago propios. Comparar artículo por artículo, proveedor por proveedor, es un trabajo lento y repetitivo.',
+        solution: 'Agente de IA autónomo que se encarga de la compra de punta a punta:',
         solutionItems: [
           'Lee la lista de lo que hay que comprar directamente de la pantalla de reposición del sistema de compras',
           'Navega en los portales de pedidos y en programas instalados en la computadora, como lo haría un comprador',
           'Consulta el precio de cada medicamento en más de 20 proveedores, con la condición de pago de cada uno',
           'Arma un informe con una columna de precio por proveedor y lo guarda en una carpeta compartida',
-          'Funciona todas las noches, sin intervención',
+          'Hace el pedido en el sistema del proveedor',
+          'Funciona todas las noches',
         ],
         tags: ['Agentes de IA', 'Automatización de navegador', 'Computer use', 'Compras', 'Retail farmacéutico'],
       },
