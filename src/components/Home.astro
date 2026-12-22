@@ -103,6 +103,18 @@ const icon = {
               </div>
               <p class="role-text">{p.text}</p>
               {p.steps && (
+                <ol class="climb" aria-label={h.journey.climbLabel}>
+                  {p.steps.map((s, i) => (
+                    <li style={`--i:${i}`}>
+                      <span class="climb-role">{s.climb.role}</span>
+                      <span class="climb-scope">{s.climb.scope}</span>
+                      <span class="climb-when">{s.climb.when}</span>
+                      {i > 0 && <span class="climb-up" set:html={icon.arrow} />}
+                    </li>
+                  ))}
+                </ol>
+              )}
+              {p.steps && (
                 <ol class="steps">
                   {p.steps.map((s) => (
                     <li>

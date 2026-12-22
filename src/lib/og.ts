@@ -52,7 +52,7 @@ export async function ogImage(opts: { title: string; kicker: string; footer?: st
       h('div', { display: 'flex', width: '100%', justifyContent: 'space-between', alignItems: 'flex-end', fontSize: 26 }, [
         h('div', { display: 'flex', flexDirection: 'column' }, [
           h('div', { display: 'flex', fontWeight: 600 }, 'Luiz Filipe Noman'),
-          h('div', { display: 'flex', color: MUTED, marginTop: 4 }, opts.footer ?? 'AI Product Lead | Group Product Manager'),
+          h('div', { display: 'flex', color: MUTED, marginTop: 4 }, opts.footer ?? 'AI Product Lead | Head de Produto'),
         ]),
         h('div', { display: 'flex', color: ACCENT, fontWeight: 600 }, 'filipenoman.com.br'),
       ]),

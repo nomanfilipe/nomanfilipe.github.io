@@ -16,7 +16,7 @@ export function person(t: Content) {
     alternateName: ['Filipe Noman', 'Luiz Filipe'],
     givenName: 'Luiz Filipe',
     familyName: 'Noman',
-    jobTitle: ['AI Product Lead', 'Group Product Manager', 'Product Lead'],
+    jobTitle: ['AI Product Lead', 'Head de Produto', 'Head of Product', 'Group Product Manager', 'Product Lead'],
     description: x.summary.text,
     url: site.url,
     image: `${site.url}/og/site.png`,
