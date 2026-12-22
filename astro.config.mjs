@@ -13,7 +13,9 @@ export default defineConfig({
   integrations: [
     sitemap({
       i18n: { defaultLocale: 'pt', locales: { pt: 'pt-BR', en: 'en', es: 'es' } },
-      filter: (page) => !page.includes('/og/') && (hasPosts || !page.includes('/blog/')),
+      filter: (page) => !page.includes('/og/') && !page.endsWith('/cv/') && (hasPosts || !page.includes('/blog/')),
+      // O currículo existe só em PDF (/cv/ leva até ele).
+      customPages: ['', '_EN', '_ES'].map((l) => `https://filipenoman.com.br/CV_LuizFilipeNoman${l}.pdf`),
       lastmod: new Date(),
     }),
   ],

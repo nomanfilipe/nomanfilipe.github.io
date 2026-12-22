@@ -1,5 +1,5 @@
 ---
-import { site, cvPath } from '../i18n/shared';
+import { site } from '../i18n/shared';
 import type { Content } from '../i18n/types';
 import { extra } from '../i18n/extra';
 import { getPosts } from '../lib/posts';
@@ -18,7 +18,7 @@ const hasPosts = (await getPosts()).length > 0;
     <nav aria-label="Rodapé">
       <a href={site.linkedin} rel="me noopener" target="_blank">LinkedIn</a>
       <a href={site.github} rel="me noopener" target="_blank">GitHub</a>
-      <a href={cvPath[t.lang]}>{extra[t.lang].cv.nav}</a>
+      <a href={site.cv[t.lang]} target="_blank" rel="noopener">{extra[t.lang].cv.nav}</a>
       {hasPosts && <a href="/blog/">{t.nav.blog}</a>}
       {hasPosts && <a href="/rss.xml">{t.footer.rss}</a>}
     </nav>
