@@ -217,25 +217,50 @@ const en: Content = {
         role: 'Technology Project Manager',
         company: 'Genialsoft',
         location: 'Belo Horizonte – MG',
-        period: 'Apr/2014 – Dec/2018',
-        paragraphs: [
-          'Progressed from Requirements Analyst to Systems Analyst and then to Project Manager.',
-        ],
+        period: 'Jan/2016 – Dec/2018',
         groups: [
           {
             title: 'Key achievements and responsibilities',
             items: [
-              'Gathered requirements with clients and performed the systems analysis that guided module development.',
               'Managed technology projects end to end, meeting deadline, budget and quality targets.',
               'Served the industrial, food, gas, security and healthcare segments, with clients such as PifPaf, Promed and Gasox.',
               'Defined scope, schedule and risk management, with mitigation plans.',
               'Handled stakeholder management and client relationships.',
-              'Optimized workflows and delivered custom software modules for each client.',
-              'Coordinated testing, acceptance and on-schedule delivery of features.',
             ],
           },
         ],
         tags: ['Project Management', 'B2B', 'Healthcare', 'CRM', 'B2B2C Portals', 'Industrial'],
+      },
+      {
+        role: 'Systems Analyst',
+        company: 'Genialsoft',
+        location: 'Belo Horizonte – MG',
+        period: 'Jan/2015 – Dec/2015',
+        groups: [
+          {
+            title: 'Key achievements and responsibilities',
+            items: [
+              'Performed systems analysis, optimized workflows and designed custom software modules for each client.',
+              'Coordinated testing, acceptance and on-schedule delivery of features.',
+            ],
+          },
+        ],
+        tags: ['Systems Analysis', 'Testing', 'Acceptance'],
+      },
+      {
+        role: 'Requirements Analyst',
+        company: 'Genialsoft',
+        location: 'Belo Horizonte – MG',
+        period: 'Apr/2014 – Dec/2014',
+        groups: [
+          {
+            title: 'Key achievements and responsibilities',
+            items: [
+              'Gathered client needs and turned them into requirements and scope for the development team.',
+            ],
+          },
+        ],
+        tags: ['Requirements', 'Scope', 'B2B'],
       },
     ],
   },
@@ -246,8 +271,8 @@ const en: Content = {
       {
         course: 'Postgraduate in Artificial and Computational Intelligence',
         school: 'Federal University of Viçosa (UFV)',
-        period: 'Aug/2025 – Present',
-        status: 'In progress',
+        period: 'Aug/2025 – Sep/2026',
+        status: 'Completed',
       },
       {
         course: 'MBA in Artificial Intelligence, Data Science and Big Data',

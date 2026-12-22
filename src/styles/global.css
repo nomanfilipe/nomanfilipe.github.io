@@ -1418,7 +1418,7 @@ ul.edu-card li:last-child {
     padding-bottom: 5px;
   }
   .climb li {
-    min-height: calc(120px + var(--i) * 30px);
+    min-height: calc(166px + var(--i) * 26px);
     padding: 12px 9px;
     border-radius: 12px 12px 4px 4px;
   }
