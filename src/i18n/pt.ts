@@ -218,10 +218,14 @@ const pt: Content = {
         company: 'Genialsoft',
         location: 'Belo Horizonte – MG',
         period: 'Abr/2014 – Dez/2018',
+        paragraphs: [
+          'Evoluí de Analista de Requisitos a Analista de Sistemas e, depois, a Gerente de Projetos.',
+        ],
         groups: [
           {
             title: 'Principais entregas e responsabilidades',
             items: [
+              'Levantei requisitos com os clientes e fiz a análise de sistemas que orientou o desenvolvimento dos módulos.',
               'Gerenciei projetos de tecnologia de ponta a ponta, com cumprimento de prazo, orçamento e qualidade.',
               'Atendi os segmentos industrial, alimentos, gás, segurança e saúde, com clientes como PifPaf, Promed e Gasox.',
               'Defini escopo, cronograma e gestão de riscos, com planos de mitigação.',
