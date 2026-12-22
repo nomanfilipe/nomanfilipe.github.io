@@ -5,7 +5,7 @@ const pt: Content = {
   meta: {
     title: 'Luiz Filipe Noman | AI Product Lead | Agentes de IA e SaaS',
     description:
-      'AI Product Lead e Group Product Manager com 15+ anos em SaaS, fintech, saúde e e-commerce. Agentes de IA, LLMs, RAG e pagamentos. Veja o currículo.',
+      'AI Product Lead e Group Product Manager com 10+ anos em SaaS, fintech, saúde e e-commerce. Agentes de IA, LLMs, RAG e pagamentos. Veja o currículo.',
   },
   nav: {
     experience: 'Experiência',
@@ -34,7 +34,7 @@ const pt: Content = {
     cases: 'Ver AI Cases',
     blog: 'Ler o blog',
     stats: [
-      { value: '15+', label: 'anos de experiência' },
+      { value: '10+', label: 'anos de experiência' },
       { value: '5M+', label: 'usuários impactados' },
       { value: '40+', label: 'projetos liderados' },
     ],
@@ -63,7 +63,7 @@ const pt: Content = {
           {
             title: 'Principais entregas e resultados',
             items: [
-              'Concepção e liderança do WOZ 4, nova geração do motor de agentes de IA: troquei um pipeline de micro-prompts encadeados (classificador de intenção, coleta, busca e resposta) por uma arquitetura de prompt único com tool calling nativo (function calling) para busca semântica em base de conhecimento (RAG), coleta de dados, execução de tarefas automatizadas, transferência e encerramento, além de memória de sessão stateful. Resultado: +30 p.p. na resolução de conversas e redução de 35% no custo mensal do produto.',
+              'Concepção e liderança do WOZ 4, nova geração do motor de agentes de IA: troquei um pipeline de micro-prompts encadeados (classificador de intenção, coleta, busca e resposta) por uma arquitetura de prompt único com tool calling nativo (function calling) para busca semântica em base de conhecimento (RAG com embeddings e banco vetorial), coleta de dados, execução de tarefas automatizadas, transferência e encerramento, além de guardrails e memória de sessão stateful. Resultado: +30 p.p. na resolução de conversas e redução de 35% no custo mensal do produto.',
               'Plataforma de IA com assistente conversacional que cria, otimiza e testa multiagentes, com integrações HTTPS, MCP Client e Server, follow-up, BYOK, multi-LLM e roteamento de LLMs por complexidade.',
               'WhatsApp Payments e integração de pagamentos em outros canais, como Telegram, RCS e Instagram.',
               'API de orquestração de conversas + Meta Business Agent.',
@@ -355,12 +355,15 @@ const pt: Content = {
           'Multiagentes',
           'IA conversacional (Conversational AI)',
           'RAG (Retrieval-Augmented Generation)',
+          'Embeddings',
+          'Bancos vetoriais (Vector Databases)',
           'Busca semântica',
           'Tool calling (function calling)',
           'MCP (Model Context Protocol)',
           'Engenharia de prompt (Prompt Engineering)',
           'Engenharia de contexto (Context Engineering)',
           'Avaliação de agentes e modelos (evals)',
+          'Guardrails',
           'Observabilidade de LLMs',
           'Multi-LLM e roteamento de modelos',
           'Otimização de custo de inferência',
