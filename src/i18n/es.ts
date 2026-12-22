@@ -56,17 +56,16 @@ const es: Content = {
         location: 'São Paulo – SP (híbrido)',
         period: 'Sep/2026 – Actual',
         paragraphs: [
-          'SaaS B2B de atención conversacional y BSP oficial de Meta. Lidero todo el dominio Cross, que reúne cuatro pods: Inteligencia Artificial (WOZ), Integraciones y Automatizaciones, Meta y Canales.',
+          'SaaS B2B de atención conversacional y BSP oficial de Meta. Desde septiembre, con un alcance mayor, lidero todo el dominio Cross: además de Inteligencia Artificial (WOZ), integraciones y automatizaciones, los pods Meta y Canales.',
         ],
         groups: [
           {
             title: 'Principales logros y resultados',
             items: [
-              'Lideré la creación de la plataforma de IA con asistente conversacional que crea, optimiza y prueba multiagentes, con BYOK, multi-LLM y enrutamiento de LLMs por complejidad.',
+              'Lideré la creación de la plataforma de IA con asistente conversacional que crea, optimiza y prueba multiagentes, con integraciones HTTPS, MCP Client y Server, follow-up, BYOK, multi-LLM y enrutamiento de LLMs por complejidad.',
               'Conduzco la evolución continua del motor de IA con reranking y búsqueda híbrida, fine-tuning, pruebas A/B de prompts y modelos y human-in-the-loop (revisión humana).',
               'Desarrollé el análisis de conversaciones con IA (conversation analytics): minería de todas las conversaciones, clusterización por tema, clasificación en categorías y subcategorías y alerta de las que necesitan atención. Al cierre o en la transferencia, genera un resumen con motivo del contacto, análisis de sentimiento y próximos pasos, usado como memoria del agente en la siguiente interacción.',
-              'Lidero las integraciones y automatizaciones de los agentes: HTTPS, MCP Client y Server y follow-up.',
-              'Lidero los proyectos de los programas de incentivos de Meta: WhatsApp Payments (pago dentro de la conversación), Meta Business Agent y API de orquestación de conversaciones.',
+              'Entregué, en el pod Meta, la Conversation Orchestration API (orquestación de conversaciones) y WhatsApp Payments (pago dentro de la conversación), que generaron US$ 100 mil en incentivos de Meta. También lidero el proyecto de Meta Business Agent.',
               'Lancé RCS y Telegram en la plataforma omnicanal, con envíos masivos y atención conversacional.',
             ],
           },
