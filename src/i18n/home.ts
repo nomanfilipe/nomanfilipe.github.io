@@ -79,7 +79,8 @@ const pt: HomeContent = {
         wins: [
           '**Agentes de IA:** lidero o WOZ, motor de agentes de IA generativa da Octadesk. Concebi o WOZ 4, com arquitetura de prompt único, tool calling nativo (function calling), RAG com embeddings e banco vetorial, engenharia de contexto, guardrails e memória de sessão: **+30 p.p.** na taxa de resolução e **−35%** no custo mensal do produto.',
           '**Meta e incentivos:** sou responsável pela frente Meta como BSP oficial do WhatsApp Business Platform e pelos projetos dos programas de incentivo da Meta, como Meta Business Agent, API de orquestração de conversas e WhatsApp Payments.',
-          '**Novos canais:** lançamento de RCS e Telegram, com disparo e atendimento conversacional, e pagamentos integrados ao WhatsApp, Instagram, RCS e Telegram.',
+          '**Octa Pay:** desenvolvi a evolução do WhatsApp Payments, uma solução de pagamentos para todos os canais (WhatsApp, Instagram, RCS e Telegram), integrada à Vindi, com todas as opções de pagamento, white label e monetização por take rate e taxa de serviço.',
+          '**Novos canais:** lançamento de RCS e Telegram, com disparo e atendimento conversacional.',
           '**Plataforma de IA** com assistente conversacional que cria, otimiza e testa multiagentes com integrações HTTPS, MCP Client e Server, multi-LLM e roteamento de modelos por complexidade, follow-up, governança de IA com métricas de qualidade, observabilidade e LGPD.',
           '**Análise de conversas com IA:** desenvolvi a funcionalidade que usa IA para analisar as conversas de atendimento.',
           '**Dados:** CDP (Customer Data Platform) interno, com motor de score e segmentação de clientes.',
@@ -217,7 +218,8 @@ const en: HomeContent = {
         wins: [
           '**AI agents:** I lead WOZ, Octadesk’s generative AI agent engine. I designed WOZ 4, with a single-prompt architecture, native tool calling (function calling), RAG with embeddings and a vector database, context engineering, guardrails and session memory: **+30 p.p.** in resolution rate and **−35%** in the product’s monthly cost.',
           '**Meta and incentives:** I own the Meta front as an official WhatsApp Business Platform BSP and the projects under Meta’s incentive programs, such as Meta Business Agent, the conversation orchestration API and WhatsApp Payments.',
-          '**New channels:** launched RCS and Telegram for outbound and conversational messaging, with payments built into WhatsApp, Instagram, RCS and Telegram.',
+          '**Octa Pay:** I developed the evolution of WhatsApp Payments, a channel-agnostic payment solution (WhatsApp, Instagram, RCS and Telegram) integrated with Vindi, with all payment options, white label and monetization through take rate and service fees.',
+          '**New channels:** launched RCS and Telegram for outbound and conversational messaging.',
           '**AI platform** with a conversational assistant that builds, optimizes and tests multi-agents with HTTPS integrations, MCP Client and Server, multi-LLM and model routing by complexity, follow-up, AI governance with quality metrics, observability and LGPD compliance.',
           '**AI conversation analytics:** I developed the feature that uses AI to analyze customer service conversations.',
           '**Data:** internal CDP (Customer Data Platform) with a scoring and customer segmentation engine.',
@@ -355,7 +357,8 @@ const es: HomeContent = {
         wins: [
           '**Agentes de IA:** lidero WOZ, el motor de agentes de IA generativa de Octadesk. Diseñé WOZ 4, con arquitectura de prompt único, tool calling nativo (function calling), RAG con embeddings y base de datos vectorial, ingeniería de contexto, guardrails y memoria de sesión: **+30 p.p.** en la tasa de resolución y **−35%** en el costo mensual del producto.',
           '**Meta e incentivos:** soy responsable del frente Meta como BSP oficial de WhatsApp Business Platform y de los proyectos de los programas de incentivos de Meta, como Meta Business Agent, la API de orquestación de conversaciones y WhatsApp Payments.',
-          '**Nuevos canales:** lanzamiento de RCS y Telegram, con envíos masivos y atención conversacional, y pagos integrados en WhatsApp, Instagram, RCS y Telegram.',
+          '**Octa Pay:** desarrollé la evolución de WhatsApp Payments, una solución de pagos para todos los canales (WhatsApp, Instagram, RCS y Telegram), integrada con Vindi, con todas las opciones de pago, white label y monetización por take rate y tarifa de servicio.',
+          '**Nuevos canales:** lanzamiento de RCS y Telegram, con envíos masivos y atención conversacional.',
           '**Plataforma de IA** con asistente conversacional que crea, optimiza y prueba multiagentes con integraciones HTTPS, MCP Client y Server, multi-LLM y enrutamiento de modelos por complejidad, follow-up, gobernanza de IA con métricas de calidad, observabilidad y LGPD.',
           '**Análisis de conversaciones con IA:** desarrollé la funcionalidad que usa IA para analizar las conversaciones de atención.',
           '**Datos:** CDP (Customer Data Platform) interno, con motor de score y segmentación de clientes.',
