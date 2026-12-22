@@ -5,7 +5,7 @@ const es: Content = {
   meta: {
     title: 'Luiz Filipe Noman | AI Product Lead y Group Product Manager | Agentes de IA, SaaS y Datos',
     description:
-      'AI Product Lead con 14+ años en SaaS conversacional, fintech y e-commerce. Lidera agentes de IA, la alianza con Meta y los nuevos canales en Octadesk (LWSA). Trayectoria, resultados y CV.',
+      'AI Product Lead con 15+ años en SaaS conversacional, fintech y e-commerce. Lidera agentes de IA, la alianza con Meta y los nuevos canales en Octadesk (LWSA). Trayectoria, resultados y CV.',
   },
   nav: {
     experience: 'Experiencia',
@@ -34,7 +34,7 @@ const es: Content = {
     cases: 'Ver AI Cases',
     blog: 'Leer el blog',
     stats: [
-      { value: '14+', label: 'años de experiencia' },
+      { value: '15+', label: 'años de experiencia' },
       { value: '5M+', label: 'usuarios impactados' },
       { value: '40+', label: 'proyectos liderados' },
     ],
