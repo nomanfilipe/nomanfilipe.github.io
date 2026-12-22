@@ -57,11 +57,11 @@ const pt: Extra = {
       },
       {
         q: 'Que experiência ele tem com agentes de IA e LLMs?',
-        a: 'Lidera o WOZ, motor de agentes de IA generativa da Octadesk, e concebeu o WOZ 4: arquitetura de prompt único com tool calling nativo (function calling), RAG com embeddings e banco vetorial, guardrails e memória de sessão. Também trabalha com multiagentes, MCP, multi-LLM, engenharia de prompt e de contexto, observabilidade e governança de IA com LGPD.',
+        a: 'Lidera o WOZ, motor de agentes de IA generativa da Octadesk, e concebeu o WOZ 4: arquitetura de prompt único com tool calling nativo (function calling), RAG com embeddings e banco vetorial, guardrails e memória de sessão. Também trabalha com reranking, busca híbrida, fine-tuning, multiagentes, MCP, multi-LLM, engenharia de prompt e de contexto, observabilidade e governança de IA com LGPD.',
       },
       {
         q: 'Como ele mede a qualidade de um produto de IA?',
-        a: 'Com métricas de qualidade de resposta, taxa de resolução e custo mensal, apoiadas em testes dos agentes (evals) e observabilidade do pipeline. O roteamento de modelos por complexidade equilibra qualidade e custo de inferência.',
+        a: 'Com métricas de qualidade de resposta, taxa de resolução e custo mensal, apoiadas em testes dos agentes (evals), testes A/B de prompts e modelos, revisão humana (human-in-the-loop) e observabilidade do pipeline. O roteamento de modelos por complexidade equilibra qualidade e custo de inferência.',
       },
       {
         q: 'Em quais setores ele já atuou?',
@@ -130,11 +130,11 @@ const en: Extra = {
       },
       {
         q: 'What experience does he have with AI agents and LLMs?',
-        a: 'He leads WOZ, Octadesk’s generative AI agent engine, and designed WOZ 4: a single-prompt architecture with native tool calling (function calling), RAG with embeddings and a vector database, guardrails and session memory. He also works with multi-agent systems, MCP, multi-LLM, prompt and context engineering, observability and AI governance under LGPD, Brazil’s data protection law.',
+        a: 'He leads WOZ, Octadesk’s generative AI agent engine, and designed WOZ 4: a single-prompt architecture with native tool calling (function calling), RAG with embeddings and a vector database, guardrails and session memory. He also works with reranking, hybrid search, fine-tuning, multi-agent systems, MCP, multi-LLM, prompt and context engineering, observability and AI governance under LGPD, Brazil’s data protection law.',
       },
       {
         q: 'How does he measure the quality of an AI product?',
-        a: 'With answer-quality metrics, resolution rate and monthly cost, supported by agent testing (evals) and pipeline observability. Model routing by complexity balances quality and inference cost.',
+        a: 'With answer-quality metrics, resolution rate and monthly cost, supported by agent testing (evals), A/B testing of prompts and models, human-in-the-loop review and pipeline observability. Model routing by complexity balances quality and inference cost.',
       },
       {
         q: 'Which industries has he worked in?',
@@ -203,11 +203,11 @@ const es: Extra = {
       },
       {
         q: '¿Qué experiencia tiene con agentes de IA y LLMs?',
-        a: 'Lidera WOZ, el motor de agentes de IA generativa de Octadesk, y diseñó WOZ 4: arquitectura de prompt único con tool calling nativo (function calling), RAG con embeddings y base de datos vectorial, guardrails y memoria de sesión. También trabaja con multiagentes, MCP, multi-LLM, ingeniería de prompts y de contexto, observabilidad y gobernanza de IA con LGPD, la ley brasileña de protección de datos.',
+        a: 'Lidera WOZ, el motor de agentes de IA generativa de Octadesk, y diseñó WOZ 4: arquitectura de prompt único con tool calling nativo (function calling), RAG con embeddings y base de datos vectorial, guardrails y memoria de sesión. También trabaja con reranking, búsqueda híbrida, fine-tuning, multiagentes, MCP, multi-LLM, ingeniería de prompts y de contexto, observabilidad y gobernanza de IA con LGPD, la ley brasileña de protección de datos.',
       },
       {
         q: '¿Cómo mide la calidad de un producto de IA?',
-        a: 'Con métricas de calidad de respuesta, tasa de resolución y costo mensual, apoyadas en pruebas de los agentes (evals) y observabilidad del pipeline. El enrutamiento de modelos por complejidad equilibra calidad y costo de inferencia.',
+        a: 'Con métricas de calidad de respuesta, tasa de resolución y costo mensual, apoyadas en pruebas de los agentes (evals), pruebas A/B de prompts y modelos, revisión humana (human-in-the-loop) y observabilidad del pipeline. El enrutamiento de modelos por complejidad equilibra calidad y costo de inferencia.',
       },
       {
         q: '¿En qué sectores ha trabajado?',
