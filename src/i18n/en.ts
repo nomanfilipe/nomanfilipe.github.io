@@ -377,6 +377,7 @@ const en: Content = {
           'Agent orchestration',
           'Agentic workflows',
           'Workflow automation',
+          'No-code and low-code platforms',
           'Conversational AI',
           'AI conversation analytics',
           'Sentiment analysis',
