@@ -88,16 +88,16 @@ const en: Content = {
         location: 'Barueri – SP',
         period: 'Mar/2024 – Oct/2025',
         paragraphs: [
-          'Brazil’s largest machinery and tools e-commerce, with an omnichannel operation: website, app, physical stores, POS and telesales.',
+          'Brazil’s largest machinery and tools e-commerce, with an omnichannel operation: website, app, physical stores, POS and telesales. Took over the position after five months as Product Manager.',
         ],
         groups: [
           {
             title: 'Key achievements',
             items: [
-              'Launched conversational AI with NLP and generative AI in the shopping journey: +5 p.p. conversion from product page to cart.',
+              'Launched a conversational AI assistant with NLP and generative AI: +5 p.p. conversion from product page to cart.',
               'Led the refactoring of the e-commerce payment flow: +5 p.p. in credit card payments and R$ 1.2 million less in chargebacks (2024 to 2025).',
               'Implemented abandoned cart recovery via WhatsApp (CRM): 5 p.p. conversion and +400% revenue.',
-              'Built an in-house AI product data sheet for product classification, data extraction and catalog standardization: R$ 900k saved per year on a third-party solution and 28% less time to register products.',
+              'Built an AI product data sheet that classifies products and extracts and standardizes catalog data: R$ 900k saved per year on a third-party solution and 28% less time to register products.',
               'Developed an in-house credit engine that grew B2B sales by 30%.',
               'Launched product reviews with photos, videos and AI-generated summaries: +316% reviews per month.',
               'Led the Martech project that unified the company’s cross-channel data: 10% reduction in marketing costs.',
@@ -108,8 +108,8 @@ const en: Content = {
             title: 'Responsibilities',
             items: [
               'Defined product strategy and roadmap for the digital channels, from conception to launch and continuous optimization, aligned with business goals.',
-              'Led a 14-person team (Product Managers, Product Owners and UX/UI Designers), covering people management and strategic alignment.',
-              'Broke strategic goals (OKRs) down into initiatives, KPIs and a backlog prioritized by impact on conversion, sales and customer experience.',
+              'Led a 14-person team (Product Managers, Product Owners and UX/UI Designers), covering people management and roadmap execution.',
+              'Translated retail customer needs into the roadmap and broke strategic goals (OKRs) down into initiatives and KPIs, prioritized by impact on conversion, sales and customer experience.',
               'Ran product discovery with market data, consumer behavior and performance metrics to identify innovation opportunities.',
               'Handled stakeholder management across technology, marketing, operations and sales throughout the development lifecycle.',
             ],
@@ -126,7 +126,7 @@ const en: Content = {
           {
             title: 'Key achievements',
             items: [
-              'Implemented the fraud prevention strategy: 52% reduction in chargebacks approved by manual review.',
+              'Implemented the fraud prevention and mitigation strategy: 52% reduction in chargebacks approved by manual review.',
               'Coordinated cross-functional teams to reduce losses and raise receivables reconciliation from 50% to 84%.',
               'Reduced chargebacks by 0.1 p.p. per year.',
             ],
@@ -143,10 +143,13 @@ const en: Content = {
         tags: ['Product Management', 'Payments', 'Fraud Prevention', 'ERP'],
       },
       {
-        role: 'Director of Products',
+        role: 'CPO (Director of Products)',
         company: 'Mais TODOS (Cartão de TODOS Group)',
         location: 'Ribeirão Preto – SP',
         period: 'Nov/2020 – May/2023',
+        paragraphs: [
+          'Technology startup of the Cartão de TODOS Group. Became CPO (Chief Product Officer) in less than two years with the group, after serving as Product Manager and Group Product Manager, and owned the entire digital product line.',
+        ],
         groups: [
           {
             title: 'Key achievements',
@@ -163,9 +166,9 @@ const en: Content = {
           {
             title: 'Responsibilities',
             items: [
-              'Led a 25-person product organization (Product Managers, Product Owners, QA, UX, UI, UX Writing and UX Research), with talent development and a high-performance culture.',
+              'Built and led the product organization, with 25 people (Product Managers, Product Owners, QA, UX, UI, UX Writing and UX Research), with talent development and a high-performance culture.',
               'Defined vision, strategy and roadmap for the digital product portfolio: B2C app, digital banks, gateway, payments engine and B2B portals.',
-              'Ran strategic meetings with the C-level in technology, marketing, operations and sales.',
+              'Ran C-level strategic meetings with technology, marketing, operations and sales.',
               'Managed the full product lifecycle, with market and consumer behavior analysis to identify trends and differentiation opportunities.',
             ],
           },
@@ -181,8 +184,8 @@ const en: Content = {
           {
             title: 'Key achievements and responsibilities',
             items: [
-              'Created and launched the startup’s first products (0 to 1), from ideation to market: from zero to 7-digit revenue in 2 years.',
-              'Hired and led the product team, focused on the customer journey and the omnichannel experience.',
+              'Took the startup from 0 to 1: created and launched the first products, from ideation to market, the foundation for growth from zero to 7-digit revenue in 2 years.',
+              'Hired and led the product team and set up the discovery and delivery pipeline, focused on the customer journey and the omnichannel experience.',
               'Defined personalization, loyalty and customer satisfaction strategies (Customer Experience).',
               'Implemented engagement and satisfaction metrics (F4P, CSAT and NPS) to guide continuous product improvement.',
               'Fostered a customer-centric culture and data-driven decisions, with qualitative and quantitative insights.',
@@ -193,7 +196,7 @@ const en: Content = {
       },
       {
         role: 'Product Manager',
-        company: 'Cartão de Todos',
+        company: 'Cartão de TODOS',
         location: 'Ribeirão Preto – SP',
         period: 'Feb/2019 – Sep/2019',
         groups: [
