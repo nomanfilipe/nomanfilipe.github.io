@@ -76,7 +76,7 @@ const pt: Extra = {
       },
       {
         q: 'Quais resultados ele já entregou?',
-        a: '+30 p.p. na resolução de conversas e redução de 30% no custo mensal com o WOZ 4 (Octadesk); um SuperApp criado do zero que passou de 5 milhões de usuários (Cartão de TODOS); +316% em avaliações de produtos por mês e R$ 900 mil por ano economizados com IA (Loja do Mecânico).',
+        a: '+30 p.p. na resolução de conversas e redução de 35% no custo mensal com o WOZ 4 (Octadesk); um SuperApp criado do zero que passou de 5 milhões de usuários (Cartão de TODOS); +316% em avaliações de produtos por mês e R$ 900 mil por ano economizados com IA (Loja do Mecânico).',
       },
       {
         q: 'Onde ele trabalha hoje?',
@@ -164,7 +164,7 @@ const en: Extra = {
       },
       {
         q: 'What results has he delivered?',
-        a: '+30 p.p. in conversation resolution and a 30% cut in monthly cost with WOZ 4 (Octadesk); a SuperApp built from scratch that passed 5 million users (Cartão de TODOS); +316% product reviews per month and R$ 900k saved per year with AI (Loja do Mecânico).',
+        a: '+30 p.p. in conversation resolution and a 35% cut in monthly cost with WOZ 4 (Octadesk); a SuperApp built from scratch that passed 5 million users (Cartão de TODOS); +316% product reviews per month and R$ 900k saved per year with AI (Loja do Mecânico).',
       },
       {
         q: 'Where does he work now?',
@@ -252,7 +252,7 @@ const es: Extra = {
       },
       {
         q: '¿Qué resultados ha entregado?',
-        a: '+30 p.p. en la resolución de conversaciones y reducción del 30% en el costo mensual con WOZ 4 (Octadesk); un SuperApp creado desde cero que superó los 5 millones de usuarios (Cartão de TODOS); +316% en evaluaciones de productos por mes y R$ 900 mil ahorrados por año con IA (Loja do Mecânico).',
+        a: '+30 p.p. en la resolución de conversaciones y reducción del 35% en el costo mensual con WOZ 4 (Octadesk); un SuperApp creado desde cero que superó los 5 millones de usuarios (Cartão de TODOS); +316% en evaluaciones de productos por mes y R$ 900 mil ahorrados por año con IA (Loja do Mecânico).',
       },
       {
         q: '¿Dónde trabaja hoy?',
