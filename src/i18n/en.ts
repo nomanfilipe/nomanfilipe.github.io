@@ -218,10 +218,14 @@ const en: Content = {
         company: 'Genialsoft',
         location: 'Belo Horizonte – MG',
         period: 'Apr/2014 – Dec/2018',
+        paragraphs: [
+          'Progressed from Requirements Analyst to Systems Analyst and then to Project Manager.',
+        ],
         groups: [
           {
             title: 'Key achievements and responsibilities',
             items: [
+              'Gathered requirements with clients and performed the systems analysis that guided module development.',
               'Managed technology projects end to end, meeting deadline, budget and quality targets.',
               'Served the industrial, food, gas, security and healthcare segments, with clients such as PifPaf, Promed and Gasox.',
               'Defined scope, schedule and risk management, with mitigation plans.',
