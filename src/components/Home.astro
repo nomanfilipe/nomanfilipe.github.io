@@ -108,7 +108,7 @@ const icon = {
                     <li style={`--i:${i}`}>
                       <span class="climb-role">{s.climb.role}</span>
                       <span class="climb-scope">{s.climb.scope}</span>
-                      <span class="climb-when">{s.climb.when}</span>
+                      {s.climb.when && <span class="climb-when">{s.climb.when}</span>}
                       {i > 0 && <span class="climb-up" set:html={icon.arrow} />}
                     </li>
                   ))}
@@ -120,7 +120,7 @@ const icon = {
                     <li>
                       <div class="step-head">
                         <h4>{s.role}</h4>
-                        <span class="step-when">{s.period}</span>
+                        {s.period && <span class="step-when">{s.period}</span>}
                       </div>
                       <p>{s.text}</p>
                       {s.wins.length > 0 && (

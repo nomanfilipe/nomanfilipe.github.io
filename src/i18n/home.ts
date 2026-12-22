@@ -14,12 +14,13 @@ export type Passage = {
   wins?: string[];
   /** Evolução de cargos dentro da empresa, do primeiro ao último. */
   steps?: {
-    period: string;
+    /** Vazio quando a data exata do cargo não foi informada. */
+    period?: string;
     role: string;
     text: string;
     wins: string[];
     /** Texto curto do degrau na escada de cargos. */
-    climb: { role: string; when: string; scope: string };
+    climb: { role: string; when?: string; scope: string };
   }[];
 };
 
@@ -175,7 +176,27 @@ const pt: HomeContent = {
         period: '2014 – 2018',
         place: 'Belo Horizonte – MG',
         role: 'Gerente de Projetos de Tecnologia',
-        text: 'Gerenciei projetos de software de ponta a ponta (escopo, cronograma, orçamento, riscos e qualidade) para os segmentos industrial, alimentos, gás, segurança e saúde, com clientes como PifPaf, Promed e Gasox. Entreguei módulos sob medida, otimização de fluxos e homologação com o cliente.',
+        text: 'Entrei como Analista de Requisitos, passei a Analista de Sistemas e cheguei a Gerente de Projetos, sempre em software para os segmentos industrial, alimentos, gás, segurança e saúde, com clientes como PifPaf, Promed e Gasox.',
+        steps: [
+          {
+            role: 'Analista de Requisitos',
+            climb: { role: 'Analista de Requisitos', scope: 'Escopo com o cliente' },
+            text: 'Levantei as necessidades dos clientes e transformei em requisitos e escopo para o time de desenvolvimento.',
+            wins: [],
+          },
+          {
+            role: 'Analista de Sistemas',
+            climb: { role: 'Analista de Sistemas', scope: 'Fluxos e módulos' },
+            text: 'Analisei e otimizei fluxos, desenhei os módulos sob medida de cada cliente e acompanhei testes e homologação.',
+            wins: [],
+          },
+          {
+            role: 'Gerente de Projetos',
+            climb: { role: 'Gerente de Projetos', scope: 'Projetos de ponta a ponta' },
+            text: 'Respondi por escopo, cronograma, orçamento, riscos e qualidade dos projetos, com a gestão de stakeholders e do relacionamento com os clientes.',
+            wins: [],
+          },
+        ],
       },
     ],
   },
@@ -360,7 +381,27 @@ const en: HomeContent = {
         period: '2014 – 2018',
         place: 'Belo Horizonte, Brazil',
         role: 'Technology Project Manager',
-        text: 'I managed software projects end to end (scope, schedule, budget, risk and quality) for the industrial, food, gas, security and healthcare segments, with clients such as PifPaf, Promed and Gasox. I delivered custom modules, workflow optimization and acceptance testing with clients.',
+        text: 'I joined as a Requirements Analyst, became a Systems Analyst and then a Project Manager, always in software for the industrial, food, gas, security and healthcare segments, with clients such as PifPaf, Promed and Gasox.',
+        steps: [
+          {
+            role: 'Requirements Analyst',
+            climb: { role: 'Require\u00adments Analyst', scope: 'Scope with the client' },
+            text: 'I gathered client needs and turned them into requirements and scope for the development team.',
+            wins: [],
+          },
+          {
+            role: 'Systems Analyst',
+            climb: { role: 'Systems Analyst', scope: 'Workflows and modules' },
+            text: 'I analyzed and optimized workflows, designed custom modules for each client and followed testing and acceptance.',
+            wins: [],
+          },
+          {
+            role: 'Project Manager',
+            climb: { role: 'Project Manager', scope: 'End-to-end projects' },
+            text: 'I owned project scope, schedule, budget, risk and quality, along with stakeholder management and client relationships.',
+            wins: [],
+          },
+        ],
       },
     ],
   },
@@ -545,7 +586,27 @@ const es: HomeContent = {
         period: '2014 – 2018',
         place: 'Belo Horizonte, Brasil',
         role: 'Gerente de Proyectos de Tecnología',
-        text: 'Gestioné proyectos de software de punta a punta (alcance, cronograma, presupuesto, riesgos y calidad) para los segmentos industrial, alimentos, gas, seguridad y salud, con clientes como PifPaf, Promed y Gasox. Entregué módulos a medida, optimización de flujos y homologación con el cliente.',
+        text: 'Entré como Analista de Requisitos, pasé a Analista de Sistemas y llegué a Gerente de Proyectos, siempre en software para los segmentos industrial, alimentos, gas, seguridad y salud, con clientes como PifPaf, Promed y Gasox.',
+        steps: [
+          {
+            role: 'Analista de Requisitos',
+            climb: { role: 'Analista de Requisitos', scope: 'Alcance con el cliente' },
+            text: 'Relevé las necesidades de los clientes y las transformé en requisitos y alcance para el equipo de desarrollo.',
+            wins: [],
+          },
+          {
+            role: 'Analista de Sistemas',
+            climb: { role: 'Analista de Sistemas', scope: 'Flujos y módulos' },
+            text: 'Analicé y optimicé flujos, diseñé los módulos a medida de cada cliente y acompañé pruebas y homologación.',
+            wins: [],
+          },
+          {
+            role: 'Gerente de Proyectos',
+            climb: { role: 'Gerente de Proyectos', scope: 'Proyectos de punta a punta' },
+            text: 'Respondí por alcance, cronograma, presupuesto, riesgos y calidad de los proyectos, con la gestión de stakeholders y de la relación con los clientes.',
+            wins: [],
+          },
+        ],
       },
     ],
   },
