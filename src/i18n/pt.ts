@@ -537,7 +537,7 @@ const pt: Content = {
   },
   contact: {
     title: 'Vamos conversar?',
-    text: 'Estou aberto a novas oportunidades e conversas sobre produtos e projetos digitais.',
+    text: 'Gosto de trocar ideias sobre produto, agentes de IA e projetos digitais. Me chame por onde preferir.',
     email: 'E-mail',
     whatsapp: 'WhatsApp',
     linkedin: 'LinkedIn',

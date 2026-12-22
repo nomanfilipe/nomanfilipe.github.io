@@ -537,7 +537,7 @@ const es: Content = {
   },
   contact: {
     title: '¿Conversamos?',
-    text: 'Estoy abierto a nuevas oportunidades y conversaciones sobre productos y proyectos digitales.',
+    text: 'Me gusta intercambiar ideas sobre producto, agentes de IA y proyectos digitales. Escríbeme por donde prefieras.',
     email: 'Email',
     whatsapp: 'WhatsApp',
     linkedin: 'LinkedIn',
