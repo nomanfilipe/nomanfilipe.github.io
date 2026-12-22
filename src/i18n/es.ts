@@ -88,7 +88,7 @@ const es: Content = {
         ],
       },
       {
-        role: 'Head de Producto (Group Product Manager)',
+        role: 'Head de Producto',
         company: 'Loja do Mecânico',
         location: 'Barueri – SP',
         period: 'Mar/2024 – Oct/2025',
@@ -144,7 +144,7 @@ const es: Content = {
         ],
       },
       {
-        role: 'Head de Producto (Group Product Manager)',
+        role: 'Head de Producto',
         company: 'Mais TODOS (Grupo Cartão de TODOS)',
         location: 'Ribeirão Preto – SP',
         period: 'Sep/2019 – Nov/2020',

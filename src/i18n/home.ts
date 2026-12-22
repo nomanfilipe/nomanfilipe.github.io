@@ -119,7 +119,7 @@ const pt: HomeContent = {
         tone: 'orange',
         period: '2023 – 2025',
         place: 'Barueri – SP',
-        role: 'Head de Produto (Group Product Manager)',
+        role: 'Head de Produto',
         text: 'Entrei como Product Manager de produtos financeiros e, em cinco meses, cheguei a Head de Produto do maior e-commerce de máquinas e ferramentas do Brasil.',
         steps: [
           {
@@ -133,7 +133,7 @@ const pt: HomeContent = {
           },
           {
             period: 'Mar/2024 – Out/2025',
-            role: 'Head de Produto (Group Product Manager)',
+            role: 'Head de Produto',
             climb: { role: 'Head de Produto', when: '2024 – 2025', scope: 'Canais digitais, 14 pessoas' },
             text: 'Respondi pela estratégia de produto dos canais digitais e omnichannel (e-commerce, app, lojas físicas, PDV e televendas). Liderei 14 pessoas entre PMs, POs e UX/UI Designers, com roadmap guiado por OKRs e gestão de CAPEX e OPEX.',
             wins: [
@@ -166,7 +166,7 @@ const pt: HomeContent = {
           },
           {
             period: 'Set/2019 – Nov/2020',
-            role: 'Head de Produto (Group Product Manager)',
+            role: 'Head de Produto',
             climb: { role: 'Head de Produto', when: '2019 – 2020', scope: '0 a 1 da startup' },
             text: 'Assumi o 0 a 1 da startup. Contratei o time de produto, estruturei discovery e delivery e implantei métricas como CSAT e NPS.',
             wins: [
@@ -344,7 +344,7 @@ const en: HomeContent = {
         tone: 'orange',
         period: '2023 – 2025',
         place: 'Barueri, Brazil',
-        role: 'Head of Product (Group Product Manager)',
+        role: 'Head of Product',
         text: 'I joined as Product Manager for financial products and, within five months, became Head of Product at Brazil’s largest machinery and tools e-commerce.',
         steps: [
           {
@@ -358,7 +358,7 @@ const en: HomeContent = {
           },
           {
             period: 'Mar 2024 – Oct 2025',
-            role: 'Head of Product (Group Product Manager)',
+            role: 'Head of Product',
             climb: { role: 'Head of Product', when: '2024 – 2025', scope: 'Digital channels, 14 people' },
             text: 'I owned product strategy for the digital and omnichannel channels (e-commerce, app, stores, POS and telesales). I led 14 people across PMs, POs and UX/UI designers, with an OKR-driven roadmap and CAPEX and OPEX management.',
             wins: [
@@ -391,7 +391,7 @@ const en: HomeContent = {
           },
           {
             period: 'Sep 2019 – Nov 2020',
-            role: 'Head of Product (Group Product Manager)',
+            role: 'Head of Product',
             climb: { role: 'Head of Product', when: '2019 – 2020', scope: 'Startup from 0 to 1' },
             text: 'I took on the startup’s 0 to 1. I hired the product team, set up discovery and delivery and implemented metrics such as CSAT and NPS.',
             wins: [
@@ -569,7 +569,7 @@ const es: HomeContent = {
         tone: 'orange',
         period: '2023 – 2025',
         place: 'Barueri, Brasil',
-        role: 'Head de Producto (Group Product Manager)',
+        role: 'Head de Producto',
         text: 'Entré como Product Manager de productos financieros y, en cinco meses, llegué a Head de Producto del mayor e-commerce de máquinas y herramientas de Brasil.',
         steps: [
           {
@@ -583,7 +583,7 @@ const es: HomeContent = {
           },
           {
             period: 'Mar/2024 – Oct/2025',
-            role: 'Head de Producto (Group Product Manager)',
+            role: 'Head de Producto',
             climb: { role: 'Head de Producto', when: '2024 – 2025', scope: 'Canales digitales, 14 personas' },
             text: 'Respondí por la estrategia de producto de los canales digitales y omnicanal (e-commerce, app, tiendas, PDV y televentas). Lideré a 14 personas entre PMs, POs y UX/UI Designers, con roadmap guiado por OKRs y gestión de CAPEX y OPEX.',
             wins: [
@@ -616,7 +616,7 @@ const es: HomeContent = {
           },
           {
             period: 'Sep/2019 – Nov/2020',
-            role: 'Head de Producto (Group Product Manager)',
+            role: 'Head de Producto',
             climb: { role: 'Head de Producto', when: '2019 – 2020', scope: '0 a 1 de la startup' },
             text: 'Asumí el 0 a 1 de la startup. Contraté al equipo de producto, estructuré discovery y delivery e implanté métricas como CSAT y NPS.',
             wins: [
