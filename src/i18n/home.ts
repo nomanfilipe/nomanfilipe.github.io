@@ -96,7 +96,7 @@ const pt: HomeContent = {
             wins: [
               '**WOZ 4:** concebi a nova geração do motor, com arquitetura de prompt único, tool calling nativo (function calling), RAG com embeddings e banco vetorial, engenharia de contexto, guardrails e memória de sessão: **+30 p.p.** na taxa de resolução e **−35%** no custo mensal do produto.',
               '**Tarefas automatizadas:** evoluí a funcionalidade em que o agente coleta dados na conversa e consulta sistemas externos via API.',
-              '**CDP:** liderei a construção da Customer Data Platform interna, com motor de score e segmentação de clientes.',
+              '**CDP:** desenvolvi a Customer Data Platform interna, com motor de score e segmentação de clientes.',
             ],
           },
           {
@@ -105,10 +105,10 @@ const pt: HomeContent = {
             climb: { role: 'AI Domain Product Lead', when: 'Set 2026 – hoje', scope: 'Todo o domínio Cross, agora com Meta e Canais' },
             text: 'A partir de setembro, meu escopo cresceu: além de IA, integrações e automações, passei a liderar os pods **Meta** e **Canais**, o que completa o domínio Cross. Respondo por visão, estratégia de produto, roadmap e go-to-market.',
             wins: [
-              '**Plataforma de IA** com assistente conversacional que cria, otimiza e testa multiagentes com integrações HTTPS, MCP Client e Server, multi-LLM e roteamento de modelos por complexidade, follow-up, governança de IA com métricas de qualidade, observabilidade e LGPD.',
+              '**Plataforma de IA:** liderei a criação do assistente conversacional que cria, otimiza e testa multiagentes com integrações HTTPS, MCP Client e Server, multi-LLM e roteamento de modelos por complexidade, follow-up, governança de IA com métricas de qualidade, observabilidade e LGPD.',
               '**Análise de conversas com IA:** desenvolvi a funcionalidade que minera todas as conversas, agrupa por tema (clusterização), classifica em categorias e subcategorias e destaca as que precisam de atenção. No encerramento ou no transbordo, a IA gera um resumo com motivo do contato, sentimento do cliente e próximos passos. Esse resumo vira memória: na interação seguinte, o agente já conhece o último contato e continua de onde parou.',
               '**Projetos com a Meta:** entreguei a Conversation Orchestration API (orquestração de conversas) e o WhatsApp Payments (pagamento dentro da conversa), que renderam **US$ 100 mil** em incentivo da Meta. Também lidero o projeto do Meta Business Agent.',
-              '**Novos canais:** lancei RCS e Telegram na plataforma omnichannel, com disparo e atendimento conversacional.',
+              '**Novos canais:** liderei o lançamento do RCS e do Telegram na plataforma omnichannel, com disparo e atendimento conversacional.',
             ],
           },
         ],
@@ -128,7 +128,7 @@ const pt: HomeContent = {
             climb: { role: 'Product Manager', when: '2023 – 2024', scope: 'Produtos financeiros' },
             text: 'Assumi os produtos financeiros. Consolidei a área, unindo pagamentos, processos e equipes, e cuidei do backlog e do roadmap do ERP B2B.',
             wins: [
-              '**Antifraude e conciliação:** reduzi em **52%** o chargeback aprovado pela mesa manual e elevei a conciliação de recebíveis de **50% para 84%**.',
+              '**Antifraude e conciliação:** liderei a frente que reduziu em **52%** o chargeback aprovado pela mesa manual e elevou a conciliação de recebíveis de **50% para 84%**.',
             ],
           },
           {
@@ -137,13 +137,13 @@ const pt: HomeContent = {
             climb: { role: 'Head de Produto', when: '2024 – 2025', scope: 'Canais digitais, 14 pessoas' },
             text: 'Respondi pela estratégia de produto dos canais digitais e omnichannel (e-commerce, app, lojas físicas, PDV e televendas). Liderei 14 pessoas entre PMs, POs e UX/UI Designers, com roadmap guiado por OKRs e gestão de CAPEX e OPEX.',
             wins: [
-              '**IA conversacional:** lancei assistente com PLN (NLP) e IA generativa na página de produto: **+5 p.p.** de conversão para o carrinho.',
-              '**Catálogo com IA:** criei a ficha técnica que classifica produtos, extrai e padroniza dados: **R$ 900 mil por ano** de economia com solução terceira e **28%** menos tempo de cadastro.',
-              '**Pagamentos:** refatorei o fluxo de pagamentos do e-commerce: **+5 p.p.** em cartão de crédito e **R$ 1,2 milhão** a menos em chargeback.',
-              '**Crédito B2B:** desenvolvi motor de crédito próprio que aumentou as vendas B2B em **30%**.',
-              '**CRM no WhatsApp:** implementei a recuperação de carrinhos abandonados, com **+400%** de receita.',
-              '**Martech:** unifiquei os dados cross-channel da companhia, com **−10%** nos custos de marketing.',
-              '**Avaliações com IA:** lancei reviews com fotos, vídeos e resumos gerados por IA: **+316%** de avaliações por mês.',
+              '**IA conversacional:** liderei o lançamento de assistente com PLN (NLP) e IA generativa na página de produto: **+5 p.p.** de conversão para o carrinho.',
+              '**Catálogo com IA:** liderei a criação da ficha técnica que classifica produtos, extrai e padroniza dados: **R$ 900 mil por ano** de economia com solução terceira e **28%** menos tempo de cadastro.',
+              '**Pagamentos:** liderei a refatoração do fluxo de pagamentos do e-commerce: **+5 p.p.** em cartão de crédito e **R$ 1,2 milhão** a menos em chargeback.',
+              '**Crédito B2B:** liderei o desenvolvimento do motor de crédito próprio, que aumentou as vendas B2B em **30%**.',
+              '**CRM no WhatsApp:** liderei a implantação da recuperação de carrinhos abandonados, com **+400%** de receita.',
+              '**Martech:** liderei a unificação dos dados cross-channel da companhia, com **−10%** nos custos de marketing.',
+              '**Avaliações com IA:** liderei o lançamento de reviews com fotos, vídeos e resumos gerados por IA: **+316%** de avaliações por mês.',
             ],
           },
         ],
@@ -170,7 +170,7 @@ const pt: HomeContent = {
             climb: { role: 'Head de Produto', when: '2019 – 2020', scope: '0 a 1 da startup' },
             text: 'Assumi o 0 a 1 da startup. Contratei o time de produto, estruturei discovery e delivery e implantei métricas como CSAT e NPS.',
             wins: [
-              '**Crescimento:** lancei os primeiros produtos, base para a startup ir de **zero a 7 dígitos de faturamento em 2 anos**.',
+              '**Crescimento:** liderei o lançamento dos primeiros produtos, base para a startup ir de **zero a 7 dígitos de faturamento em 2 anos**.',
             ],
           },
           {
@@ -179,9 +179,9 @@ const pt: HomeContent = {
             climb: { role: 'CPO', when: '2020 – 2023', scope: 'Todo o portfólio, 25 pessoas' },
             text: 'Respondi por toda a linha de produtos digitais do grupo e levei a área a 25 pessoas (PMs, POs, QA, UX, UI, UX Writing e UX Research).',
             wins: [
-              '**SuperApp:** criei a wallet B2C Cartão de TODOS, do **zero a 5 milhões de usuários**, integrada ao ERP de saúde, com **500 mil+** consultas agendadas por mês e resultados de exames no app.',
-              '**Pagamentos:** desenvolvi todo o ecossistema: gateway com certificação PCI-DSS, motor de recorrência que transaciona **10 dígitos por ano** e cashback closed loop com private label, POS e parceiros como Raia Drogasil, Ultragaz e TIM.',
-              '**Crédito e banking:** desenvolvi motor de crédito B2C para procedimentos médicos e odontológicos (**~R$ 10 milhões por ano**) e contas digitais PF e PJ via BaaS (Banking as a Service).',
+              '**SuperApp:** liderei a criação da wallet B2C Cartão de TODOS, do **zero a 5 milhões de usuários**, integrada ao ERP de saúde, com **500 mil+** consultas agendadas por mês e resultados de exames no app.',
+              '**Pagamentos:** liderei o desenvolvimento de todo o ecossistema: gateway com certificação PCI-DSS, motor de recorrência que transaciona **10 dígitos por ano** e cashback closed loop com private label, POS e parceiros como Raia Drogasil, Ultragaz e TIM.',
+              '**Crédito e banking:** liderei o desenvolvimento do motor de crédito B2C para procedimentos médicos e odontológicos (**~R$ 10 milhões por ano**) e contas digitais PF e PJ via BaaS (Banking as a Service).',
             ],
           },
         ],
@@ -315,7 +315,7 @@ const en: HomeContent = {
             wins: [
               '**WOZ 4:** I designed the new generation of the engine, with a single-prompt architecture, native tool calling (function calling), RAG with embeddings and a vector database, context engineering, guardrails and session memory: **+30 p.p.** in resolution rate and **−35%** in the product’s monthly cost.',
               '**Automated tasks:** I evolved the feature in which the agent collects data in the conversation and queries external systems through APIs.',
-              '**CDP:** I led the build of the internal Customer Data Platform, with a scoring and customer segmentation engine.',
+              '**CDP:** I developed the internal Customer Data Platform, with a scoring and customer segmentation engine.',
             ],
           },
           {
@@ -324,10 +324,10 @@ const en: HomeContent = {
             climb: { role: 'AI Domain Product Lead', when: 'Sep 2026 – now', scope: 'Entire Cross domain, now with Meta and Channels' },
             text: 'In September my scope grew: on top of AI, integrations and automation, I took over the **Meta** and **Channels** pods, which completes the Cross domain. I own vision, product strategy, roadmap and go-to-market.',
             wins: [
-              '**AI platform** with a conversational assistant that builds, optimizes and tests multi-agents with HTTPS integrations, MCP Client and Server, multi-LLM and model routing by complexity, follow-up, AI governance with quality metrics, observability and LGPD compliance.',
+              '**AI platform:** I led the creation of the conversational assistant that builds, optimizes and tests multi-agents with HTTPS integrations, MCP Client and Server, multi-LLM and model routing by complexity, follow-up, AI governance with quality metrics, observability and LGPD compliance.',
               '**AI conversation analytics:** I developed the feature that mines every conversation, groups them by topic (clustering), classifies them into categories and subcategories and flags the ones that need attention. At closing or handoff, AI generates a summary with contact reason, customer sentiment and next steps. That summary becomes memory: in the next interaction, the agent already knows the last contact and picks up where it left off.',
               '**Meta projects:** I delivered the Conversation Orchestration API and WhatsApp Payments (in-chat payments), which earned **US$100,000** in incentives from Meta. I also lead the Meta Business Agent project.',
-              '**New channels:** I launched RCS and Telegram on the omnichannel platform, for outbound and conversational messaging.',
+              '**New channels:** I led the launch of RCS and Telegram on the omnichannel platform, for outbound and conversational messaging.',
             ],
           },
         ],
@@ -347,7 +347,7 @@ const en: HomeContent = {
             climb: { role: 'Product Manager', when: '2023 – 2024', scope: 'Financial products' },
             text: 'I took on financial products. I consolidated the area, bringing together payments, processes and teams, and managed the backlog and roadmap of the B2B ERP.',
             wins: [
-              '**Fraud prevention and reconciliation:** I cut chargebacks approved by manual review by **52%** and raised receivables reconciliation from **50% to 84%**.',
+              '**Fraud prevention and reconciliation:** I led the work that cut chargebacks approved by manual review by **52%** and raised receivables reconciliation from **50% to 84%**.',
             ],
           },
           {
@@ -356,13 +356,13 @@ const en: HomeContent = {
             climb: { role: 'Head of Product', when: '2024 – 2025', scope: 'Digital channels, 14 people' },
             text: 'I owned product strategy for the digital and omnichannel channels (e-commerce, app, stores, POS and telesales). I led 14 people across PMs, POs and UX/UI designers, with an OKR-driven roadmap and CAPEX and OPEX management.',
             wins: [
-              '**Conversational AI:** I launched an NLP and generative AI assistant on product pages: **+5 p.p.** conversion to cart.',
-              '**AI catalog:** I built the product data sheet that classifies products and extracts and standardizes data: **R$ 900k per year** saved on a third-party tool and **28%** less time to register products.',
-              '**Payments:** I refactored the e-commerce payment flow: **+5 p.p.** in credit card payments and **R$ 1.2 million** less in chargebacks.',
-              '**B2B credit:** I developed an in-house credit engine that grew B2B sales by **30%**.',
-              '**CRM on WhatsApp:** I implemented abandoned cart recovery, with **+400%** revenue.',
-              '**Martech:** I unified the company’s cross-channel data, cutting marketing costs by **10%**.',
-              '**AI-powered reviews:** I launched reviews with photos, videos and AI-generated summaries: **+316%** reviews per month.',
+              '**Conversational AI:** I led the launch of an NLP and generative AI assistant on product pages: **+5 p.p.** conversion to cart.',
+              '**AI catalog:** I led the creation of the product data sheet that classifies products and extracts and standardizes data: **R$ 900k per year** saved on a third-party tool and **28%** less time to register products.',
+              '**Payments:** I led the refactoring of the e-commerce payment flow: **+5 p.p.** in credit card payments and **R$ 1.2 million** less in chargebacks.',
+              '**B2B credit:** I led the development of an in-house credit engine that grew B2B sales by **30%**.',
+              '**CRM on WhatsApp:** I led the rollout of abandoned cart recovery, with **+400%** revenue.',
+              '**Martech:** I led the unification of the company’s cross-channel data, cutting marketing costs by **10%**.',
+              '**AI-powered reviews:** I led the launch of reviews with photos, videos and AI-generated summaries: **+316%** reviews per month.',
             ],
           },
         ],
@@ -389,7 +389,7 @@ const en: HomeContent = {
             climb: { role: 'Head of Product', when: '2019 – 2020', scope: 'Startup from 0 to 1' },
             text: 'I took on the startup’s 0 to 1. I hired the product team, set up discovery and delivery and implemented metrics such as CSAT and NPS.',
             wins: [
-              '**Growth:** I launched the first products, the foundation for the startup to go from **zero to 7-digit revenue in 2 years**.',
+              '**Growth:** I led the launch of the first products, the foundation for the startup to go from **zero to 7-digit revenue in 2 years**.',
             ],
           },
           {
@@ -398,9 +398,9 @@ const en: HomeContent = {
             climb: { role: 'CPO', when: '2020 – 2023', scope: 'Entire portfolio, 25 people' },
             text: 'I owned the group’s entire digital product line and grew the team to 25 people (PMs, POs, QA, UX, UI, UX writing and UX research).',
             wins: [
-              '**SuperApp:** I created the Cartão de TODOS B2C wallet, from **zero to 5 million users**, integrated with the healthcare ERP, with **500k+** appointments booked per month and test results in the app.',
-              '**Payments:** I developed the whole ecosystem: a PCI-DSS certified gateway, a recurring payments engine processing **10 digits a year** and closed-loop cashback with private label, POS and partners such as Raia Drogasil, Ultragaz and TIM.',
-              '**Credit and banking:** I developed a B2C credit engine for medical and dental procedures (**~R$ 10 million a year**) and personal and business digital accounts via BaaS (Banking as a Service).',
+              '**SuperApp:** I led the creation of the Cartão de TODOS B2C wallet, from **zero to 5 million users**, integrated with the healthcare ERP, with **500k+** appointments booked per month and test results in the app.',
+              '**Payments:** I led the development of the whole ecosystem: a PCI-DSS certified gateway, a recurring payments engine processing **10 digits a year** and closed-loop cashback with private label, POS and partners such as Raia Drogasil, Ultragaz and TIM.',
+              '**Credit and banking:** I led the development of a B2C credit engine for medical and dental procedures (**~R$ 10 million a year**) and personal and business digital accounts via BaaS (Banking as a Service).',
             ],
           },
         ],
@@ -534,7 +534,7 @@ const es: HomeContent = {
             wins: [
               '**WOZ 4:** diseñé la nueva generación del motor, con arquitectura de prompt único, tool calling nativo (function calling), RAG con embeddings y base de datos vectorial, ingeniería de contexto, guardrails y memoria de sesión: **+30 p.p.** en la tasa de resolución y **−35%** en el costo mensual del producto.',
               '**Tareas automatizadas:** evolucioné la funcionalidad en la que el agente recopila datos en la conversación y consulta sistemas externos vía API.',
-              '**CDP:** lideré la construcción de la Customer Data Platform interna, con motor de score y segmentación de clientes.',
+              '**CDP:** desarrollé la Customer Data Platform interna, con motor de score y segmentación de clientes.',
             ],
           },
           {
@@ -543,10 +543,10 @@ const es: HomeContent = {
             climb: { role: 'AI Domain Product Lead', when: 'Sep 2026 – hoy', scope: 'Todo el dominio Cross, ahora con Meta y Canales' },
             text: 'Desde septiembre, mi alcance creció: además de IA, integraciones y automatizaciones, pasé a liderar los pods **Meta** y **Canales**, lo que completa el dominio Cross. Respondo por visión, estrategia de producto, roadmap y go-to-market.',
             wins: [
-              '**Plataforma de IA** con asistente conversacional que crea, optimiza y prueba multiagentes con integraciones HTTPS, MCP Client y Server, multi-LLM y enrutamiento de modelos por complejidad, follow-up, gobernanza de IA con métricas de calidad, observabilidad y LGPD.',
+              '**Plataforma de IA:** lideré la creación del asistente conversacional que crea, optimiza y prueba multiagentes con integraciones HTTPS, MCP Client y Server, multi-LLM y enrutamiento de modelos por complejidad, follow-up, gobernanza de IA con métricas de calidad, observabilidad y LGPD.',
               '**Análisis de conversaciones con IA:** desarrollé la funcionalidad que mina todas las conversaciones, las agrupa por tema (clusterización), las clasifica en categorías y subcategorías y destaca las que necesitan atención. Al cierre o en la transferencia, la IA genera un resumen con motivo del contacto, sentimiento del cliente y próximos pasos. Ese resumen se convierte en memoria: en la siguiente interacción, el agente ya conoce el último contacto y continúa desde donde quedó.',
               '**Proyectos con Meta:** entregué la Conversation Orchestration API (orquestación de conversaciones) y WhatsApp Payments (pago dentro de la conversación), que generaron **US$ 100 mil** en incentivos de Meta. También lidero el proyecto de Meta Business Agent.',
-              '**Nuevos canales:** lancé RCS y Telegram en la plataforma omnicanal, con envíos masivos y atención conversacional.',
+              '**Nuevos canales:** lideré el lanzamiento de RCS y Telegram en la plataforma omnicanal, con envíos masivos y atención conversacional.',
             ],
           },
         ],
@@ -566,7 +566,7 @@ const es: HomeContent = {
             climb: { role: 'Product Manager', when: '2023 – 2024', scope: 'Productos financieros' },
             text: 'Asumí los productos financieros. Consolidé el área, uniendo pagos, procesos y equipos, y gestioné el backlog y el roadmap del ERP B2B.',
             wins: [
-              '**Antifraude y conciliación:** reduje en **52%** los contracargos aprobados por revisión manual y elevé la conciliación de cobros de **50% a 84%**.',
+              '**Antifraude y conciliación:** lideré el frente que redujo en **52%** los contracargos aprobados por revisión manual y elevó la conciliación de cobros de **50% a 84%**.',
             ],
           },
           {
@@ -575,13 +575,13 @@ const es: HomeContent = {
             climb: { role: 'Head de Producto', when: '2024 – 2025', scope: 'Canales digitales, 14 personas' },
             text: 'Respondí por la estrategia de producto de los canales digitales y omnicanal (e-commerce, app, tiendas, PDV y televentas). Lideré a 14 personas entre PMs, POs y UX/UI Designers, con roadmap guiado por OKRs y gestión de CAPEX y OPEX.',
             wins: [
-              '**IA conversacional:** lancé un asistente con PLN (NLP) e IA generativa en la página de producto: **+5 p.p.** de conversión al carrito.',
-              '**Catálogo con IA:** creé la ficha técnica que clasifica productos, extrae y estandariza datos: **R$ 900 mil por año** de ahorro en una solución de terceros y **28%** menos tiempo de registro.',
-              '**Pagos:** refactoricé el flujo de pagos del e-commerce: **+5 p.p.** en tarjeta de crédito y **R$ 1,2 millones** menos en contracargos.',
-              '**Crédito B2B:** desarrollé un motor de crédito propio que aumentó las ventas B2B en un **30%**.',
-              '**CRM en WhatsApp:** implementé la recuperación de carritos abandonados, con **+400%** de ingresos.',
-              '**Martech:** unifiqué los datos cross-channel de la compañía, con **−10%** en costos de marketing.',
-              '**Reseñas con IA:** lancé reseñas con fotos, videos y resúmenes generados por IA: **+316%** de reseñas por mes.',
+              '**IA conversacional:** lideré el lanzamiento de un asistente con PLN (NLP) e IA generativa en la página de producto: **+5 p.p.** de conversión al carrito.',
+              '**Catálogo con IA:** lideré la creación de la ficha técnica que clasifica productos, extrae y estandariza datos: **R$ 900 mil por año** de ahorro en una solución de terceros y **28%** menos tiempo de registro.',
+              '**Pagos:** lideré la refactorización del flujo de pagos del e-commerce: **+5 p.p.** en tarjeta de crédito y **R$ 1,2 millones** menos en contracargos.',
+              '**Crédito B2B:** lideré el desarrollo de un motor de crédito propio que aumentó las ventas B2B en un **30%**.',
+              '**CRM en WhatsApp:** lideré la implementación de la recuperación de carritos abandonados, con **+400%** de ingresos.',
+              '**Martech:** lideré la unificación de los datos cross-channel de la compañía, con **−10%** en costos de marketing.',
+              '**Reseñas con IA:** lideré el lanzamiento de reseñas con fotos, videos y resúmenes generados por IA: **+316%** de reseñas por mes.',
             ],
           },
         ],
@@ -608,7 +608,7 @@ const es: HomeContent = {
             climb: { role: 'Head de Producto', when: '2019 – 2020', scope: '0 a 1 de la startup' },
             text: 'Asumí el 0 a 1 de la startup. Contraté al equipo de producto, estructuré discovery y delivery e implanté métricas como CSAT y NPS.',
             wins: [
-              '**Crecimiento:** lancé los primeros productos, base para que la startup pasara de **cero a 7 dígitos de facturación en 2 años**.',
+              '**Crecimiento:** lideré el lanzamiento de los primeros productos, base para que la startup pasara de **cero a 7 dígitos de facturación en 2 años**.',
             ],
           },
           {
@@ -617,9 +617,9 @@ const es: HomeContent = {
             climb: { role: 'CPO', when: '2020 – 2023', scope: 'Todo el portafolio, 25 personas' },
             text: 'Respondí por toda la línea de productos digitales del grupo y llevé el área a 25 personas (PMs, POs, QA, UX, UI, UX Writing y UX Research).',
             wins: [
-              '**SuperApp:** creé la wallet B2C Cartão de TODOS, de **cero a 5 millones de usuarios**, integrada al ERP de salud, con **500 mil+** consultas agendadas por mes y resultados de exámenes en la app.',
-              '**Pagos:** desarrollé todo el ecosistema: gateway con certificación PCI-DSS, motor de recurrencia que transacciona **10 dígitos por año** y cashback closed loop con private label, POS y socios como Raia Drogasil, Ultragaz y TIM.',
-              '**Crédito y banca:** desarrollé un motor de crédito B2C para procedimientos médicos y odontológicos (**~R$ 10 millones por año**) y cuentas digitales para personas y empresas vía BaaS (Banking as a Service).',
+              '**SuperApp:** lideré la creación de la wallet B2C Cartão de TODOS, de **cero a 5 millones de usuarios**, integrada al ERP de salud, con **500 mil+** consultas agendadas por mes y resultados de exámenes en la app.',
+              '**Pagos:** lideré el desarrollo de todo el ecosistema: gateway con certificación PCI-DSS, motor de recurrencia que transacciona **10 dígitos por año** y cashback closed loop con private label, POS y socios como Raia Drogasil, Ultragaz y TIM.',
+              '**Crédito y banca:** lideré el desarrollo de un motor de crédito B2C para procedimientos médicos y odontológicos (**~R$ 10 millones por año**) y cuentas digitales para personas y empresas vía BaaS (Banking as a Service).',
             ],
           },
         ],
