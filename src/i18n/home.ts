@@ -49,7 +49,7 @@ export type HomeContent = {
 const pt: HomeContent = {
   role: 'AI Product Lead | Head de Produto',
   pitch:
-    'Sou AI Product Lead e Head de Produto, com mais de 10 anos de experiência em SaaS conversacional, fintech, saúde e e-commerce de alto volume. Hoje lidero a frente de **agentes de IA** da Octadesk (LWSA), a parceria com a **Meta** e os **novos canais**. Já liderei times de produto de até **25 pessoas** e entrego resultado medido em conversão, receita e custo.',
+    'Sou AI Product Lead e Head de Produto, com mais de 10 anos de experiência em SaaS conversacional, fintech, saúde e e-commerce de alto volume. Hoje lidero o **domínio Cross** da Octadesk (LWSA): **agentes de IA**, **integrações e automações**, a parceria com a **Meta** e os **novos canais**. Já liderei times de produto de até **25 pessoas** e entrego resultado medido em conversão, receita e custo.',
   cta: { talk: 'Vamos conversar', linkedin: 'LinkedIn', resume: 'Ver currículo completo' },
   nav: { journey: 'Trajetória', cases: 'Cases', blog: 'Blog', cv: 'Currículo', contact: 'Contato' },
   value: {
@@ -85,15 +85,33 @@ const pt: HomeContent = {
         tone: 'blue',
         period: '2026 – hoje',
         place: 'São Paulo, híbrido',
-        role: 'Product Lead, domínio Cross de IA',
-        text: 'Lidero o domínio Cross da Octadesk, SaaS B2B de atendimento conversacional e BSP oficial da Meta. Respondo por estratégia de produto, roadmap e go-to-market de agentes de IA, parceria com a Meta, novos canais, integrações e dados, com squads multidisciplinares de produto, design e engenharia e interface direta com o C-Level.',
-        wins: [
-          '**Agentes de IA:** lidero o WOZ, motor de agentes de IA generativa da Octadesk. Concebi o WOZ 4, com arquitetura de prompt único, tool calling nativo (function calling), RAG com embeddings e banco vetorial, engenharia de contexto, guardrails e memória de sessão: **+30 p.p.** na taxa de resolução e **−35%** no custo mensal do produto.',
-          '**Plataforma de IA** com assistente conversacional que cria, otimiza e testa multiagentes com integrações HTTPS, MCP Client e Server, multi-LLM e roteamento de modelos por complexidade, follow-up, governança de IA com métricas de qualidade, observabilidade e LGPD.',
-          '**Análise de conversas com IA:** desenvolvi a funcionalidade que minera todas as conversas, agrupa por tema (clusterização), classifica em categorias e subcategorias e destaca as que precisam de atenção. No encerramento ou no transbordo, a IA gera um resumo com motivo do contato, sentimento do cliente e próximos passos. Esse resumo vira memória: na interação seguinte, o agente já conhece o último contato e continua de onde parou.',
-          '**Meta e incentivos:** lidero a frente Meta como BSP oficial do WhatsApp Business Platform e os projetos dos programas de incentivo: Meta Business Agent, API de orquestração de conversas e WhatsApp Payments (pagamento dentro da conversa).',
-          '**Novos canais:** lancei RCS e Telegram na plataforma omnichannel, com disparo e atendimento conversacional.',
-          '**Dados:** liderei a construção do CDP (Customer Data Platform) interno, com motor de score e segmentação de clientes.',
+        role: 'AI Domain Product Lead, domínio Cross',
+        text: 'SaaS B2B de atendimento conversacional e BSP oficial da Meta. Entrei à frente de uma squad e, em oito meses, assumi o domínio Cross inteiro, com interface direta com o C-Level.',
+        steps: [
+          {
+            period: 'Jan/2026 – Ago/2026',
+            role: 'AI Product Lead',
+            climb: { role: 'AI Product Lead', when: 'Jan – Ago 2026', scope: 'Squad de IA, integrações e automações' },
+            text: 'Liderei a squad de Inteligência Artificial, Integrações e Automações, responsável pelo WOZ, motor de agentes de IA generativa da Octadesk.',
+            wins: [
+              '**WOZ 4:** concebi a nova geração do motor, com arquitetura de prompt único, tool calling nativo (function calling), RAG com embeddings e banco vetorial, engenharia de contexto, guardrails e memória de sessão: **+30 p.p.** na taxa de resolução e **−35%** no custo mensal do produto.',
+              '**Integrações e automações:** evoluí as tarefas automatizadas, em que o agente coleta dados na conversa e consulta sistemas externos via API.',
+              '**Dados:** liderei a construção do CDP (Customer Data Platform) interno, com motor de score e segmentação de clientes.',
+            ],
+          },
+          {
+            period: 'Set/2026 – hoje',
+            role: 'AI Domain Product Lead',
+            climb: { role: 'AI Domain Product Lead', when: 'Set 2026 – hoje', scope: 'Domínio Cross: IA, integrações e automações, Meta e canais' },
+            text: 'Hoje lidero todo o domínio Cross, que reúne quatro pods: **IA**, **Integrações e Automações**, **Meta** e **Canais**. Respondo por visão, estratégia de produto, roadmap e go-to-market dos quatro.',
+            wins: [
+              '**IA, plataforma de agentes:** assistente conversacional que cria, otimiza e testa multiagentes, com multi-LLM, roteamento de modelos por complexidade e governança de IA com métricas de qualidade, observabilidade e LGPD.',
+              '**IA, análise de conversas:** desenvolvi a funcionalidade que minera todas as conversas, agrupa por tema (clusterização), classifica em categorias e subcategorias e destaca as que precisam de atenção. No encerramento ou no transbordo, a IA gera um resumo com motivo do contato, sentimento do cliente e próximos passos. Esse resumo vira memória: na interação seguinte, o agente já conhece o último contato e continua de onde parou.',
+              '**Integrações e automações:** agentes conectados a sistemas externos por integrações HTTPS e MCP (Client e Server), com follow-up automático.',
+              '**Meta:** lidero a parceria como BSP oficial do WhatsApp Business Platform e os projetos dos programas de incentivo: Meta Business Agent, API de orquestração de conversas e WhatsApp Payments (pagamento dentro da conversa).',
+              '**Canais:** lancei RCS e Telegram na plataforma omnichannel, com disparo e atendimento conversacional.',
+            ],
+          },
         ],
       },
       {
@@ -257,7 +275,7 @@ const pt: HomeContent = {
 const en: HomeContent = {
   role: 'AI Product Lead | Head of Product',
   pitch:
-    'I am an AI Product Lead and Head of Product with more than 10 years of experience in conversational SaaS, fintech, healthcare and high-volume e-commerce. Today I lead **AI agents** at Octadesk (LWSA), the **Meta** partnership and **new channels**. I have led product teams of up to **25 people** and deliver results measured in conversion, revenue and cost.',
+    'I am an AI Product Lead and Head of Product with more than 10 years of experience in conversational SaaS, fintech, healthcare and high-volume e-commerce. Today I lead the **Cross domain** at Octadesk (LWSA): **AI agents**, **integrations and automation**, the **Meta** partnership and **new channels**. I have led product teams of up to **25 people** and deliver results measured in conversion, revenue and cost.',
   cta: { talk: 'Let’s talk', linkedin: 'LinkedIn', resume: 'View full resume' },
   nav: { journey: 'Experience', cases: 'Cases', blog: 'Blog', cv: 'Resume', contact: 'Contact' },
   value: {
@@ -293,15 +311,33 @@ const en: HomeContent = {
         tone: 'blue',
         period: '2026 – now',
         place: 'São Paulo, hybrid',
-        role: 'Product Lead, Cross AI domain',
-        text: 'I lead the Cross domain at Octadesk, a B2B conversational customer service SaaS and official Meta BSP. I own product strategy, roadmap and go-to-market for AI agents, the Meta partnership, new channels, integrations and data, with cross-functional squads of product, design and engineering and direct access to the C-level.',
-        wins: [
-          '**AI agents:** I lead WOZ, Octadesk’s generative AI agent engine. I designed WOZ 4, with a single-prompt architecture, native tool calling (function calling), RAG with embeddings and a vector database, context engineering, guardrails and session memory: **+30 p.p.** in resolution rate and **−35%** in the product’s monthly cost.',
-          '**AI platform** with a conversational assistant that builds, optimizes and tests multi-agents with HTTPS integrations, MCP Client and Server, multi-LLM and model routing by complexity, follow-up, AI governance with quality metrics, observability and LGPD compliance.',
-          '**AI conversation analytics:** I developed the feature that mines every conversation, groups them by topic (clustering), classifies them into categories and subcategories and flags the ones that need attention. At closing or handoff, AI generates a summary with contact reason, customer sentiment and next steps. That summary becomes memory: in the next interaction, the agent already knows the last contact and picks up where it left off.',
-          '**Meta and incentives:** I lead the Meta front as an official WhatsApp Business Platform BSP and the projects under its incentive programs: Meta Business Agent, the conversation orchestration API and WhatsApp Payments (in-chat payments).',
-          '**New channels:** I launched RCS and Telegram on the omnichannel platform, for outbound and conversational messaging.',
-          '**Data:** I led the build of the internal CDP (Customer Data Platform), with a scoring and customer segmentation engine.',
+        role: 'AI Domain Product Lead, Cross domain',
+        text: 'B2B conversational customer service SaaS and official Meta BSP. I joined leading one squad and, eight months later, took over the entire Cross domain, with direct access to the C-level.',
+        steps: [
+          {
+            period: 'Jan 2026 – Aug 2026',
+            role: 'AI Product Lead',
+            climb: { role: 'AI Product Lead', when: 'Jan – Aug 2026', scope: 'AI, integrations and automation squad' },
+            text: 'I led the Artificial Intelligence, Integrations and Automation squad, responsible for WOZ, Octadesk’s generative AI agent engine.',
+            wins: [
+              '**WOZ 4:** I designed the new generation of the engine, with a single-prompt architecture, native tool calling (function calling), RAG with embeddings and a vector database, context engineering, guardrails and session memory: **+30 p.p.** in resolution rate and **−35%** in the product’s monthly cost.',
+              '**Integrations and automation:** I evolved the automated tasks, in which the agent collects data in the conversation and queries external systems through APIs.',
+              '**Data:** I led the build of the internal CDP (Customer Data Platform), with a scoring and customer segmentation engine.',
+            ],
+          },
+          {
+            period: 'Sep 2026 – now',
+            role: 'AI Domain Product Lead',
+            climb: { role: 'AI Domain Product Lead', when: 'Sep 2026 – now', scope: 'Cross domain: AI, integrations and automation, Meta and channels' },
+            text: 'Today I lead the entire Cross domain, which brings together four pods: **AI**, **Integrations and Automation**, **Meta** and **Channels**. I own vision, product strategy, roadmap and go-to-market for all four.',
+            wins: [
+              '**AI, agent platform:** a conversational assistant that builds, optimizes and tests multi-agents, with multi-LLM, model routing by complexity and AI governance with quality metrics, observability and LGPD compliance.',
+              '**AI, conversation analytics:** I developed the feature that mines every conversation, groups them by topic (clustering), classifies them into categories and subcategories and flags the ones that need attention. At closing or handoff, AI generates a summary with contact reason, customer sentiment and next steps. That summary becomes memory: in the next interaction, the agent already knows the last contact and picks up where it left off.',
+              '**Integrations and automation:** agents connected to external systems through HTTPS integrations and MCP (Client and Server), with automatic follow-up.',
+              '**Meta:** I lead the partnership as an official WhatsApp Business Platform BSP and the projects under its incentive programs: Meta Business Agent, the conversation orchestration API and WhatsApp Payments (in-chat payments).',
+              '**Channels:** I launched RCS and Telegram on the omnichannel platform, for outbound and conversational messaging.',
+            ],
+          },
         ],
       },
       {
@@ -465,7 +501,7 @@ const en: HomeContent = {
 const es: HomeContent = {
   role: 'AI Product Lead | Head de Producto',
   pitch:
-    'Soy AI Product Lead y Head de Producto, con más de 10 años de experiencia en SaaS conversacional, fintech, salud y e-commerce de alto volumen. Hoy lidero el frente de **agentes de IA** de Octadesk (LWSA), la alianza con **Meta** y los **nuevos canales**. He liderado equipos de producto de hasta **25 personas** y entrego resultados medidos en conversión, ingresos y costo.',
+    'Soy AI Product Lead y Head de Producto, con más de 10 años de experiencia en SaaS conversacional, fintech, salud y e-commerce de alto volumen. Hoy lidero el **dominio Cross** de Octadesk (LWSA): **agentes de IA**, **integraciones y automatizaciones**, la alianza con **Meta** y los **nuevos canales**. He liderado equipos de producto de hasta **25 personas** y entrego resultados medidos en conversión, ingresos y costo.',
   cta: { talk: 'Conversemos', linkedin: 'LinkedIn', resume: 'Ver CV completo' },
   nav: { journey: 'Trayectoria', cases: 'Cases', blog: 'Blog', cv: 'CV', contact: 'Contacto' },
   value: {
@@ -501,15 +537,33 @@ const es: HomeContent = {
         tone: 'blue',
         period: '2026 – hoy',
         place: 'São Paulo, híbrido',
-        role: 'Product Lead, dominio Cross de IA',
-        text: 'Lidero el dominio Cross de Octadesk, SaaS B2B de atención conversacional y BSP oficial de Meta. Respondo por estrategia de producto, roadmap y go-to-market de agentes de IA, alianza con Meta, nuevos canales, integraciones y datos, con squads multidisciplinarios de producto, diseño e ingeniería e interlocución directa con el C-Level.',
-        wins: [
-          '**Agentes de IA:** lidero WOZ, el motor de agentes de IA generativa de Octadesk. Diseñé WOZ 4, con arquitectura de prompt único, tool calling nativo (function calling), RAG con embeddings y base de datos vectorial, ingeniería de contexto, guardrails y memoria de sesión: **+30 p.p.** en la tasa de resolución y **−35%** en el costo mensual del producto.',
-          '**Plataforma de IA** con asistente conversacional que crea, optimiza y prueba multiagentes con integraciones HTTPS, MCP Client y Server, multi-LLM y enrutamiento de modelos por complejidad, follow-up, gobernanza de IA con métricas de calidad, observabilidad y LGPD.',
-          '**Análisis de conversaciones con IA:** desarrollé la funcionalidad que mina todas las conversaciones, las agrupa por tema (clusterización), las clasifica en categorías y subcategorías y destaca las que necesitan atención. Al cierre o en la transferencia, la IA genera un resumen con motivo del contacto, sentimiento del cliente y próximos pasos. Ese resumen se convierte en memoria: en la siguiente interacción, el agente ya conoce el último contacto y continúa desde donde quedó.',
-          '**Meta e incentivos:** lidero el frente Meta como BSP oficial de WhatsApp Business Platform y los proyectos de los programas de incentivos: Meta Business Agent, API de orquestación de conversaciones y WhatsApp Payments (pago dentro de la conversación).',
-          '**Nuevos canales:** lancé RCS y Telegram en la plataforma omnicanal, con envíos masivos y atención conversacional.',
-          '**Datos:** lideré la construcción del CDP (Customer Data Platform) interno, con motor de score y segmentación de clientes.',
+        role: 'AI Domain Product Lead, dominio Cross',
+        text: 'SaaS B2B de atención conversacional y BSP oficial de Meta. Entré al frente de un squad y, en ocho meses, asumí el dominio Cross completo, con interlocución directa con el C-Level.',
+        steps: [
+          {
+            period: 'Ene/2026 – Ago/2026',
+            role: 'AI Product Lead',
+            climb: { role: 'AI Product Lead', when: 'Ene – Ago 2026', scope: 'Squad de IA, integraciones y automatizaciones' },
+            text: 'Lideré el squad de Inteligencia Artificial, Integraciones y Automatizaciones, responsable de WOZ, el motor de agentes de IA generativa de Octadesk.',
+            wins: [
+              '**WOZ 4:** diseñé la nueva generación del motor, con arquitectura de prompt único, tool calling nativo (function calling), RAG con embeddings y base de datos vectorial, ingeniería de contexto, guardrails y memoria de sesión: **+30 p.p.** en la tasa de resolución y **−35%** en el costo mensual del producto.',
+              '**Integraciones y automatizaciones:** evolucioné las tareas automatizadas, en las que el agente recopila datos en la conversación y consulta sistemas externos vía API.',
+              '**Datos:** lideré la construcción del CDP (Customer Data Platform) interno, con motor de score y segmentación de clientes.',
+            ],
+          },
+          {
+            period: 'Sep/2026 – hoy',
+            role: 'AI Domain Product Lead',
+            climb: { role: 'AI Domain Product Lead', when: 'Sep 2026 – hoy', scope: 'Dominio Cross: IA, integraciones y automatizaciones, Meta y canales' },
+            text: 'Hoy lidero todo el dominio Cross, que reúne cuatro pods: **IA**, **Integraciones y Automatizaciones**, **Meta** y **Canales**. Respondo por visión, estrategia de producto, roadmap y go-to-market de los cuatro.',
+            wins: [
+              '**IA, plataforma de agentes:** asistente conversacional que crea, optimiza y prueba multiagentes, con multi-LLM, enrutamiento de modelos por complejidad y gobernanza de IA con métricas de calidad, observabilidad y LGPD.',
+              '**IA, análisis de conversaciones:** desarrollé la funcionalidad que mina todas las conversaciones, las agrupa por tema (clusterización), las clasifica en categorías y subcategorías y destaca las que necesitan atención. Al cierre o en la transferencia, la IA genera un resumen con motivo del contacto, sentimiento del cliente y próximos pasos. Ese resumen se convierte en memoria: en la siguiente interacción, el agente ya conoce el último contacto y continúa desde donde quedó.',
+              '**Integraciones y automatizaciones:** agentes conectados a sistemas externos por integraciones HTTPS y MCP (Client y Server), con follow-up automático.',
+              '**Meta:** lidero la alianza como BSP oficial de WhatsApp Business Platform y los proyectos de los programas de incentivos: Meta Business Agent, API de orquestación de conversaciones y WhatsApp Payments (pago dentro de la conversación).',
+              '**Canales:** lancé RCS y Telegram en la plataforma omnicanal, con envíos masivos y atención conversacional.',
+            ],
+          },
         ],
       },
       {
