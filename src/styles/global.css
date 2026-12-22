@@ -313,6 +313,9 @@ button {
   font-size: clamp(17.5px, 1.6vw, 19.5px);
   line-height: 1.7;
 }
+.hero-pitch + .hero-pitch {
+  margin-top: 14px;
+}
 .hero-pitch strong {
   color: var(--ink);
   font-weight: 620;
