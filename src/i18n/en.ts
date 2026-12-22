@@ -5,7 +5,7 @@ const en: Content = {
   meta: {
     title: 'Luiz Filipe Noman | AI Product Lead | AI Agents and SaaS',
     description:
-      'AI Product Lead and Group Product Manager with 15+ years in SaaS, fintech, healthcare and e-commerce. AI agents, LLMs, RAG and payments. See the resume.',
+      'AI Product Lead and Group Product Manager with 10+ years in SaaS, fintech, healthcare and e-commerce. AI agents, LLMs, RAG and payments. See the resume.',
   },
   nav: {
     experience: 'Experience',
@@ -34,7 +34,7 @@ const en: Content = {
     cases: 'See AI Cases',
     blog: 'Read the blog',
     stats: [
-      { value: '15+', label: 'years of experience' },
+      { value: '10+', label: 'years of experience' },
       { value: '5M+', label: 'impacted users' },
       { value: '40+', label: 'led projects' },
     ],
@@ -63,7 +63,7 @@ const en: Content = {
           {
             title: 'Main deliveries and results',
             items: [
-              'Conceived and led WOZ 4, the new generation of the AI agent engine: replaced a pipeline of chained micro-prompts (intent classifier, collection, search and answer) with a single-prompt architecture using native tool calling (function calling) for semantic knowledge-base search (RAG), data collection, automated task execution, handoff and closing, plus stateful session memory. Result: +30 p.p. in conversation resolution and a 35% reduction in the product\'s monthly cost.',
+              'Conceived and led WOZ 4, the new generation of the AI agent engine: replaced a pipeline of chained micro-prompts (intent classifier, collection, search and answer) with a single-prompt architecture using native tool calling (function calling) for semantic knowledge-base search (RAG with embeddings and a vector database), data collection, automated task execution, handoff and closing, plus guardrails and stateful session memory. Result: +30 p.p. in conversation resolution and a 35% reduction in the product\'s monthly cost.',
               'AI platform with a conversational assistant that builds, optimizes and tests multi-agents, with HTTPS integrations, MCP Client and Server, follow-up, BYOK, multi-LLM and LLM routing by complexity.',
               'WhatsApp Payments and payment integration on other channels such as Telegram, RCS and Instagram.',
               'Conversation orchestration API + Meta Business Agent.',
@@ -355,12 +355,15 @@ const en: Content = {
           'Multi-agent systems',
           'Conversational AI',
           'RAG (Retrieval-Augmented Generation)',
+          'Embeddings',
+          'Vector databases',
           'Semantic search',
           'Tool calling (function calling)',
           'MCP (Model Context Protocol)',
           'Prompt Engineering',
           'Context Engineering',
           'Agent and model evaluation (evals)',
+          'Guardrails',
           'LLM observability',
           'Multi-LLM and model routing',
           'Inference cost optimization',
