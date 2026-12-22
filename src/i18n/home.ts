@@ -179,20 +179,23 @@ const pt: HomeContent = {
         text: 'Entrei como Analista de Requisitos, passei a Analista de Sistemas e cheguei a Gerente de Projetos, sempre em software para os segmentos industrial, alimentos, gás, segurança e saúde, com clientes como PifPaf, Promed e Gasox.',
         steps: [
           {
+            period: 'Abr/2014 – Dez/2014',
             role: 'Analista de Requisitos',
-            climb: { role: 'Analista de Requisitos', scope: 'Escopo com o cliente' },
+            climb: { role: 'Analista de Requisitos', when: '2014', scope: 'Escopo com o cliente' },
             text: 'Levantei as necessidades dos clientes e transformei em requisitos e escopo para o time de desenvolvimento.',
             wins: [],
           },
           {
+            period: 'Jan/2015 – Dez/2015',
             role: 'Analista de Sistemas',
-            climb: { role: 'Analista de Sistemas', scope: 'Fluxos e módulos' },
+            climb: { role: 'Analista de Sistemas', when: '2015', scope: 'Fluxos e módulos' },
             text: 'Analisei e otimizei fluxos, desenhei os módulos sob medida de cada cliente e acompanhei testes e homologação.',
             wins: [],
           },
           {
+            period: 'Jan/2016 – Dez/2018',
             role: 'Gerente de Projetos',
-            climb: { role: 'Gerente de Projetos', scope: 'Projetos de ponta a ponta' },
+            climb: { role: 'Gerente de Projetos', when: '2016 – 2018', scope: 'Projetos de ponta a ponta' },
             text: 'Respondi por escopo, cronograma, orçamento, riscos e qualidade dos projetos, com a gestão de stakeholders e do relacionamento com os clientes.',
             wins: [],
           },
@@ -233,7 +236,7 @@ const pt: HomeContent = {
   education: {
     title: 'Formação e certificações',
     items: [
-      { course: 'Pós-graduação em Inteligência Artificial e Computacional', school: 'UFV', year: 'em andamento' },
+      { course: 'Pós-graduação em Inteligência Artificial e Computacional', school: 'UFV', year: '2026' },
       { course: 'MBA em Inteligência Artificial, Data Science e Big Data', school: 'PUC-RS', year: '2025' },
       { course: 'Graduação em Sistemas de Informação', school: 'UFVJM', year: '2011' },
     ],
@@ -384,20 +387,23 @@ const en: HomeContent = {
         text: 'I joined as a Requirements Analyst, became a Systems Analyst and then a Project Manager, always in software for the industrial, food, gas, security and healthcare segments, with clients such as PifPaf, Promed and Gasox.',
         steps: [
           {
+            period: 'Apr 2014 – Dec 2014',
             role: 'Requirements Analyst',
-            climb: { role: 'Require\u00adments Analyst', scope: 'Scope with the client' },
+            climb: { role: 'Require\u00adments Analyst', when: '2014', scope: 'Scope with the client' },
             text: 'I gathered client needs and turned them into requirements and scope for the development team.',
             wins: [],
           },
           {
+            period: 'Jan 2015 – Dec 2015',
             role: 'Systems Analyst',
-            climb: { role: 'Systems Analyst', scope: 'Workflows and modules' },
+            climb: { role: 'Systems Analyst', when: '2015', scope: 'Workflows and modules' },
             text: 'I analyzed and optimized workflows, designed custom modules for each client and followed testing and acceptance.',
             wins: [],
           },
           {
+            period: 'Jan 2016 – Dec 2018',
             role: 'Project Manager',
-            climb: { role: 'Project Manager', scope: 'End-to-end projects' },
+            climb: { role: 'Project Manager', when: '2016 – 2018', scope: 'End-to-end projects' },
             text: 'I owned project scope, schedule, budget, risk and quality, along with stakeholder management and client relationships.',
             wins: [],
           },
@@ -438,7 +444,7 @@ const en: HomeContent = {
   education: {
     title: 'Education and certifications',
     items: [
-      { course: 'Postgraduate in Artificial and Computational Intelligence', school: 'UFV', year: 'in progress' },
+      { course: 'Postgraduate in Artificial and Computational Intelligence', school: 'UFV', year: '2026' },
       { course: 'MBA in Artificial Intelligence, Data Science and Big Data', school: 'PUC-RS', year: '2025' },
       { course: 'Bachelor’s in Information Systems', school: 'UFVJM', year: '2011' },
     ],
@@ -589,20 +595,23 @@ const es: HomeContent = {
         text: 'Entré como Analista de Requisitos, pasé a Analista de Sistemas y llegué a Gerente de Proyectos, siempre en software para los segmentos industrial, alimentos, gas, seguridad y salud, con clientes como PifPaf, Promed y Gasox.',
         steps: [
           {
+            period: 'Abr/2014 – Dic/2014',
             role: 'Analista de Requisitos',
-            climb: { role: 'Analista de Requisitos', scope: 'Alcance con el cliente' },
+            climb: { role: 'Analista de Requisitos', when: '2014', scope: 'Alcance con el cliente' },
             text: 'Relevé las necesidades de los clientes y las transformé en requisitos y alcance para el equipo de desarrollo.',
             wins: [],
           },
           {
+            period: 'Ene/2015 – Dic/2015',
             role: 'Analista de Sistemas',
-            climb: { role: 'Analista de Sistemas', scope: 'Flujos y módulos' },
+            climb: { role: 'Analista de Sistemas', when: '2015', scope: 'Flujos y módulos' },
             text: 'Analicé y optimicé flujos, diseñé los módulos a medida de cada cliente y acompañé pruebas y homologación.',
             wins: [],
           },
           {
+            period: 'Ene/2016 – Dic/2018',
             role: 'Gerente de Proyectos',
-            climb: { role: 'Gerente de Proyectos', scope: 'Proyectos de punta a punta' },
+            climb: { role: 'Gerente de Proyectos', when: '2016 – 2018', scope: 'Proyectos de punta a punta' },
             text: 'Respondí por alcance, cronograma, presupuesto, riesgos y calidad de los proyectos, con la gestión de stakeholders y de la relación con los clientes.',
             wins: [],
           },
@@ -643,7 +652,7 @@ const es: HomeContent = {
   education: {
     title: 'Formación y certificaciones',
     items: [
-      { course: 'Posgrado en Inteligencia Artificial y Computacional', school: 'UFV', year: 'en curso' },
+      { course: 'Posgrado en Inteligencia Artificial y Computacional', school: 'UFV', year: '2026' },
       { course: 'MBA en Inteligencia Artificial, Data Science y Big Data', school: 'PUC-RS', year: '2025' },
       { course: 'Licenciatura en Sistemas de Información', school: 'UFVJM', year: '2011' },
     ],

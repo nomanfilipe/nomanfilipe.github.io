@@ -73,7 +73,7 @@ const pt: Extra = {
       },
       {
         q: 'Qual é a formação dele e quais idiomas ele fala?',
-        a: 'Pós-graduação em Inteligência Artificial na UFV (em andamento), MBA em IA, Data Science e Big Data pela PUC-RS e graduação em Sistemas de Informação pela UFVJM. Tem certificações como PMP, SAFe 6 Agilist, CSPO e PSM I. Fala português (nativo), inglês (intermediário avançado) e espanhol (intermediário).',
+        a: 'Pós-graduação em Inteligência Artificial pela UFV (2026), MBA em IA, Data Science e Big Data pela PUC-RS e graduação em Sistemas de Informação pela UFVJM. Tem certificações como PMP, SAFe 6 Agilist, CSPO e PSM I. Fala português (nativo), inglês (intermediário avançado) e espanhol (intermediário).',
       },
     ],
   },
@@ -146,7 +146,7 @@ const en: Extra = {
       },
       {
         q: 'What is his education and which languages does he speak?',
-        a: 'Postgraduate studies in Artificial Intelligence at UFV (in progress), an MBA in AI, Data Science and Big Data from PUC-RS and a bachelor’s degree in Information Systems from UFVJM. Certifications include PMP, SAFe 6 Agilist, CSPO and PSM I. He speaks Portuguese (native), English (upper intermediate) and Spanish (intermediate).',
+        a: 'A postgraduate degree in Artificial Intelligence from UFV (2026), an MBA in AI, Data Science and Big Data from PUC-RS and a bachelor’s degree in Information Systems from UFVJM. Certifications include PMP, SAFe 6 Agilist, CSPO and PSM I. He speaks Portuguese (native), English (upper intermediate) and Spanish (intermediate).',
       },
     ],
   },
@@ -219,7 +219,7 @@ const es: Extra = {
       },
       {
         q: '¿Cuál es su formación y qué idiomas habla?',
-        a: 'Posgrado en Inteligencia Artificial en la UFV (en curso), MBA en IA, Data Science y Big Data por la PUC-RS y grado en Sistemas de Información por la UFVJM. Tiene certificaciones como PMP, SAFe 6 Agilist, CSPO y PSM I. Habla portugués (nativo), inglés (intermedio avanzado) y español (intermedio).',
+        a: 'Posgrado en Inteligencia Artificial por la UFV (2026), MBA en IA, Data Science y Big Data por la PUC-RS y grado en Sistemas de Información por la UFVJM. Tiene certificaciones como PMP, SAFe 6 Agilist, CSPO y PSM I. Habla portugués (nativo), inglés (intermedio avanzado) y español (intermedio).',
       },
     ],
   },
