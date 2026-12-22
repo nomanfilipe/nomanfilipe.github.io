@@ -49,7 +49,7 @@ const pt: Extra = {
   },
   faq: {
     title: 'Perguntas frequentes',
-    intro: 'Respostas diretas para quem está contratando.',
+    intro: 'Respostas diretas sobre a minha trajetória.',
     items: [
       {
         q: 'Quem é Luiz Filipe Noman?',
@@ -122,7 +122,7 @@ const en: Extra = {
   },
   faq: {
     title: 'Frequently asked questions',
-    intro: 'Straight answers for hiring teams.',
+    intro: 'Straight answers about my career.',
     items: [
       {
         q: 'Who is Luiz Filipe Noman?',
@@ -195,7 +195,7 @@ const es: Extra = {
   },
   faq: {
     title: 'Preguntas frecuentes',
-    intro: 'Respuestas directas para quien está contratando.',
+    intro: 'Respuestas directas sobre mi trayectoria.',
     items: [
       {
         q: '¿Quién es Luiz Filipe Noman?',

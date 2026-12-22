@@ -21,7 +21,7 @@ export type HomeContent = {
   pitch: string;
   cta: { talk: string; linkedin: string; resume: string };
   nav: { journey: string; cases: string; blog: string; cv: string; contact: string };
-  /** O que ele resolve para quem contrata: quatro frases, sem números (os números ficam na trajetória). */
+  /** O que ele faz, em quatro frases, sem números (os números ficam na trajetória). */
   value: { title: string; items: { title: string; text: string }[] };
   journey: { title: string; intro: string; winsLabel: string; items: Passage[] };
   cases: { title: string; intro: string; visit: string; items: HomeCase[] };
@@ -43,7 +43,7 @@ const pt: HomeContent = {
   cta: { talk: 'Vamos conversar', linkedin: 'LinkedIn', resume: 'Ver currículo completo' },
   nav: { journey: 'Trajetória', cases: 'Cases', blog: 'Blog', cv: 'Currículo', contact: 'Contato' },
   value: {
-    title: 'O que eu levo para a sua empresa',
+    title: 'O que eu faço',
     items: [
       {
         title: 'Agentes de IA que funcionam em produção',
@@ -174,8 +174,8 @@ const pt: HomeContent = {
   },
   posts: { title: 'Blog', all: 'Ver todos os posts' },
   contact: {
-    title: 'Vamos construir o próximo resultado?',
-    text: 'Se você busca uma liderança de produto que coloca IA em produção e entrega receita, conversão e eficiência, vamos conversar.',
+    title: 'Vamos conversar?',
+    text: 'Gosto de trocar ideias sobre produto, agentes de IA e projetos digitais. Me chame por onde preferir.',
   },
 };
 
@@ -186,7 +186,7 @@ const en: HomeContent = {
   cta: { talk: 'Let’s talk', linkedin: 'LinkedIn', resume: 'View full resume' },
   nav: { journey: 'Experience', cases: 'Cases', blog: 'Blog', cv: 'Resume', contact: 'Contact' },
   value: {
-    title: 'What I bring to your company',
+    title: 'What I do',
     items: [
       {
         title: 'AI agents that work in production',
@@ -317,8 +317,8 @@ const en: HomeContent = {
   },
   posts: { title: 'Blog', all: 'See all posts' },
   contact: {
-    title: 'Let’s build your next result',
-    text: 'If you are looking for a product leader who puts AI into production and delivers revenue, conversion and efficiency, let’s talk.',
+    title: 'Let’s talk',
+    text: 'I enjoy exchanging ideas about product, AI agents and digital projects. Reach me wherever you prefer.',
   },
 };
 
@@ -329,7 +329,7 @@ const es: HomeContent = {
   cta: { talk: 'Conversemos', linkedin: 'LinkedIn', resume: 'Ver CV completo' },
   nav: { journey: 'Trayectoria', cases: 'Cases', blog: 'Blog', cv: 'CV', contact: 'Contacto' },
   value: {
-    title: 'Lo que aporto a tu empresa',
+    title: 'Lo que hago',
     items: [
       {
         title: 'Agentes de IA que funcionan en producción',
@@ -460,8 +460,8 @@ const es: HomeContent = {
   },
   posts: { title: 'Blog', all: 'Ver todos los posts' },
   contact: {
-    title: '¿Construimos el próximo resultado?',
-    text: 'Si buscas un liderazgo de producto que pone la IA en producción y entrega ingresos, conversión y eficiencia, conversemos.',
+    title: '¿Conversamos?',
+    text: 'Me gusta intercambiar ideas sobre producto, agentes de IA y proyectos digitales. Escríbeme por donde prefieras.',
   },
 };
 
