@@ -83,7 +83,7 @@ const es: Content = {
         tags: ['AI/ML', 'Agentes de IA', 'LLM', 'Tool calling', 'SaaS', 'Copilot', 'Automatización', 'CDP', 'WhatsApp'],
       },
       {
-        role: 'Group Product Manager',
+        role: 'Head de Producto (Group Product Manager)',
         company: 'Loja do Mecânico',
         location: 'Barueri – SP',
         period: 'Mar/2024 – Oct/2025',
@@ -148,7 +148,7 @@ const es: Content = {
         location: 'Ribeirão Preto – SP',
         period: 'Nov/2020 – May/2023',
         paragraphs: [
-          'Startup de tecnología del Grupo Cartão de TODOS. Llegué a CPO (Chief Product Officer) en menos de dos años en el grupo, después de actuar como Product Manager y Group Product Manager, y respondí por toda la línea de productos digitales.',
+          'Startup de tecnología del Grupo Cartão de TODOS. Llegué a CPO (Chief Product Officer) en menos de dos años en el grupo, después de actuar como Product Manager y Head de Producto, y respondí por toda la línea de productos digitales.',
         ],
         groups: [
           {
@@ -176,7 +176,7 @@ const es: Content = {
         tags: ['Leadership', 'SuperApp', 'Gateway', 'Healthcare', 'Fintech'],
       },
       {
-        role: 'Group Product Manager',
+        role: 'Head de Producto (Group Product Manager)',
         company: 'Mais TODOS (Grupo Cartão de TODOS)',
         location: 'Ribeirão Preto – SP',
         period: 'Sep/2019 – Nov/2020',
