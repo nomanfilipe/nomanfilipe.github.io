@@ -56,17 +56,16 @@ const en: Content = {
         location: 'São Paulo – SP (hybrid)',
         period: 'Sep/2026 – Present',
         paragraphs: [
-          'B2B conversational customer service SaaS and official Meta BSP. I lead the entire Cross domain, which brings together four pods: Artificial Intelligence (WOZ), Integrations and Automation, Meta and Channels.',
+          'B2B conversational customer service SaaS and official Meta BSP. Since September, with a broader scope, I lead the entire Cross domain: on top of Artificial Intelligence (WOZ), integrations and automation, the Meta and Channels pods.',
         ],
         groups: [
           {
             title: 'Key achievements',
             items: [
-              'Led the creation of the AI platform with a conversational assistant that builds, optimizes and tests multi-agents, with BYOK, multi-LLM and LLM routing by complexity.',
+              'Led the creation of the AI platform with a conversational assistant that builds, optimizes and tests multi-agents, with HTTPS integrations, MCP Client and Server, follow-up, BYOK, multi-LLM and LLM routing by complexity.',
               'Drive the continuous improvement of the AI engine with reranking and hybrid search, fine-tuning, A/B testing of prompts and models and human-in-the-loop review.',
               'Developed AI conversation analytics: mining of every conversation, topic clustering, classification into categories and subcategories and flagging of the ones that need attention. At closing or handoff, it generates a summary with contact reason, sentiment analysis and next steps, used as agent memory in the customer’s next interaction.',
-              'Lead agent integrations and automation: HTTPS integrations, MCP Client and Server and automatic follow-up.',
-              'Lead the projects under Meta’s incentive programs: WhatsApp Payments (in-chat payments), Meta Business Agent and the conversation orchestration API.',
+              'Delivered, in the Meta pod, the Conversation Orchestration API and WhatsApp Payments (in-chat payments), which earned US$100,000 in incentives from Meta. Also lead the Meta Business Agent project.',
               'Launched RCS and Telegram on the omnichannel platform, for outbound and conversational messaging.',
             ],
           },
