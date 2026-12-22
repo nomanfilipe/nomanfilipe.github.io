@@ -41,7 +41,7 @@ const en: Content = {
     ledgerTitle: 'Selected results',
     ledger: [
       { value: '+30 p.p.', label: 'in conversation resolution rate with WOZ 4', where: 'Octadesk' },
-      { value: '−30%', label: 'in the monthly cost of the WOZ product', where: 'Octadesk' },
+      { value: '−35%', label: 'in the monthly cost of the WOZ product', where: 'Octadesk' },
       { value: '5M+', label: 'users on the Cartão de TODOS SuperApp, built from scratch', where: 'Mais TODOS' },
       { value: 'R$ 900k', label: 'saved per year with an in-house AI product datasheet', where: 'Loja do Mecânico' },
       { value: '+316%', label: 'in product reviews per month', where: 'Loja do Mecânico' },
@@ -63,7 +63,7 @@ const en: Content = {
           {
             title: 'Main deliveries and results',
             items: [
-              'Conceived and led WOZ 4, the new generation of the AI agent engine: replaced a pipeline of chained micro-prompts (intent classifier → collection → search → answer) with a single-prompt architecture using native tool calling (semantic knowledge-base search, data collection, automated task execution, handoff and closing) and stateful session memory. Result: +30 p.p. in conversation resolution and a 30% reduction in the product\'s monthly cost.',
+              'Conceived and led WOZ 4, the new generation of the AI agent engine: replaced a pipeline of chained micro-prompts (intent classifier → collection → search → answer) with a single-prompt architecture using native tool calling (semantic knowledge-base search, data collection, automated task execution, handoff and closing) and stateful session memory. Result: +30 p.p. in conversation resolution and a 35% reduction in the product\'s monthly cost.',
               'AI Assistant: an internal chat that acts as a conversational solutions architect, creating and optimizing AI agents with HTTP integrations.',
               'BYOK, multi-LLM and LLM routing by complexity.',
               'WhatsApp Payments and payment integration on other channels such as Telegram, RCS and Instagram.',
