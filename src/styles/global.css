@@ -611,6 +611,64 @@ button {
   font-variant-numeric: tabular-nums;
 }
 
+/* Escada de cargos: cada degrau é mais alto e mais forte que o anterior */
+.climb {
+  margin-top: 28px;
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  align-items: end;
+  gap: 8px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--tone-soft);
+}
+.climb li {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: calc(112px + var(--i) * 44px);
+  padding: 18px 20px;
+  border-radius: 16px 16px 6px 6px;
+  background: var(--tone-soft);
+  color: var(--ink);
+}
+.climb li:nth-child(2):not(:last-child) {
+  background: color-mix(in srgb, var(--tone) 30%, #fff);
+}
+.climb li:last-child {
+  background: var(--tone);
+  color: #fff;
+}
+.climb-role {
+  padding-right: 26px;
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+.climb-scope {
+  margin-top: 5px;
+  font-size: 14.5px;
+  line-height: 1.4;
+}
+.climb-when {
+  margin-top: auto;
+  padding-top: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.climb-up {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  line-height: 0;
+}
+.climb-up svg {
+  width: 20px;
+  height: 20px;
+}
+
 /* Evolução de cargos dentro da mesma empresa */
 .steps {
   margin-top: 26px;
@@ -1354,6 +1412,28 @@ ul.edu-card li:last-child {
   }
   .role-place {
     margin-top: 0;
+  }
+  .climb {
+    gap: 5px;
+    padding-bottom: 5px;
+  }
+  .climb li {
+    min-height: calc(132px + var(--i) * 30px);
+    padding: 12px 10px;
+    border-radius: 12px 12px 4px 4px;
+  }
+  .climb-role {
+    padding-right: 0;
+    font-size: 14.5px;
+  }
+  .climb-scope {
+    font-size: 12.5px;
+  }
+  .climb-when {
+    font-size: 12px;
+  }
+  .climb-up {
+    display: none;
   }
   .wins li {
     font-size: 15.5px;

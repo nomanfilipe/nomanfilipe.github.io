@@ -5,7 +5,7 @@ const en: Content = {
   meta: {
     title: 'Luiz Filipe Noman | AI Product Lead | AI Agents and SaaS',
     description:
-      'AI Product Lead and Group Product Manager with 10+ years in SaaS, fintech, healthcare and e-commerce. AI agents, LLMs, RAG and payments. See the resume.',
+      'AI Product Lead and Head of Product with 10+ years in SaaS, fintech, healthcare and e-commerce. AI agents, LLMs, RAG and payments. See the resume.',
   },
   nav: {
     experience: 'Experience',
@@ -26,7 +26,7 @@ const en: Content = {
     skip: 'Skip to content',
   },
   hero: {
-    role: 'AI Product Lead | Group Product Manager',
+    role: 'AI Product Lead | Head of Product',
     headline: 'Connecting vision, customer and execution to deliver results',
     intro:
       'I work at the intersection of agentic AI and high-volume conversational SaaS. Today I lead the Cross domain at Octadesk (LWSA): WOZ, the AI agent engine, integrations and automations, and data.',
