@@ -325,25 +325,6 @@ const es: Content = {
         ],
         tags: ['SaaS', 'API Pública', 'NF-e', 'DANFE', 'VTEX', 'E-commerce', 'Lovable Cloud', 'Edge Functions', 'Open Tool'],
       },
-      {
-        key: 'retiro',
-        title: 'Retiro Mariah 2026',
-        alt: 'Portada del caso Retiro Mariah 2026',
-        summary:
-          'Implementación de one page de evento + administrador. Landing page completa para evento religioso con venta de entradas online.',
-        link: 'https://retiromariah.com.br/',
-        challenge:
-          'Crear una presencia digital profesional para un retiro espiritual, que transmitiera credibilidad y facilitara la venta de entradas online, la administración de pagos, el control y el envío de e-mails personalizados.',
-        solution:
-          'Desarrollo de landing page responsiva con integración con pasarela de pago (Mercado Pago) y diseño alineado con la identidad del evento. Construido con React, TypeScript y Tailwind CSS.',
-        results: [
-          'Sitio publicado y funcional en menos de 48 horas',
-          'Diseño responsivo optimizado para móvil y desktop',
-          'Integración con sistema de pago para venta de entradas',
-          'Admin completo con gestión de entradas, pagos y envío de e-mails',
-        ],
-        tags: ['One Page', 'Administrador Interno', 'UI/UX', 'Mercado Pago', 'Gestión de Entradas', 'Gestión de Pagos', 'Gestión de E-mails Personalizados'],
-      },
     ],
   },
   skills: {
