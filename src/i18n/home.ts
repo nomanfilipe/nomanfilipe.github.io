@@ -37,7 +37,7 @@ export type HomeContent = {
 const pt: HomeContent = {
   role: 'AI Product Lead | Group Product Manager',
   pitch:
-    'Sou AI Product Lead e Group Product Manager, com 14+ anos em SaaS conversacional, fintech e e-commerce. Hoje lidero a frente de **agentes de IA** da Octadesk (LWSA), a parceria com a **Meta** e os **novos canais**. Monto e lidero times de produto de até **25 pessoas** e entrego resultado medido em conversão, receita e custo.',
+    'Sou AI Product Lead e Group Product Manager, com 15+ anos de experiência em SaaS conversacional, fintech, saúde e e-commerce de alto volume. Hoje lidero a frente de **agentes de IA** da Octadesk (LWSA), a parceria com a **Meta** e os **novos canais**. Já liderei times de produto de até **25 pessoas** e entrego resultado medido em conversão, receita e custo.',
   cta: { talk: 'Vamos conversar', linkedin: 'LinkedIn', resume: 'Currículo em texto' },
   nav: { journey: 'Trajetória', cases: 'Cases', blog: 'Blog', cv: 'Currículo', contact: 'Contato' },
   journey: {
@@ -153,7 +153,7 @@ const pt: HomeContent = {
 const en: HomeContent = {
   role: 'AI Product Lead | Group Product Manager',
   pitch:
-    'I am an AI Product Lead and Group Product Manager with 14+ years in conversational SaaS, fintech and e-commerce. Today I lead **AI agents** at Octadesk (LWSA), the **Meta** partnership and **new channels**. I build and lead product teams of up to **25 people** and deliver results measured in conversion, revenue and cost.',
+    'I am an AI Product Lead and Group Product Manager with 15+ years of experience in conversational SaaS, fintech, healthcare and high-volume e-commerce. Today I lead **AI agents** at Octadesk (LWSA), the **Meta** partnership and **new channels**. I have led product teams of up to **25 people** and deliver results measured in conversion, revenue and cost.',
   cta: { talk: 'Let’s talk', linkedin: 'LinkedIn', resume: 'Text resume' },
   nav: { journey: 'Experience', cases: 'Cases', blog: 'Blog', cv: 'Resume', contact: 'Contact' },
   journey: {
@@ -269,7 +269,7 @@ const en: HomeContent = {
 const es: HomeContent = {
   role: 'AI Product Lead | Group Product Manager',
   pitch:
-    'Soy AI Product Lead y Group Product Manager, con 14+ años en SaaS conversacional, fintech y e-commerce. Hoy lidero el frente de **agentes de IA** de Octadesk (LWSA), la alianza con **Meta** y los **nuevos canales**. Armo y lidero equipos de producto de hasta **25 personas** y entrego resultados medidos en conversión, ingresos y costo.',
+    'Soy AI Product Lead y Group Product Manager, con 15+ años de experiencia en SaaS conversacional, fintech, salud y e-commerce de alto volumen. Hoy lidero el frente de **agentes de IA** de Octadesk (LWSA), la alianza con **Meta** y los **nuevos canales**. He liderado equipos de producto de hasta **25 personas** y entrego resultados medidos en conversión, ingresos y costo.',
   cta: { talk: 'Conversemos', linkedin: 'LinkedIn', resume: 'CV en texto' },
   nav: { journey: 'Trayectoria', cases: 'Cases', blog: 'Blog', cv: 'CV', contact: 'Contacto' },
   journey: {
