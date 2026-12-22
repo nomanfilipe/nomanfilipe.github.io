@@ -377,6 +377,7 @@ const pt: Content = {
           'Orquestração de agentes (Agent Orchestration)',
           'Workflows agênticos (Agentic Workflows)',
           'Automação de processos (Workflow Automation)',
+          'Plataformas no-code e low-code',
           'IA conversacional (Conversational AI)',
           'Análise de conversas com IA (Conversation Analytics)',
           'Análise de sentimento',
