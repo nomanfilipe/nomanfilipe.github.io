@@ -49,7 +49,10 @@ const contact = [
         {
           t.skills.groups.map((g) => (
             <p>
-              <strong>{g.name}:</strong> {g.items.join(', ')}.
+              <strong>{g.name}:</strong>{' '}
+              {g.items.map((it, i) => (
+                <Fragment>{i > 0 && ' '}<span class="cv-skill">{it}{i < g.items.length - 1 ? ',' : '.'}</span></Fragment>
+              ))}
             </p>
           ))
         }

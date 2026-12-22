@@ -1195,6 +1195,12 @@ ul.edu-card li:last-child {
 .cv-paper p {
   margin-top: 6px;
 }
+/* Cada competência fica inteira na linha: "Fine-tuning" não pode virar "Finetuning" no ATS. */
+@media (min-width: 700px), print {
+  .cv-skill {
+    white-space: nowrap;
+  }
+}
 .cv-paper ul {
   margin-top: 4px;
   padding-left: 18px;
