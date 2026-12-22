@@ -41,8 +41,8 @@ const pt: HomeContent = {
   cta: { talk: 'Vamos conversar', linkedin: 'LinkedIn', resume: 'Currículo em texto' },
   nav: { journey: 'Trajetória', cases: 'Cases', blog: 'Blog', cv: 'Currículo', contact: 'Contato' },
   journey: {
-    title: 'Resultados por onde passei',
-    intro: 'Em cada empresa, produto no ar e resultado medido: conversão, receita, custo e escala.',
+    title: 'Trajetória',
+    intro: 'O que construí, liderei e coloquei no ar em cada empresa.',
     winsLabel: 'Principais entregas',
     items: [
       {
@@ -157,8 +157,8 @@ const en: HomeContent = {
   cta: { talk: 'Let’s talk', linkedin: 'LinkedIn', resume: 'Text resume' },
   nav: { journey: 'Experience', cases: 'Cases', blog: 'Blog', cv: 'Resume', contact: 'Contact' },
   journey: {
-    title: 'Track record',
-    intro: 'At every company, products in production and measured results: conversion, revenue, cost and scale.',
+    title: 'Experience',
+    intro: 'What I built, led and shipped at each company.',
     winsLabel: 'Key results',
     items: [
       {
@@ -273,8 +273,8 @@ const es: HomeContent = {
   cta: { talk: 'Conversemos', linkedin: 'LinkedIn', resume: 'CV en texto' },
   nav: { journey: 'Trayectoria', cases: 'Cases', blog: 'Blog', cv: 'CV', contact: 'Contacto' },
   journey: {
-    title: 'Resultados en cada empresa',
-    intro: 'En cada empresa, productos en producción y resultados medidos: conversión, ingresos, costo y escala.',
+    title: 'Trayectoria',
+    intro: 'Lo que construí, lideré y puse en producción en cada empresa.',
     winsLabel: 'Principales entregas',
     items: [
       {
