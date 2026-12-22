@@ -1,7 +1,8 @@
 // Dados estruturados (JSON-LD) para o Google e para buscadores de IA (GEO).
-import { site, certifications, htmlLang, homePath, type Lang } from '../i18n/shared';
+import { site, certifications, caseImages, htmlLang, homePath, cvPath, type Lang } from '../i18n/shared';
 import type { Content } from '../i18n/types';
 import { extra } from '../i18n/extra';
+import { home } from '../i18n/home';
 
 export const personId = `${site.url}/#person`;
 
@@ -15,7 +16,7 @@ export function person(t: Content) {
     alternateName: ['Filipe Noman', 'Luiz Filipe'],
     givenName: 'Luiz Filipe',
     familyName: 'Noman',
-    jobTitle: ['AI Product Lead', 'Group Product Manager'],
+    jobTitle: ['AI Product Lead', 'Group Product Manager', 'Product Lead'],
     description: x.summary.text,
     url: site.url,
     image: `${site.url}/og/site.png`,
@@ -55,19 +56,22 @@ export function person(t: Content) {
   };
 }
 
+const website = {
+  '@type': 'WebSite',
+  '@id': `${site.url}/#website`,
+  url: `${site.url}/`,
+  name: site.name,
+  alternateName: site.shortName,
+  inLanguage: ['pt-BR', 'en', 'es'],
+  publisher: { '@id': personId },
+};
+
 export function homeGraph(t: Content, lang: Lang) {
   const url = new URL(homePath[lang], site.url).href;
   return {
     '@context': 'https://schema.org',
     '@graph': [
-      {
-        '@type': 'WebSite',
-        '@id': `${site.url}/#website`,
-        url: site.url,
-        name: site.name,
-        inLanguage: ['pt-BR', 'en', 'es'],
-        publisher: { '@id': personId },
-      },
+      website,
       {
         '@type': 'ProfilePage',
         '@id': `${url}#profile`,
@@ -75,9 +79,71 @@ export function homeGraph(t: Content, lang: Lang) {
         name: t.meta.title,
         description: t.meta.description,
         inLanguage: htmlLang[lang],
-        isPartOf: { '@id': `${site.url}/#website` },
+        isPartOf: { '@id': website['@id'] },
         mainEntity: { '@id': personId },
         dateModified: new Date().toISOString(),
+      },
+      person(t),
+      {
+        // As mesmas perguntas que aparecem na página.
+        '@type': 'FAQPage',
+        '@id': `${url}#perguntas`,
+        inLanguage: htmlLang[lang],
+        isPartOf: { '@id': website['@id'] },
+        about: { '@id': personId },
+        mainEntity: extra[lang].faq.items.map((f) => ({
+          '@type': 'Question',
+          name: f.q,
+          acceptedAnswer: { '@type': 'Answer', text: f.a },
+        })),
+      },
+      {
+        '@type': 'ItemList',
+        '@id': `${url}#cases`,
+        name: home[lang].cases.title,
+        itemListElement: home[lang].cases.items.map((c, i) => ({
+          '@type': 'ListItem',
+          position: i + 1,
+          item: {
+            '@type': 'CreativeWork',
+            name: c.title,
+            description: c.text,
+            ...(c.link ? { url: c.link } : {}),
+            image: `${site.url}${caseImages[c.key].src}`,
+            creator: { '@id': personId },
+          },
+        })),
+      },
+    ],
+  };
+}
+
+export function cvGraph(t: Content, lang: Lang) {
+  const url = new URL(cvPath[lang], site.url).href;
+  const cv = extra[lang].cv;
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      website,
+      {
+        '@type': 'ProfilePage',
+        '@id': `${url}#profile`,
+        url,
+        name: cv.title,
+        description: cv.description,
+        inLanguage: htmlLang[lang],
+        isPartOf: { '@id': website['@id'] },
+        mainEntity: { '@id': personId },
+        breadcrumb: { '@id': `${url}#breadcrumb` },
+        dateModified: new Date().toISOString(),
+      },
+      {
+        '@type': 'BreadcrumbList',
+        '@id': `${url}#breadcrumb`,
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: site.name, item: new URL(homePath[lang], site.url).href },
+          { '@type': 'ListItem', position: 2, name: cv.nav, item: url },
+        ],
       },
       person(t),
     ],
