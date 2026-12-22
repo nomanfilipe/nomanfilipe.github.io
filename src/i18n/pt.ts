@@ -217,25 +217,50 @@ const pt: Content = {
         role: 'Gerente de Projetos de Tecnologia',
         company: 'Genialsoft',
         location: 'Belo Horizonte – MG',
-        period: 'Abr/2014 – Dez/2018',
-        paragraphs: [
-          'Evoluí de Analista de Requisitos a Analista de Sistemas e, depois, a Gerente de Projetos.',
-        ],
+        period: 'Jan/2016 – Dez/2018',
         groups: [
           {
             title: 'Principais entregas e responsabilidades',
             items: [
-              'Levantei requisitos com os clientes e fiz a análise de sistemas que orientou o desenvolvimento dos módulos.',
               'Gerenciei projetos de tecnologia de ponta a ponta, com cumprimento de prazo, orçamento e qualidade.',
               'Atendi os segmentos industrial, alimentos, gás, segurança e saúde, com clientes como PifPaf, Promed e Gasox.',
               'Defini escopo, cronograma e gestão de riscos, com planos de mitigação.',
               'Conduzi a gestão de stakeholders e o relacionamento com os clientes.',
-              'Otimizei fluxos e entreguei módulos de software personalizados para cada cliente.',
-              'Coordenei testes, homologação e entrega das funcionalidades dentro do cronograma.',
             ],
           },
         ],
         tags: ['Project Management', 'B2B', 'Healthcare', 'CRM', 'Portais B2B2C', 'Industrial'],
+      },
+      {
+        role: 'Analista de Sistemas',
+        company: 'Genialsoft',
+        location: 'Belo Horizonte – MG',
+        period: 'Jan/2015 – Dez/2015',
+        groups: [
+          {
+            title: 'Principais entregas e responsabilidades',
+            items: [
+              'Fiz a análise de sistemas, otimizei fluxos e desenhei módulos de software personalizados para cada cliente.',
+              'Coordenei testes, homologação e entrega das funcionalidades dentro do cronograma.',
+            ],
+          },
+        ],
+        tags: ['Análise de Sistemas', 'Testes', 'Homologação'],
+      },
+      {
+        role: 'Analista de Requisitos',
+        company: 'Genialsoft',
+        location: 'Belo Horizonte – MG',
+        period: 'Abr/2014 – Dez/2014',
+        groups: [
+          {
+            title: 'Principais entregas e responsabilidades',
+            items: [
+              'Levantei as necessidades dos clientes e transformei em requisitos e escopo para o time de desenvolvimento.',
+            ],
+          },
+        ],
+        tags: ['Requisitos', 'Escopo', 'B2B'],
       },
     ],
   },
@@ -246,8 +271,8 @@ const pt: Content = {
       {
         course: 'Pós-graduação em Inteligência Artificial e Computacional',
         school: 'Universidade Federal de Viçosa (UFV)',
-        period: 'Ago/2025 – Atual',
-        status: 'Em andamento',
+        period: 'Ago/2025 – Set/2026',
+        status: 'Concluído',
       },
       {
         course: 'MBA em Inteligência Artificial, Data Science e Big Data',

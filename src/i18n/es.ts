@@ -187,7 +187,7 @@ const es: Content = {
               'Hice el 0 a 1 de la startup: creé y lancé los primeros productos, de la ideación al mercado, base del crecimiento de cero a 7 dígitos de facturación en 2 años.',
               'Contraté y lideré el equipo de producto y estructuré el flujo de discovery y delivery, con foco en el customer journey y la experiencia omnicanal.',
               'Definí estrategias de personalización, fidelización y satisfacción del cliente (Customer Experience).',
-              'Implanté métricas de engagement y satisfacción (F4P, CSAT y NPS) para orientar la mejora continua de los productos.',
+              'Implanté métricas de engagement y satisfacción (F4P, CSAT y NPS) para orientar la mejora continua.',
               'Promoví una cultura centrada en el cliente y decisiones data-driven, con insights cualitativos y cuantitativos.',
             ],
           },
@@ -207,7 +207,7 @@ const es: Content = {
               'Gestioné y prioricé el backlog, con refinamiento de requisitos junto a los equipos de desarrollo y diseño.',
               'Conduje product discovery y lean inception para apoyar decisiones estratégicas de negocio.',
               'Gestioné stakeholders y alineé expectativas entre negocio y equipos ágiles.',
-              'Garanticé criterios de calidad, valor de negocio y satisfacción del usuario, de la entrega a la adopción por los clientes.',
+              'Garanticé criterios de calidad, valor de negocio y satisfacción del usuario, de la entrega a la adopción.',
             ],
           },
         ],
@@ -217,25 +217,50 @@ const es: Content = {
         role: 'Gerente de Proyectos de Tecnología',
         company: 'Genialsoft',
         location: 'Belo Horizonte – MG',
-        period: 'Abr/2014 – Dic/2018',
-        paragraphs: [
-          'Evolucioné de Analista de Requisitos a Analista de Sistemas y, después, a Gerente de Proyectos.',
-        ],
+        period: 'Ene/2016 – Dic/2018',
         groups: [
           {
             title: 'Principales logros y responsabilidades',
             items: [
-              'Relevé requisitos con los clientes e hice el análisis de sistemas que orientó el desarrollo de los módulos.',
               'Gestioné proyectos de tecnología de punta a punta, con cumplimiento de plazos, presupuesto y calidad.',
               'Atendí los segmentos industrial, alimentos, gas, seguridad y salud, con clientes como PifPaf, Promed y Gasox.',
               'Definí alcance, cronograma y gestión de riesgos, con planes de mitigación.',
               'Conduje la gestión de stakeholders y la relación con los clientes.',
-              'Optimicé flujos y entregué módulos de software personalizados para cada cliente.',
-              'Coordiné pruebas, homologación y entrega de las funcionalidades dentro del cronograma.',
             ],
           },
         ],
         tags: ['Project Management', 'B2B', 'Healthcare', 'CRM', 'Portales B2B2C', 'Industrial'],
+      },
+      {
+        role: 'Analista de Sistemas',
+        company: 'Genialsoft',
+        location: 'Belo Horizonte – MG',
+        period: 'Ene/2015 – Dic/2015',
+        groups: [
+          {
+            title: 'Principales logros y responsabilidades',
+            items: [
+              'Hice el análisis de sistemas, optimicé flujos y diseñé módulos de software personalizados para cada cliente.',
+              'Coordiné pruebas, homologación y entrega de las funcionalidades dentro del cronograma.',
+            ],
+          },
+        ],
+        tags: ['Análisis de Sistemas', 'Pruebas', 'Homologación'],
+      },
+      {
+        role: 'Analista de Requisitos',
+        company: 'Genialsoft',
+        location: 'Belo Horizonte – MG',
+        period: 'Abr/2014 – Dic/2014',
+        groups: [
+          {
+            title: 'Principales logros y responsabilidades',
+            items: [
+              'Relevé las necesidades de los clientes y las transformé en requisitos y alcance para el equipo de desarrollo.',
+            ],
+          },
+        ],
+        tags: ['Requisitos', 'Alcance', 'B2B'],
       },
     ],
   },
@@ -246,8 +271,8 @@ const es: Content = {
       {
         course: 'Posgrado en Inteligencia Artificial y Computacional',
         school: 'Universidad Federal de Viçosa (UFV)',
-        period: 'Ago/2025 – Actual',
-        status: 'En curso',
+        period: 'Ago/2025 – Sep/2026',
+        status: 'Completado',
       },
       {
         course: 'MBA en Inteligencia Artificial, Data Science y Big Data',
