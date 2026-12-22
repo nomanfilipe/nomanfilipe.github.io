@@ -5,7 +5,9 @@ import { ogImage } from '../../lib/og';
 export const getStaticPaths: GetStaticPaths = async () => {
   const posts = await getPosts();
   return [
-    { params: { slug: 'site' }, props: { title: '14 anos construindo produtos digitais em SaaS conversacional, fintech e varejo', kicker: 'Portfólio e blog' } },
+    { params: { slug: 'site' }, props: { title: 'Agentes de IA e produtos digitais do zero à escala', kicker: 'SaaS, fintech, saúde e e-commerce' } },
+    { params: { slug: 'site-en' }, props: { title: 'AI agents and digital products from zero to scale', kicker: 'SaaS, fintech, healthcare and e-commerce' } },
+    { params: { slug: 'site-es' }, props: { title: 'Agentes de IA y productos digitales de cero a escala', kicker: 'SaaS, fintech, salud y e-commerce' } },
     { params: { slug: 'blog' }, props: { title: 'Blog: produto, IA e o que estou construindo', kicker: 'Blog' } },
     ...posts.map((p) => ({
       params: { slug: `blog-${p.id}` },

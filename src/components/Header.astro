@@ -2,6 +2,7 @@
 import { site, homePath, cvPath, langs, type Lang } from '../i18n/shared';
 import type { Content } from '../i18n/types';
 import { home } from '../i18n/home';
+import { getPosts } from '../lib/posts';
 
 interface Props {
   t: Content;
@@ -12,10 +13,12 @@ const { t, isHome, alternates } = Astro.props;
 const n = home[t.lang].nav;
 const base = isHome ? '' : homePath[t.lang];
 const path = Astro.url.pathname;
+// O Blog entra no menu sozinho quando houver o primeiro post publicado.
+const hasPosts = (await getPosts()).length > 0;
 const links = [
   { href: `${base}#trajetoria`, label: n.journey },
   { href: `${base}#cases`, label: n.cases },
-  { href: '/blog/', label: n.blog, current: path.startsWith('/blog') },
+  ...(hasPosts ? [{ href: '/blog/', label: n.blog, current: path.startsWith('/blog') }] : []),
   { href: cvPath[t.lang], label: n.cv, current: path.endsWith('/cv/') },
   { href: `${base}#contato`, label: n.contact },
 ];
@@ -24,7 +27,7 @@ const links = [
 <header class="site-header">
   <div class="wrap header-row">
     <a class="brand" href={homePath[t.lang]}>{site.name}</a>
-    <nav class="nav" id="site-nav" aria-label="Principal">
+    <nav class="nav" id="site-nav" aria-label={t.ui.menu}>
       {links.map((l) => <a href={l.href} aria-current={l.current ? 'page' : undefined}>{l.label}</a>)}
     </nav>
     <div class="tools">
@@ -41,7 +44,7 @@ const links = [
           </div>
         )
       }
-      <a class="btn btn--primary btn--small header-cv" href={site.cv} download>{t.hero.cv}</a>
+      <a class="btn btn--primary btn--small header-cv" href={site.cv[t.lang]} download>{t.hero.cv}</a>
       <button class="menu-btn" type="button" id="menu-toggle" aria-controls="site-nav" aria-expanded="false" aria-label={t.ui.menu} data-open={t.ui.menu} data-close={t.ui.close}>
         <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"></path></svg>
       </button>

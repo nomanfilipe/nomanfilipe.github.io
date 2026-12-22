@@ -1,12 +1,20 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
+import { readdirSync, readFileSync } from 'node:fs';
+
+// Sem post publicado, a página do blog fica fora do sitemap.
+const blog = new URL('./src/content/blog/', import.meta.url);
+const hasPosts = readdirSync(blog)
+  .filter((f) => /^[^_].*\.mdx?$/.test(f))
+  .some((f) => !/^draft:\s*true/m.test(readFileSync(new URL(f, blog), 'utf8')));
 
 export default defineConfig({
   site: 'https://filipenoman.com.br',
   integrations: [
     sitemap({
       i18n: { defaultLocale: 'pt', locales: { pt: 'pt-BR', en: 'en', es: 'es' } },
-      filter: (page) => !page.includes('/og/'),
+      filter: (page) => !page.includes('/og/') && (hasPosts || !page.includes('/blog/')),
+      lastmod: new Date(),
     }),
   ],
   markdown: { shikiConfig: { themes: { light: 'github-light', dark: 'github-dark' } } },

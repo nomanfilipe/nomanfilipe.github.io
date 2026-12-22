@@ -10,7 +10,8 @@ export const site = {
   whatsappLabel: '+55 16 99271-2512',
   linkedin: 'https://www.linkedin.com/in/filipenoman',
   linkedinLabel: '/filipenoman',
-  cv: '/CV_LuizFilipeNoman.pdf',
+  /** PDFs gerados a partir das páginas /cv/ a cada publicação (scripts/cv-pdf.mjs). */
+  cv: { pt: '/CV_LuizFilipeNoman.pdf', en: '/CV_LuizFilipeNoman_EN.pdf', es: '/CV_LuizFilipeNoman_ES.pdf' } as Record<Lang, string>,
   github: 'https://github.com/nomanfilipe',
   locality: 'Bebedouro',
   region: 'SP',
@@ -20,20 +21,24 @@ export const site = {
   knowsAbout: [
     'Product Management',
     'AI Product Management',
+    'Product Strategy',
+    'Product Discovery',
     'Agentes de IA',
-    'AI agents',
+    'AI Agents',
+    'Agentic AI',
     'IA generativa',
-    'Large Language Models',
-    'SaaS conversacional',
+    'Generative AI',
+    'Large Language Models (LLMs)',
+    'Retrieval-Augmented Generation (RAG)',
+    'Tool calling',
+    'Model Context Protocol (MCP)',
     'Conversational AI',
-    'WhatsApp Business',
-    'Customer Data Platform',
+    'SaaS B2B',
+    'WhatsApp Business Platform',
+    'Customer Data Platform (CDP)',
     'Pagamentos',
     'Fintech',
     'E-commerce',
-    'Product Discovery',
-    'OKRs',
-    'Product Strategy',
   ],
 };
 
@@ -52,12 +57,11 @@ export const certifications = [
 ];
 
 export const tools = [
-  'Mixpanel', 'Metabase', 'PowerBI', 'Snowflake', 'BigQuery', 'Google Cloud Platform',
-  'Google Analytics', 'Figma', 'FigJam', 'Miro', 'Jira', 'Jira Advanced Roadmaps', 'Trello',
-  'Gitlab/Github', 'Mural', 'MS-Project', 'Confluence', 'Notion', 'Hotjar', 'Adjust', 'Postman',
-  'Firebase Remote Config', 'Smartlook', 'Zeplin', 'Maze', 'Typeform', 'Survey Monkey', 'Lovable',
-  'Cursor', 'Openclaw', 'Whatsapp', 'Supabase', 'Claude', 'Gemini', 'ChatGPT', 'Perplexity', 'GROK',
-  'Clarity',
+  'Claude', 'ChatGPT', 'Gemini', 'Grok', 'Perplexity', 'Cursor', 'Lovable', 'OpenClaw', 'Supabase',
+  'SQL', 'BigQuery', 'Snowflake', 'Metabase', 'Power BI', 'Mixpanel', 'Google Analytics', 'Hotjar', 'Microsoft Clarity',
+  'Smartlook', 'Adjust', 'Firebase Remote Config', 'Google Cloud Platform (GCP)', 'GitHub', 'GitLab', 'Postman',
+  'Jira', 'Jira Advanced Roadmaps', 'Confluence', 'Notion', 'Trello', 'MS Project', 'Miro', 'Mural',
+  'Figma', 'FigJam', 'Zeplin', 'Maze', 'Typeform', 'SurveyMonkey', 'WhatsApp',
 ];
 
 export const testimonialLinks = {
@@ -78,3 +82,5 @@ export type Lang = (typeof langs)[number];
 export const homePath: Record<Lang, string> = { pt: '/', en: '/en/', es: '/es/' };
 export const cvPath: Record<Lang, string> = { pt: '/cv/', en: '/en/cv/', es: '/es/cv/' };
 export const htmlLang: Record<Lang, string> = { pt: 'pt-BR', en: 'en', es: 'es' };
+export const ogLocale: Record<Lang, string> = { pt: 'pt_BR', en: 'en_US', es: 'es_ES' };
+export const ogSite: Record<Lang, string> = { pt: '/og/site.png', en: '/og/site-en.png', es: '/og/site-es.png' };

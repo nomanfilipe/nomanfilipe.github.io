@@ -1,8 +1,9 @@
 ---
+import '@fontsource-variable/inter/index.css';
 import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
-import { site, htmlLang, type Lang } from '../i18n/shared';
+import { site, htmlLang, ogLocale, ogSite, type Lang } from '../i18n/shared';
 import type { Content } from '../i18n/types';
 
 interface Props {
@@ -26,7 +27,7 @@ const {
   description,
   alternates,
   isHome = false,
-  ogImage = '/og/site.png',
+  ogImage = ogSite[Astro.props.t.lang],
   type = 'website',
   publishedTime,
   noindex = false,
@@ -54,9 +55,6 @@ const alt = alternates ? (Object.entries(alternates) as [Lang, string][]) : [];
     <link rel="alternate" type="text/plain" title="llms.txt" href="/llms.txt" />
     <link rel="me" href={site.linkedin} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&display=swap" />
     <link rel="sitemap" href="/sitemap-index.xml" />
 
     <meta property="og:type" content={type} />
@@ -67,7 +65,9 @@ const alt = alternates ? (Object.entries(alternates) as [Lang, string][]) : [];
     <meta property="og:image" content={ogUrl} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:locale" content={htmlLang[lang].replace('-', '_')} />
+    <meta property="og:image:alt" content={title} />
+    <meta property="og:locale" content={ogLocale[lang]} />
+    {alt.filter(([l]) => l !== lang).map(([l]) => <meta property="og:locale:alternate" content={ogLocale[l]} />)}
     {type === 'profile' && <meta property="profile:first_name" content="Luiz Filipe" />}
     {type === 'profile' && <meta property="profile:last_name" content="Noman" />}
     {publishedTime && <meta property="article:published_time" content={publishedTime} />}
