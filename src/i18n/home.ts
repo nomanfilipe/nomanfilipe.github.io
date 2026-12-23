@@ -107,7 +107,7 @@ const pt: HomeContent = {
             wins: [
               '**Plataforma de IA:** desenvolvimento de assistente conversacional que cria, otimiza e testa multiagentes, multi-LLM com roteamento de modelos por complexidade, follow-up, governança de IA com métricas de qualidade, observabilidade e LGPD.',
               '**Análise de conversas com IA:** desenvolvi a funcionalidade que minera todas as conversas, agrupa por tema (clusterização), classifica em categorias e subcategorias e destaca as que precisam de atenção. No encerramento ou no transbordo, a IA gera um resumo com motivo do contato, sentimento do cliente e próximos passos. Esse resumo vira memória: na interação seguinte, o agente já conhece o último contato e continua de onde parou.',
-              '**Projetos com a Meta:** entreguei a Conversation Orchestration API (orquestração de conversas) e o WhatsApp Payments (pagamento dentro da conversa), que renderam **US$ 100 mil** em incentivo da Meta. Também lidero o projeto do Meta Business Agent.',
+              '**Projetos com a Meta:** Conversation Orchestration API (orquestração de conversas) e o WhatsApp Payments (pagamento dentro da conversa), que renderam **US$ 100 mil** em incentivo da Meta.',
               '**Novos canais:** liderei o lançamento do RCS e do Telegram na plataforma omnichannel, com disparo e atendimento conversacional.',
             ],
           },
@@ -326,7 +326,7 @@ const en: HomeContent = {
             wins: [
               '**AI platform:** development of a conversational assistant that builds, optimizes and tests multi-agents, multi-LLM with model routing by complexity, follow-up, AI governance with quality metrics, observability and LGPD compliance.',
               '**AI conversation analytics:** I developed the feature that mines every conversation, groups them by topic (clustering), classifies them into categories and subcategories and flags the ones that need attention. At closing or handoff, AI generates a summary with contact reason, customer sentiment and next steps. That summary becomes memory: in the next interaction, the agent already knows the last contact and picks up where it left off.',
-              '**Meta projects:** I delivered the Conversation Orchestration API and WhatsApp Payments (in-chat payments), which earned **US$100,000** in incentives from Meta. I also lead the Meta Business Agent project.',
+              '**Meta projects:** Conversation Orchestration API (conversation orchestration) and WhatsApp Payments (in-chat payments), which earned **US$100,000** in incentives from Meta.',
               '**New channels:** I led the launch of RCS and Telegram on the omnichannel platform, for outbound and conversational messaging.',
             ],
           },
@@ -545,7 +545,7 @@ const es: HomeContent = {
             wins: [
               '**Plataforma de IA:** desarrollo de asistente conversacional que crea, optimiza y prueba multiagentes, multi-LLM con enrutamiento de modelos por complejidad, follow-up, gobernanza de IA con métricas de calidad, observabilidad y LGPD.',
               '**Análisis de conversaciones con IA:** desarrollé la funcionalidad que mina todas las conversaciones, las agrupa por tema (clusterización), las clasifica en categorías y subcategorías y destaca las que necesitan atención. Al cierre o en la transferencia, la IA genera un resumen con motivo del contacto, sentimiento del cliente y próximos pasos. Ese resumen se convierte en memoria: en la siguiente interacción, el agente ya conoce el último contacto y continúa desde donde quedó.',
-              '**Proyectos con Meta:** entregué la Conversation Orchestration API (orquestación de conversaciones) y WhatsApp Payments (pago dentro de la conversación), que generaron **US$ 100 mil** en incentivos de Meta. También lidero el proyecto de Meta Business Agent.',
+              '**Proyectos con Meta:** Conversation Orchestration API (orquestación de conversaciones) y WhatsApp Payments (pago dentro de la conversación), que generaron **US$ 100 mil** en incentivos de Meta.',
               '**Nuevos canales:** lideré el lanzamiento de RCS y Telegram en la plataforma omnicanal, con envíos masivos y atención conversacional.',
             ],
           },
