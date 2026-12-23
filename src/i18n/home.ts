@@ -95,7 +95,7 @@ const pt: HomeContent = {
             text: 'Liderei a squad de Inteligência Artificial, Integrações e Automações, responsável pelo WOZ, motor de agentes de IA generativa da Octadesk.',
             wins: [
               '**WOZ 4:** concebi a nova geração do motor, com arquitetura de prompt único, tool calling nativo (function calling), RAG com embeddings e banco vetorial, engenharia de contexto, guardrails e memória de sessão: **+30 p.p.** na taxa de resolução e **−35%** no custo mensal do produto.',
-              '**Tarefas automatizadas:** evoluí a funcionalidade em que o agente coleta dados na conversa e consulta sistemas externos via API.',
+              '**Tarefas automatizadas:** evoluí a funcionalidade para que o agente identifique intenções, colete dados na conversa, armazene em variáveis e se integre a qualquer sistema externo via API.',
               '**CDP:** desenvolvi a Customer Data Platform interna, com motor de score e segmentação de clientes.',
             ],
           },
@@ -314,7 +314,7 @@ const en: HomeContent = {
             text: 'I led the Artificial Intelligence, Integrations and Automation squad, responsible for WOZ, Octadesk’s generative AI agent engine.',
             wins: [
               '**WOZ 4:** I designed the new generation of the engine, with a single-prompt architecture, native tool calling (function calling), RAG with embeddings and a vector database, context engineering, guardrails and session memory: **+30 p.p.** in resolution rate and **−35%** in the product’s monthly cost.',
-              '**Automated tasks:** I evolved the feature in which the agent collects data in the conversation and queries external systems through APIs.',
+              '**Automated tasks:** I evolved the feature so the agent identifies intents, collects data in the conversation, stores it in variables and integrates with any external system through APIs.',
               '**CDP:** I developed the internal Customer Data Platform, with a scoring and customer segmentation engine.',
             ],
           },
@@ -533,7 +533,7 @@ const es: HomeContent = {
             text: 'Lideré el squad de Inteligencia Artificial, Integraciones y Automatizaciones, responsable de WOZ, el motor de agentes de IA generativa de Octadesk.',
             wins: [
               '**WOZ 4:** diseñé la nueva generación del motor, con arquitectura de prompt único, tool calling nativo (function calling), RAG con embeddings y base de datos vectorial, ingeniería de contexto, guardrails y memoria de sesión: **+30 p.p.** en la tasa de resolución y **−35%** en el costo mensual del producto.',
-              '**Tareas automatizadas:** evolucioné la funcionalidad en la que el agente recopila datos en la conversación y consulta sistemas externos vía API.',
+              '**Tareas automatizadas:** evolucioné la funcionalidad para que el agente identifique intenciones, recopile datos en la conversación, los guarde en variables y se integre con cualquier sistema externo vía API.',
               '**CDP:** desarrollé la Customer Data Platform interna, con motor de score y segmentación de clientes.',
             ],
           },
