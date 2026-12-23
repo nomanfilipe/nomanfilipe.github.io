@@ -86,7 +86,7 @@ const pt: HomeContent = {
         period: '2026 – hoje',
         place: 'São Paulo, híbrido',
         role: 'AI Domain Product Lead, domínio Cross',
-        text: 'SaaS B2B de atendimento conversacional e BSP oficial da Meta. Entrei à frente de uma squad e, em oito meses, assumi o domínio Cross inteiro, com interface direta com o C-Level.',
+        text: 'SaaS B2B de atendimento conversacional e BSP oficial da Meta.',
         steps: [
           {
             period: 'Jan/2026 – Ago/2026',
@@ -305,7 +305,7 @@ const en: HomeContent = {
         period: '2026 – now',
         place: 'São Paulo, hybrid',
         role: 'AI Domain Product Lead, Cross domain',
-        text: 'B2B conversational customer service SaaS and official Meta BSP. I joined leading one squad and, eight months later, took over the entire Cross domain, with direct access to the C-level.',
+        text: 'B2B conversational customer service SaaS and official Meta BSP.',
         steps: [
           {
             period: 'Jan 2026 – Aug 2026',
@@ -524,7 +524,7 @@ const es: HomeContent = {
         period: '2026 – hoy',
         place: 'São Paulo, híbrido',
         role: 'AI Domain Product Lead, dominio Cross',
-        text: 'SaaS B2B de atención conversacional y BSP oficial de Meta. Entré al frente de un squad y, en ocho meses, asumí el dominio Cross completo, con interlocución directa con el C-Level.',
+        text: 'SaaS B2B de atención conversacional y BSP oficial de Meta.',
         steps: [
           {
             period: 'Ene/2026 – Ago/2026',
