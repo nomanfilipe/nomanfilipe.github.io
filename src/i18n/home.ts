@@ -182,7 +182,7 @@ const pt: HomeContent = {
           { role: 'Product Manager', when: 'Fev – Set 2019' },
         ],
         scope:
-          'Do 0 a 1 da startup de tecnologia do Cartão de TODOS à direção de todo o portfólio digital do grupo. Área de produto montada do zero, com 25 pessoas.',
+          'Do 0 a 1 da startup de tecnologia do Cartão de TODOS à direção de todo o portfólio digital e ao faturamento de 7 dígitos. Área de produto montada do zero, com 25 pessoas, incluindo QA.',
         winsTitle: 'Entregas que liderei',
         wins: [
           {
@@ -394,7 +394,7 @@ const en: HomeContent = {
           { role: 'Product Manager', when: 'Feb – Sep 2019' },
         ],
         scope:
-          'From the 0 to 1 of Cartão de TODOS’ technology startup to leading the group’s entire digital portfolio. Product organization built from scratch, with 25 people.',
+          'From the 0 to 1 of Cartão de TODOS’ technology startup to leading the entire digital portfolio and reaching 7-digit revenue. Product organization built from scratch, with 25 people, including QA.',
         winsTitle: 'Results I led',
         wins: [
           {
@@ -606,7 +606,7 @@ const es: HomeContent = {
           { role: 'Product Manager', when: 'Feb – Sep 2019' },
         ],
         scope:
-          'Del 0 a 1 de la startup de tecnología de Cartão de TODOS a la dirección de todo el portafolio digital del grupo. Área de producto armada desde cero, con 25 personas.',
+          'Del 0 a 1 de la startup de tecnología de Cartão de TODOS a la dirección de todo el portafolio digital y a la facturación de 7 dígitos. Área de producto armada desde cero, con 25 personas, incluido QA.',
         winsTitle: 'Entregas que lideré',
         wins: [
           {
