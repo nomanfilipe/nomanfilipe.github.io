@@ -804,6 +804,15 @@ button {
   background: var(--accent-soft);
   color: var(--accent-ink);
 }
+/* O que o agente resolve: sem ordem, então sem traços e sem destaque no último */
+.agent-flow--tasks li::after {
+  display: none;
+}
+.agent-flow--tasks li:last-child {
+  border-color: var(--line);
+  background: var(--wash);
+  color: var(--text);
+}
 .agent-metrics {
   grid-area: metrics;
   margin: 0;
@@ -857,6 +866,11 @@ button {
     left: 20px;
     width: 1px;
     height: 10px;
+  }
+  .agent-flow--tasks {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 8px;
   }
   .agent-metrics {
     padding: 18px 0 0;

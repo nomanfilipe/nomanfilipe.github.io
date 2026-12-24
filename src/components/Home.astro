@@ -203,9 +203,16 @@ const icon = {
                 <h3>{a.title}</h3>
                 <p>{a.text}</p>
               </div>
-              <ol class="agent-flow" aria-label={h.agents.flowLabel}>
-                {a.flow.map((step) => <li>{step}</li>)}
-              </ol>
+              {a.flow && (
+                <ol class="agent-flow" aria-label={h.agents.flowLabel}>
+                  {a.flow.map((step) => <li>{step}</li>)}
+                </ol>
+              )}
+              {a.tasks && (
+                <ul class="agent-flow agent-flow--tasks" aria-label={h.agents.tasksLabel}>
+                  {a.tasks.map((task) => <li>{task}</li>)}
+                </ul>
+              )}
               <dl class="agent-metrics">
                 {a.metrics.map((m) => (
                   <div>
