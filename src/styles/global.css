@@ -754,6 +754,12 @@ button {
   background: var(--paper);
   box-shadow: var(--shadow);
 }
+.agent-card--plain {
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas:
+    'main'
+    'flow';
+}
 .agent-main {
   grid-area: main;
 }

@@ -198,7 +198,7 @@ const icon = {
       <ul class="agent-list">
         {
           h.agents.items.map((a) => (
-            <li class="agent-card">
+            <li class:list={['agent-card', !a.metrics?.length && 'agent-card--plain']}>
               <div class="agent-main">
                 <h3>{a.title}</h3>
                 <p>{a.text}</p>
@@ -213,14 +213,16 @@ const icon = {
                   {a.tasks.map((task) => <li>{task}</li>)}
                 </ul>
               )}
-              <dl class="agent-metrics">
-                {a.metrics.map((m) => (
-                  <div>
-                    <dt>{m.label}</dt>
-                    <dd>{m.value}</dd>
-                  </div>
-                ))}
-              </dl>
+              {a.metrics?.length && (
+                <dl class="agent-metrics">
+                  {a.metrics.map((m) => (
+                    <div>
+                      <dt>{m.label}</dt>
+                      <dd>{m.value}</dd>
+                    </div>
+                  ))}
+                </dl>
+              )}
             </li>
           ))
         }
