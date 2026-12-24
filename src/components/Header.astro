@@ -17,7 +17,7 @@ const path = Astro.url.pathname;
 const hasPosts = (await getPosts()).length > 0;
 const links = [
   { href: `${base}#trajetoria`, label: n.journey },
-  { href: `${base}#cases`, label: n.cases },
+  { href: `${base}#agentes`, label: n.cases },
   ...(hasPosts ? [{ href: '/blog/', label: n.blog, current: path.startsWith('/blog') }] : []),
   { href: `${base}#contato`, label: n.contact },
 ];

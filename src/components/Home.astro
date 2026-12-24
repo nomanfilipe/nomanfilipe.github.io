@@ -189,6 +189,38 @@ const icon = {
     </div>
   </section>
 
+  <section class="section section--tight" id="agentes" aria-labelledby="agentes-h">
+    <div class="wrap">
+      <header class="section-head">
+        <h2 id="agentes-h">{h.agents.title}</h2>
+        <p>{h.agents.intro}</p>
+      </header>
+      <ul class="agent-list">
+        {
+          h.agents.items.map((a) => (
+            <li class="agent-card">
+              <div class="agent-main">
+                <h3>{a.title}</h3>
+                <p>{a.text}</p>
+              </div>
+              <ol class="agent-flow" aria-label={h.agents.flowLabel}>
+                {a.flow.map((step) => <li>{step}</li>)}
+              </ol>
+              <dl class="agent-metrics">
+                {a.metrics.map((m) => (
+                  <div>
+                    <dt>{m.label}</dt>
+                    <dd>{m.value}</dd>
+                  </div>
+                ))}
+              </dl>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+
   <section class="section section--tight" id="cases" aria-labelledby="cases-h">
     <div class="wrap">
       <header class="section-head">
@@ -201,9 +233,9 @@ const icon = {
             const img = caseImages[c.key];
             return (
               <li class="case-card">
-                <img src={img.src} width={img.width} height={img.height} alt="" loading="lazy" decoding="async" />
+                <h3 class="case-title">{c.title}</h3>
+                <img class="case-img" src={img.src} width={img.width} height={img.height} alt="" loading="lazy" decoding="async" />
                 <div class="case-body">
-                  <h3>{c.title}</h3>
                   <p>{c.text}</p>
                   {c.link && (
                     <a class="case-link" href={c.link} target="_blank" rel="noopener">
