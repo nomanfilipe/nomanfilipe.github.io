@@ -26,6 +26,9 @@ export type Passage = {
 
 export type HomeCase = { key: 'cotacao' | 'voos' | 'danfe'; title: string; text: string; link?: string };
 
+/** Agentes de IA feitos na Octadesk: o caminho da conversa e o resultado medido. */
+export type HomeAgent = { title: string; text: string; flow: string[]; metrics: { value: string; label: string }[] };
+
 export type HomeContent = {
   role: string;
   pitch: string;
@@ -34,6 +37,7 @@ export type HomeContent = {
   /** O que ele faz, em quatro frases, sem números (os números ficam na trajetória). */
   value: { title: string; items: { title: string; text: string }[] };
   journey: { title: string; intro: string; winsLabel: string; climbLabel: string; items: Passage[] };
+  agents: { title: string; intro: string; flowLabel: string; items: HomeAgent[] };
   cases: { title: string; intro: string; visit: string; items: HomeCase[] };
   education: {
     title: string;
@@ -95,7 +99,6 @@ const pt: HomeContent = {
             text: 'Liderei a squad de Inteligência Artificial, Integrações e Automações, responsável pelo WOZ, motor de agentes de IA generativa da Octadesk.',
             wins: [
               '**WOZ 4:** concebi a nova geração do motor, com arquitetura de prompt único, tool calling nativo (function calling), RAG com embeddings e banco vetorial, engenharia de contexto, guardrails e memória de sessão: **+30 p.p.** na taxa de resolução e **−35%** no custo mensal do produto.',
-              '**Agente SDR para o segmento educacional:** desenvolvi o agente que atende o lead desde a captação, após campanha na Meta, passando por pré-qualificação e follow-up, até a inscrição no vestibular, com retorno da conversão para a API da Meta (Conversions API): **+19%** de inscrições e média de **1.000 atendimentos por dia**.',
               '**Tarefas automatizadas:** evoluí a funcionalidade para que o agente identifique intenções, colete dados na conversa, armazene em variáveis e se integre a qualquer sistema externo via API.',
               '**CDP:** entrega do Customer Data Platform (CDP) interno, com motor de score.',
             ],
@@ -221,6 +224,22 @@ const pt: HomeContent = {
       },
     ],
   },
+  agents: {
+    title: 'Agentes de IA em produção',
+    intro: 'Agentes que desenvolvi na Octadesk, com resultado medido.',
+    flowLabel: 'Etapas do atendimento',
+    items: [
+      {
+        title: 'Agente SDR para o segmento educacional',
+        text: 'Atende o lead que chega da campanha na Meta e conduz a conversa até a inscrição no vestibular. A conversão volta para a API da Meta (Conversions API).',
+        flow: ['Lead da campanha Meta', 'Pré-qualificação', 'Follow-up', 'Inscrição no vestibular', 'Conversão na Meta'],
+        metrics: [
+          { value: '+19%', label: 'de inscrições' },
+          { value: '1.000', label: 'atendimentos por dia, em média' },
+        ],
+      },
+    ],
+  },
   cases: {
     title: 'AI Cases',
     intro: 'Projetos próprios com IA: da ideia ao produto no ar em dias.',
@@ -315,7 +334,6 @@ const en: HomeContent = {
             text: 'I led the Artificial Intelligence, Integrations and Automation squad, responsible for WOZ, Octadesk’s generative AI agent engine.',
             wins: [
               '**WOZ 4:** I designed the new generation of the engine, with a single-prompt architecture, native tool calling (function calling), RAG with embeddings and a vector database, context engineering, guardrails and session memory: **+30 p.p.** in resolution rate and **−35%** in the product’s monthly cost.',
-              '**SDR agent for education:** I developed the agent that handles the lead from capture after a Meta campaign, through pre-qualification and follow-up, to the university entrance exam enrollment, sending the conversion back to Meta’s Conversions API: **+19%** enrollments, averaging **1,000 conversations a day**.',
               '**Automated tasks:** I evolved the feature so the agent identifies intents, collects data in the conversation, stores it in variables and integrates with any external system through APIs.',
               '**CDP:** delivery of the internal Customer Data Platform (CDP), with a scoring engine.',
             ],
@@ -441,6 +459,22 @@ const en: HomeContent = {
       },
     ],
   },
+  agents: {
+    title: 'AI agents in production',
+    intro: 'Agents I developed at Octadesk, with measured results.',
+    flowLabel: 'Conversation stages',
+    items: [
+      {
+        title: 'SDR agent for education',
+        text: 'Handles the lead coming from a Meta campaign and carries the conversation through to the university entrance exam enrollment. The conversion is sent back to Meta’s Conversions API.',
+        flow: ['Lead from a Meta campaign', 'Pre-qualification', 'Follow-up', 'Entrance exam enrollment', 'Conversion sent to Meta'],
+        metrics: [
+          { value: '+19%', label: 'enrollments' },
+          { value: '1,000', label: 'conversations a day on average' },
+        ],
+      },
+    ],
+  },
   cases: {
     title: 'AI Cases',
     intro: 'Side projects with AI: from idea to live product in days.',
@@ -535,7 +569,6 @@ const es: HomeContent = {
             text: 'Lideré el squad de Inteligencia Artificial, Integraciones y Automatizaciones, responsable de WOZ, el motor de agentes de IA generativa de Octadesk.',
             wins: [
               '**WOZ 4:** diseñé la nueva generación del motor, con arquitectura de prompt único, tool calling nativo (function calling), RAG con embeddings y base de datos vectorial, ingeniería de contexto, guardrails y memoria de sesión: **+30 p.p.** en la tasa de resolución y **−35%** en el costo mensual del producto.',
-              '**Agente SDR para el sector educativo:** desarrollé el agente que atiende al lead desde la captación, tras una campaña en Meta, pasando por la precalificación y el follow-up, hasta la inscripción en el examen de admisión, con el retorno de la conversión a la API de Meta (Conversions API): **+19%** de inscripciones y un promedio de **1.000 atenciones por día**.',
               '**Tareas automatizadas:** evolucioné la funcionalidad para que el agente identifique intenciones, recopile datos en la conversación, los guarde en variables y se integre con cualquier sistema externo vía API.',
               '**CDP:** entrega de la Customer Data Platform (CDP) interna, con motor de score.',
             ],
@@ -657,6 +690,22 @@ const es: HomeContent = {
             text: 'Respondí por alcance, cronograma, presupuesto, riesgos y calidad de los proyectos, con la gestión de stakeholders y de la relación con los clientes.',
             wins: [],
           },
+        ],
+      },
+    ],
+  },
+  agents: {
+    title: 'Agentes de IA en producción',
+    intro: 'Agentes que desarrollé en Octadesk, con resultados medidos.',
+    flowLabel: 'Etapas de la atención',
+    items: [
+      {
+        title: 'Agente SDR para el sector educativo',
+        text: 'Atiende al lead que llega de la campaña en Meta y conduce la conversación hasta la inscripción en el examen de admisión. La conversión vuelve a la API de Meta (Conversions API).',
+        flow: ['Lead de la campaña en Meta', 'Precalificación', 'Follow-up', 'Inscripción al examen', 'Conversión en Meta'],
+        metrics: [
+          { value: '+19%', label: 'de inscripciones' },
+          { value: '1.000', label: 'atenciones por día, en promedio' },
         ],
       },
     ],
