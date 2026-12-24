@@ -55,17 +55,16 @@ const pt: Content = {
         company: 'Octadesk (grupo LWSA)',
         location: 'São Paulo – SP (híbrido)',
         period: 'Set/2026 – Atual',
-        paragraphs: ['SaaS B2B de atendimento conversacional e BSP oficial da Meta. Desde setembro, com escopo ampliado, lidero todo o domínio Cross: além de Inteligência Artificial (WOZ), integrações e automações, os pods Meta e Canais.'],
+        paragraphs: ['Lidero o domínio Cross, com quatro pods: Inteligência Artificial (WOZ), integrações e automações, Meta e canais. Respondo por visão, estratégia de produto, roadmap e go-to-market (GTM) em um SaaS B2B de atendimento conversacional, BSP oficial da Meta.'],
         groups: [
           {
             title: 'Entregas e resultados',
             items: [
-              'Respondo por visão, estratégia de produto, roadmap e go-to-market (GTM), com pods multidisciplinares de produto, design e engenharia e interface direta com o C-Level.',
-              'Entreguei a Conversation Orchestration API (orquestração de conversas) e o WhatsApp Payments (pagamento dentro da conversa), que renderam **US$ 100 mil** em incentivo da Meta. Também lidero o projeto do Meta Business Agent.',
-              'Liderei a criação da plataforma de IA com assistente conversacional que cria, otimiza e testa multiagentes, com integrações HTTPS, MCP Client e Server, follow-up, BYOK, multi-LLM e roteamento de LLMs por complexidade.',
-              'Desenvolvi a análise de conversas com IA (conversation analytics): minera, agrupa por tema e categoriza todas as conversas e destaca as que precisam de atenção. O resumo final, com motivo do contato, sentimento e próximos passos, vira memória do agente na interação seguinte.',
-              'Liderei o lançamento do RCS e do Telegram na plataforma omnichannel, com disparo e atendimento conversacional.',
-              'Evoluo o motor de IA com reranking e busca híbrida, fine-tuning, testes A/B de prompts e modelos e human-in-the-loop, com governança de IA, observabilidade de LLMs e LGPD.',
+              'Entreguei a Conversation Orchestration API (orquestração de conversas) e o WhatsApp Payments (pagamento dentro da conversa), que renderam **US$ 100 mil** em incentivo da Meta.',
+              'Liderei o desenvolvimento da plataforma de IA: assistente conversacional que cria, otimiza e testa multiagentes, com multi-LLM, roteamento de modelos por complexidade, follow-up e governança de IA com métricas de qualidade, observabilidade e LGPD.',
+              'Desenvolvi a análise de conversas com IA (conversation analytics): agrupa por tema (clusterização), classifica e identifica o sentimento do cliente. O resumo, com motivo do contato e próximos passos, vira memória do agente na interação seguinte.',
+              'Liderei a implementação do RCS e do Telegram na plataforma omnichannel, com disparo e atendimento conversacional.',
+              'Evoluo o motor de IA com reranking e busca híbrida, fine-tuning, testes A/B de prompts e modelos e human-in-the-loop.',
             ],
           },
         ],
@@ -75,14 +74,18 @@ const pt: Content = {
         company: 'Octadesk (grupo LWSA)',
         location: 'São Paulo – SP (híbrido)',
         period: 'Jan/2026 – Ago/2026',
-        paragraphs: ['Liderei a squad de Inteligência Artificial, Integrações e Automações, responsável pelo WOZ, motor de agentes de IA generativa.'],
+        paragraphs: ['Liderei a squad de Inteligência Artificial, Integrações e Automações, responsável pelo WOZ, motor de agentes de IA generativa, e desenvolvi quatro agentes de IA em produção.'],
         groups: [
           {
             title: 'Entregas e resultados',
             items: [
-              'Concebi e liderei o WOZ 4, nova geração do motor: **+30 p.p.** na taxa de resolução de conversas e **−35%** no custo mensal do produto. Troquei uma cadeia de micro-prompts por prompt único com tool calling nativo (function calling), RAG com embeddings e banco vetorial, guardrails e memória de sessão.',
-              'Evoluí as tarefas automatizadas, em que o agente coleta dados na conversa e consulta sistemas externos via API.',
-              'Desenvolvi o CDP (Customer Data Platform) interno, com motor de score e segmentação de clientes.',
+              'WOZ 4: concebi a nova geração do motor, com prompt único, tool calling nativo (function calling), RAG com embeddings e banco vetorial, engenharia de contexto, guardrails e memória de sessão. **+30 p.p.** na taxa de resolução e redução de **35%** no custo mensal do produto.',
+              'Agente SDR para o segmento educacional: do lead da campanha na Meta à inscrição no vestibular, com pré-qualificação, follow-up e retorno da conversão pela Conversions API. **+19%** de inscrições e média de **1.000 atendimentos por dia**.',
+              'Agente de pós-venda para varejo, integrado à VTEX: segunda via de boleto, nota fiscal, status do pagamento, rastreio e abertura de tickets a partir do pedido. NPS **+85** e **+50%** de resolução E2E (ponta a ponta).',
+              'Agente de compras para varejo: concierge que recomenda produtos conforme o pedido do cliente e monta o carrinho com as escolhas e quantidades.',
+              'Agente SDR de pré-qualificação de leads, integrado ao HubSpot: registra a oportunidade no CRM, busca horários, faz o agendamento e entrega um resumo estruturado ao consultor.',
+              'Tarefas automatizadas: evoluí a funcionalidade para que o agente identifique intenções, colete dados na conversa e se integre a qualquer sistema externo via API.',
+              'CDP: entreguei o Customer Data Platform interno, com motor de score.',
             ],
           },
         ],
@@ -92,18 +95,18 @@ const pt: Content = {
         company: 'Loja do Mecânico',
         location: 'Barueri – SP',
         period: 'Mar/2024 – Out/2025',
-        paragraphs: ['Maior e-commerce de máquinas e ferramentas do Brasil, com operação omnichannel (site, app, lojas físicas, PDV e televendas). Defini a estratégia dos canais digitais e liderei **14 pessoas** (PMs, POs e UX/UI Designers), com roadmap guiado por OKRs, product discovery e gestão de CAPEX e OPEX.'],
+        paragraphs: ['Respondi pela estratégia de produto dos canais digitais e omnichannel (e-commerce, app, lojas físicas, PDV e televendas) do maior e-commerce de máquinas e ferramentas do Brasil. Liderei **14 pessoas** (PMs, POs e UX/UI Designers), com roadmap guiado por OKRs e gestão de CAPEX e OPEX.'],
         groups: [
           {
             title: 'Entregas e resultados',
             items: [
-              'Liderei o lançamento de assistente de IA conversacional com PLN (NLP) e IA generativa: **+5 p.p.** de conversão da página de produto ao carrinho.',
-              'Liderei a refatoração do fluxo de pagamentos do e-commerce: **+5 p.p.** em cartão de crédito e **R$ 1,2 milhão** a menos em chargeback (de 2024 para 2025).',
-              'Liderei a criação de ficha técnica com IA que classifica produtos, extrai e padroniza os dados do catálogo: **R$ 900 mil por ano** de economia com solução terceira e **28%** menos tempo de cadastro.',
-              'Liderei o desenvolvimento de motor de crédito próprio, que aumentou em **30%** as vendas B2B.',
-              'Liderei a implantação da recuperação de carrinhos abandonados via WhatsApp (CRM): **5 p.p.** de conversão e **+400%** de receita.',
-              'Liderei o lançamento de avaliações de produtos com fotos, vídeos e resumos gerados por IA: **+316%** de avaliações por mês.',
-              'Liderei a unificação dos dados cross-channel no projeto de Martech: **−10%** nos custos de marketing.',
+              'CRM no WhatsApp: liderei a recuperação de carrinhos abandonados, com **5 p.p.** de conversão e **+400%** de receita.',
+              'Crédito B2B: liderei o desenvolvimento do motor de crédito próprio, que aumentou as vendas B2B em **30%**.',
+              'Pagamentos: liderei a refatoração do fluxo de pagamentos do e-commerce, com **+5 p.p.** em cartão de crédito e **R$ 1,2 milhão** a menos em chargeback.',
+              'Catálogo com IA: liderei a criação da ficha técnica que classifica produtos, extrai e padroniza dados, com **R$ 900 mil por ano** de economia e **28%** menos tempo de cadastro.',
+              'IA conversacional: liderei o lançamento do assistente com PLN (NLP) e IA generativa na página de produto, com **+5 p.p.** de conversão para o carrinho.',
+              'Avaliações com IA: liderei reviews com fotos, vídeos e resumos gerados por IA, com **+316%** de avaliações por mês.',
+              'Martech: liderei a unificação dos dados cross-channel, com redução de **10%** nos custos de marketing.',
             ],
           },
         ],
@@ -117,9 +120,9 @@ const pt: Content = {
           {
             title: 'Entregas e resultados',
             items: [
-              'Liderei a estratégia de prevenção a fraudes (antifraude): **−52%** no chargeback aprovado pela mesa manual e **−0,1 p.p.** ao ano no chargeback.',
-              'Liderei times multidisciplinares que elevaram a conciliação de recebíveis de **50% para 84%**.',
-              'Consolidei a área de produtos financeiros e gerenciei o backlog e o roadmap do ERP B2B da companhia (BSeller, JV com PetLove).',
+              'Antifraude: liderei a prevenção a fraudes, com redução de **52%** no chargeback aprovado pela mesa manual.',
+              'Conciliação: liderei os times que elevaram a conciliação de recebíveis de **50% para 84%**.',
+              'Consolidei a área de produtos financeiros, unindo pagamentos, processos e equipes, e conduzi o roadmap do ERP B2B da companhia (BSeller).',
             ],
           },
         ],
@@ -129,16 +132,15 @@ const pt: Content = {
         company: 'Mais TODOS (Grupo Cartão de TODOS)',
         location: 'Ribeirão Preto – SP',
         period: 'Nov/2020 – Mai/2023',
-        paragraphs: ['Startup de tecnologia do Grupo Cartão de TODOS. Cheguei a CPO (Chief Product Officer) em menos de dois anos no grupo. Respondi por toda a linha de produtos digitais e por uma área de **25 pessoas** (PMs, POs, QA, UX, UI, UX Writing e UX Research).'],
+        paragraphs: ['Dirigi todo o portfólio digital do Grupo Cartão de TODOS. Cheguei a CPO (Chief Product Officer) em menos de dois anos e levei a área de produto a **25 pessoas** (PMs, POs, QA, UX, UI, UX Writing e UX Research).'],
         groups: [
           {
             title: 'Entregas e resultados',
             items: [
-              'Liderei a criação do SuperApp Cartão de TODOS (wallet B2C), do zero a mais de **5 milhões de usuários** e **20 milhões** de beneficiários, integrado ao ERP de saúde das clínicas, com **500 mil+** consultas agendadas por mês e resultados de exames no app.',
-              'Liderei o desenvolvimento do gateway de pagamentos com certificação PCI-DSS e motor de recorrência inteligente, que transaciona **10 dígitos por ano**.',
-              'Liderei a criação da plataforma de lojistas, com cashback closed loop, private label e POS, conectada por APIs a parceiros como Raia Drogasil, Ultragaz, TIM e AWIN.',
-              'Liderei o desenvolvimento do motor de crédito B2C para procedimentos médicos e odontológicos (**~R$ 10 milhões por ano**), com múltiplos parceiros.',
-              'Liderei o desenvolvimento dos bancos digitais PF e PJ via BaaS (Banking as a Service) e portais B2B e B2B2C para lojistas e unidades de negócio.',
+              'SuperApp: liderei a criação da wallet B2C Cartão de TODOS, do zero a **5 milhões de usuários**, integrada ao ERP de saúde, com mais de **500 mil** consultas agendadas por mês.',
+              'Pagamentos: liderei o desenvolvimento do gateway com certificação PCI-DSS e do motor de recorrência, que transaciona **10 dígitos por ano**.',
+              'Cashback e fidelidade: liderei a plataforma de lojistas, com cashback closed loop, private label e POS, conectada por APIs a parceiros como Raia Drogasil, Ultragaz e TIM.',
+              'Crédito e banking: liderei o desenvolvimento do motor de crédito B2C para procedimentos médicos e odontológicos (cerca de **R$ 10 milhões por ano**) e das contas digitais PF e PJ via BaaS (Banking as a Service).',
             ],
           },
         ],
@@ -153,8 +155,7 @@ const pt: Content = {
             title: 'Entregas e resultados',
             items: [
               'Fiz o 0 a 1 da startup, da ideação ao mercado: base do crescimento de **zero a 7 dígitos** de faturamento em 2 anos.',
-              'Contratei e liderei o time de produto e estruturei a esteira de discovery e delivery.',
-              'Defini estratégias de personalização e fidelização e implantei métricas de satisfação (F4P, CSAT e NPS).',
+              'Contratei e liderei o time de produto, estruturei discovery e delivery e implantei métricas de CSAT e NPS.',
             ],
           },
         ],
@@ -168,7 +169,7 @@ const pt: Content = {
           {
             title: 'Entregas e resultados',
             items: [
-              'Defini a visão de produto, gerenciei e priorizei o backlog e conduzi product discovery e lean inception com stakeholders de negócio e times ágeis.',
+              'Defini a visão de produto e conduzi product discovery e lean inception, alinhando negócio e times ágeis.',
             ],
           },
         ],
@@ -182,8 +183,7 @@ const pt: Content = {
           {
             title: 'Entregas e resultados',
             items: [
-              'Gerenciei projetos de software de ponta a ponta (escopo, cronograma, orçamento, riscos e qualidade) nos segmentos industrial, alimentos, gás, segurança e saúde, com clientes como PifPaf, Promed e Gasox.',
-              'Conduzi a gestão de stakeholders e o relacionamento com os clientes.',
+              'Conduzi projetos de software de ponta a ponta (escopo, cronograma, orçamento, riscos e qualidade) para indústria, alimentos, gás, segurança e saúde, com clientes como PifPaf, Promed e Gasox.',
             ],
           },
         ],
@@ -197,7 +197,7 @@ const pt: Content = {
           {
             title: 'Entregas e resultados',
             items: [
-              'Fiz a análise de sistemas, desenhei módulos personalizados para cada cliente e coordenei testes, homologação e entrega.',
+              'Desenhei módulos sob medida para cada cliente e coordenei testes, homologação e entrega.',
             ],
           },
         ],

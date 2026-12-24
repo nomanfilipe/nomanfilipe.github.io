@@ -53,6 +53,36 @@ for (const [page, name] of pdfs) {
 }
 server.close();
 
+// O Chrome só grava o título nas propriedades do PDF. Aqui entram autor, assunto e palavras-chave, tirados das
+// meta tags da página: é o que alguns ATS e ferramentas de IA leem antes do texto. Atualização incremental: o
+// arquivo original fica intacto e o novo bloco de propriedades vai no fim, como prevê o padrão PDF.
+const meta = (html, name) =>
+  (html.match(new RegExp(`<meta name="${name}" content="([^"]*)"`))?.[1] ?? '')
+    .replace(/&quot;|&#34;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
+const pdfText = (s) => `<FEFF${[...Buffer.from(s, 'utf16le').swap16()].map((b) => b.toString(16).padStart(2, '0')).join('')}>`;
+for (const [page, name] of pdfs) {
+  const file = join(dist, name);
+  const pdf = readFileSync(file);
+  const raw = pdf.toString('latin1');
+  const tail = raw.slice(raw.lastIndexOf('trailer'));
+  const [size, root, info, prev] = [/\/Size (\d+)/, /\/Root (\d+ \d+ R)/, /\/Info (\d+) 0 R/, /startxref\s+(\d+)/].map((r) => tail.match(r)?.[1]);
+  const at = info ? raw.indexOf(`\n${info} 0 obj\n<<`) : -1;
+  if (!size || !root || !prev || at < 0) {
+    console.warn(`[cv-pdf] ${name}: propriedades não atualizadas (estrutura do PDF mudou).`);
+    continue;
+  }
+  const html = readFileSync(join(dist, page, 'index.html'), 'utf8');
+  const start = raw.indexOf('<<', at) + 2;
+  const fields = raw.slice(start, raw.indexOf('>>\nendobj', start));
+  const extra = [['Author', 'author'], ['Subject', 'description'], ['Keywords', 'keywords']]
+    .map(([key, tag]) => `/${key} ${pdfText(meta(html, tag))}`)
+    .join('\n');
+  const object = `\n${info} 0 obj\n<<${fields}\n${extra}>>\nendobj\n`;
+  const offset = pdf.length + 1;
+  const xref = `xref\n${info} 1\n${String(offset).padStart(10, '0')} 00000 n \ntrailer\n<</Size ${size}\n/Root ${root}\n/Info ${info} 0 R\n/Prev ${prev}>>\nstartxref\n${pdf.length + object.length}\n%%EOF\n`;
+  writeFileSync(file, Buffer.concat([pdf, Buffer.from(object + xref, 'latin1')]));
+}
+
 for (const [page, name] of pdfs) {
   writeFileSync(
     join(dist, page, 'index.html'),

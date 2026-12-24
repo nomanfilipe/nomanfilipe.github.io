@@ -40,7 +40,7 @@ const pt: Extra = {
       { label: 'Especialidades', value: 'Agentes de IA e IA generativa, SaaS conversacional, pagamentos e crédito, dados e CDP, e-commerce' },
       { label: 'Trajetória', value: '10+ anos, 40+ projetos liderados, 5M+ usuários impactados' },
       { label: 'Formação', value: 'Pós em IA (UFV), MBA em IA e Data Science (PUC-RS), Sistemas de Informação (UFVJM)' },
-      { label: 'Localização', value: 'Bebedouro – SP, Brasil' },
+      { label: 'Localização', value: 'Ribeirão Preto – SP, Brasil' },
       { label: 'Idiomas', value: 'Português (nativo), inglês (intermediário avançado) e espanhol (intermediário)' },
     ],
   },
@@ -68,7 +68,7 @@ const pt: Extra = {
     description: 'Currículo completo: AI Product Lead e Head de Produto com experiência em IA generativa, agentes de IA, LLMs, pagamentos e liderança de produto.',
     summaryTitle: 'Resumo profissional',
     summary:
-      'AI Product Lead e Head de Produto com mais de 10 anos de experiência em SaaS conversacional, fintech, saúde e e-commerce de alto volume. Lidero produtos de IA generativa da estratégia à operação: agentes de IA com LLMs, RAG, tool calling e MCP, com guardrails, evals, observabilidade e custo de inferência sob controle. Experiência sólida em pagamentos, crédito, dados (CDP), integrações e automações. Estruturei áreas de produto do zero, liderei times de até 25 pessoas e entrego resultado medido em conversão, receita e custo.',
+      'AI Product Lead e Head de Produto com mais de 10 anos de experiência em gestão de produtos: SaaS conversacional, fintech, saúde, e-commerce e marketplace de alto volume. Atualmente lidero o domínio Cross da Octadesk (LWSA): agentes de IA, integrações e automações, a parceria com a Meta e os novos canais. Levo IA generativa da estratégia à operação, com agentes em produção baseados em LLMs, RAG, tool calling e MCP, com guardrails, evals, observabilidade e governança. Montei times do zero, liderei até 25 pessoas e entrego produto com resultado medido em conversão, receita e custo.',
     experienceTitle: 'Experiência profissional',
     educationTitle: 'Formação acadêmica',
     certsTitle: 'Certificações',
@@ -76,7 +76,7 @@ const pt: Extra = {
     skillsTitle: 'Competências',
     toolsTitle: 'Ferramentas',
     languagesTitle: 'Idiomas',
-    location: 'Bebedouro – SP, Brasil',
+    location: 'Ribeirão Preto – SP, Brasil',
   },
 };
 
@@ -98,7 +98,7 @@ const en: Extra = {
       { label: 'Expertise', value: 'AI agents and generative AI, conversational SaaS, payments and credit, data and CDP, e-commerce' },
       { label: 'Track record', value: '10+ years, 40+ led projects, 5M+ impacted users' },
       { label: 'Education', value: 'Postgraduate in AI (UFV), MBA in AI and Data Science (PUC-RS), Information Systems (UFVJM)' },
-      { label: 'Location', value: 'Bebedouro – SP, Brazil' },
+      { label: 'Location', value: 'Ribeirão Preto – SP, Brazil' },
       { label: 'Languages', value: 'Portuguese (native), English (upper intermediate) and Spanish (intermediate)' },
     ],
   },
@@ -126,7 +126,7 @@ const en: Extra = {
     description: 'Full resume: AI Product Lead and Head of Product experienced in generative AI, AI agents, LLMs, payments and product leadership.',
     summaryTitle: 'Professional summary',
     summary:
-      'AI Product Lead and Head of Product with more than 10 years of experience in conversational SaaS, fintech, healthcare and high-volume e-commerce. I lead generative AI products from strategy to operation: AI agents built on LLMs, RAG, tool calling and MCP, with guardrails, evals, observability and inference cost under control. Solid background in payments, credit, data (CDP), integrations and automation. I have built product organizations from scratch, led teams of up to 25 people and deliver results measured in conversion, revenue and cost.',
+      'AI Product Lead and Head of Product with more than 10 years of experience in product management: conversational SaaS, fintech, healthcare, and high-volume e-commerce and marketplaces. I currently lead the Cross domain at Octadesk (LWSA): AI agents, integrations and automation, the Meta partnership and new channels. I take generative AI from strategy to operation, with agents in production built on LLMs, RAG, tool calling and MCP, with guardrails, evals, observability and governance. I have built teams from the ground up, led up to 25 people and ship products with results measured in conversion, revenue and cost.',
     experienceTitle: 'Professional experience',
     educationTitle: 'Education',
     certsTitle: 'Certifications',
@@ -134,7 +134,7 @@ const en: Extra = {
     skillsTitle: 'Skills',
     toolsTitle: 'Tools',
     languagesTitle: 'Languages',
-    location: 'Bebedouro – SP, Brazil',
+    location: 'Ribeirão Preto – SP, Brazil',
   },
 };
 
@@ -156,7 +156,7 @@ const es: Extra = {
       { label: 'Especialidades', value: 'Agentes de IA e IA generativa, SaaS conversacional, pagos y crédito, datos y CDP, e-commerce' },
       { label: 'Trayectoria', value: '10+ años, 40+ proyectos liderados, 5M+ usuarios impactados' },
       { label: 'Formación', value: 'Posgrado en IA (UFV), MBA en IA y Data Science (PUC-RS), Sistemas de Información (UFVJM)' },
-      { label: 'Ubicación', value: 'Bebedouro – SP, Brasil' },
+      { label: 'Ubicación', value: 'Ribeirão Preto – SP, Brasil' },
       { label: 'Idiomas', value: 'Portugués (nativo), inglés (intermedio avanzado) y español (intermedio)' },
     ],
   },
@@ -184,7 +184,7 @@ const es: Extra = {
     description: 'CV completo: AI Product Lead y Head de Producto con experiencia en IA generativa, agentes de IA, LLMs, pagos y liderazgo de producto.',
     summaryTitle: 'Resumen profesional',
     summary:
-      'AI Product Lead y Head de Producto con más de 10 años de experiencia en SaaS conversacional, fintech, salud y e-commerce de alto volumen. Lidero productos de IA generativa de la estrategia a la operación: agentes de IA con LLMs, RAG, tool calling y MCP, con guardrails, evals, observabilidad y costo de inferencia bajo control. Sólida experiencia en pagos, crédito, datos (CDP), integraciones y automatizaciones. Estructuré áreas de producto desde cero, lideré equipos de hasta 25 personas y entrego resultados medidos en conversión, ingresos y costo.',
+      'AI Product Lead y Head de Producto con más de 10 años de experiencia en gestión de productos: SaaS conversacional, fintech, salud, e-commerce y marketplace de alto volumen. Actualmente lidero el dominio Cross de Octadesk (LWSA): agentes de IA, integraciones y automatizaciones, la alianza con Meta y los nuevos canales. Llevo la IA generativa de la estrategia a la operación, con agentes en producción basados en LLMs, RAG, tool calling y MCP, con guardrails, evals, observabilidad y gobernanza. Armé equipos desde cero, lideré hasta 25 personas y entrego productos con resultados medidos en conversión, ingresos y costo.',
     experienceTitle: 'Experiencia profesional',
     educationTitle: 'Formación académica',
     certsTitle: 'Certificaciones',
@@ -192,7 +192,7 @@ const es: Extra = {
     skillsTitle: 'Competencias',
     toolsTitle: 'Herramientas',
     languagesTitle: 'Idiomas',
-    location: 'Bebedouro – SP, Brasil',
+    location: 'Ribeirão Preto – SP, Brasil',
   },
 };
 

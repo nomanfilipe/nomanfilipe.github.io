@@ -55,17 +55,16 @@ const en: Content = {
         company: 'Octadesk (LWSA group)',
         location: 'São Paulo – SP (hybrid)',
         period: 'Sep/2026 – Present',
-        paragraphs: ['B2B conversational customer service SaaS and official Meta BSP. Since September, with a broader scope, I lead the entire Cross domain: on top of Artificial Intelligence (WOZ), integrations and automation, the Meta and Channels pods.'],
+        paragraphs: ['I lead the Cross domain, with four pods: Artificial Intelligence (WOZ), integrations and automation, Meta and channels. I own vision, product strategy, roadmap and go-to-market (GTM) at a B2B conversational customer service SaaS and official Meta BSP.'],
         groups: [
           {
             title: 'Key achievements',
             items: [
-              'Own vision, product strategy, roadmap and go-to-market (GTM), with cross-functional pods of product, design and engineering and direct access to the C-level.',
-              'Delivered the Conversation Orchestration API and WhatsApp Payments (in-chat payments), which earned **US$100,000** in incentives from Meta. Also lead the Meta Business Agent project.',
-              'Led the creation of the AI platform with a conversational assistant that builds, optimizes and tests multi-agents, with HTTPS integrations, MCP Client and Server, follow-up, BYOK, multi-LLM and LLM routing by complexity.',
-              'Developed AI conversation analytics: it mines every conversation, clusters by topic, categorizes and flags the ones that need attention. The final summary, with contact reason, sentiment and next steps, becomes agent memory in the next interaction.',
-              'Led the launch of RCS and Telegram on the omnichannel platform, for outbound and conversational messaging.',
-              'Drive the AI engine forward with reranking and hybrid search, fine-tuning, A/B testing of prompts and models and human-in-the-loop, with AI governance, LLM observability and LGPD (Brazil’s data protection law).',
+              'Delivered the Conversation Orchestration API and WhatsApp Payments (in-chat payments), which earned **US$100,000** in incentives from Meta.',
+              'Led the development of the AI platform: a conversational assistant that builds, optimizes and tests multi-agents, with multi-LLM, model routing by complexity, follow-up and AI governance with quality metrics, observability and LGPD (Brazil’s data protection law).',
+              'Developed AI conversation analytics: groups conversations by topic (clustering), classifies them and identifies customer sentiment. The summary, with contact reason and next steps, becomes the agent’s memory in the next interaction.',
+              'Led the implementation of RCS and Telegram on the omnichannel platform, for outbound and conversational messaging.',
+              'Drive the AI engine forward with reranking and hybrid search, fine-tuning, A/B testing of prompts and models and human-in-the-loop.',
             ],
           },
         ],
@@ -75,14 +74,18 @@ const en: Content = {
         company: 'Octadesk (LWSA group)',
         location: 'São Paulo – SP (hybrid)',
         period: 'Jan/2026 – Aug/2026',
-        paragraphs: ['Led the Artificial Intelligence, Integrations and Automation squad, responsible for WOZ, the generative AI agent engine.'],
+        paragraphs: ['Led the Artificial Intelligence, Integrations and Automation squad, responsible for WOZ, the generative AI agent engine, and developed four AI agents in production.'],
         groups: [
           {
             title: 'Key achievements',
             items: [
-              'Designed and led WOZ 4, the new generation of the engine: **+30 p.p.** in conversation resolution rate and **−35%** in the product’s monthly cost. Replaced a chain of micro-prompts with a single prompt with native tool calling (function calling), RAG with embeddings and a vector database, guardrails and session memory.',
-              'Evolved the automated tasks, in which the agent collects data in the conversation and queries external systems through APIs.',
-              'Developed the internal CDP (Customer Data Platform), with a scoring and customer segmentation engine.',
+              'WOZ 4: designed the new generation of the engine, with a single prompt, native tool calling (function calling), RAG with embeddings and a vector database, context engineering, guardrails and session memory. **+30 p.p.** in resolution rate and a **35%** reduction in the product’s monthly cost.',
+              'SDR agent for education: from the Meta campaign lead to the university entrance exam enrollment, with pre-qualification, follow-up and the conversion sent back through the Conversions API. **+19%** enrollments and an average of **1,000 conversations a day**.',
+              'Post-sale agent for retail, integrated with VTEX: duplicate bank slips, invoices, payment status, tracking and ticket creation from the order. NPS **+85** and **+50%** E2E (end-to-end) resolution.',
+              'Shopping agent for retail: a concierge that recommends products based on the customer’s request and builds the cart from their choices and quantities.',
+              'SDR agent for lead pre-qualification, integrated with HubSpot: logs the deal in the CRM, checks availability, books the meeting and hands a structured summary to the consultant.',
+              'Automated tasks: evolved the feature so the agent identifies intents, collects data in the conversation and integrates with any external system through APIs.',
+              'CDP: delivered the internal Customer Data Platform, with a scoring engine.',
             ],
           },
         ],
@@ -92,18 +95,18 @@ const en: Content = {
         company: 'Loja do Mecânico',
         location: 'Barueri – SP',
         period: 'Mar/2024 – Oct/2025',
-        paragraphs: ['Brazil’s largest e-commerce for machines and tools, with an omnichannel operation (site, app, physical stores, POS and telesales). Defined the digital channels strategy and led **14 people** (PMs, POs and UX/UI Designers), with an OKR-driven roadmap, product discovery and CAPEX and OPEX management.'],
+        paragraphs: ['Owned product strategy for the digital and omnichannel channels (e-commerce, app, physical stores, POS and telesales) of Brazil’s largest machinery and tools e-commerce. Led **14 people** (PMs, POs and UX/UI Designers), with an OKR-driven roadmap and CAPEX and OPEX management.'],
         groups: [
           {
             title: 'Key achievements',
             items: [
-              'Led the launch of a conversational AI assistant with NLP and generative AI: **+5 p.p.** in product page to cart conversion.',
-              'Led the refactoring of the e-commerce payment flow: **+5 p.p.** in credit card payments and **R$ 1.2 million** less in chargebacks (2024 to 2025).',
-              'Led the creation of an AI product spec sheet that classifies products and extracts and standardizes catalog data: **R$ 900,000 per year** saved on a third-party solution and **28%** less registration time.',
-              'Led the development of a proprietary credit engine that increased B2B sales by **30%**.',
-              'Led the rollout of abandoned cart recovery via WhatsApp (CRM): **5 p.p.** conversion and **+400%** in revenue.',
-              'Led the launch of product reviews with photos, videos and AI-generated summaries: **+316%** reviews per month.',
-              'Led the unification of cross-channel data in the Martech project: **−10%** in marketing costs.',
+              'CRM on WhatsApp: led the rollout of abandoned cart recovery, with **5 p.p.** conversion and **+400%** revenue.',
+              'B2B credit: led the development of the in-house credit engine, which increased B2B sales by **30%**.',
+              'Payments: led the refactoring of the e-commerce payment flow, with **+5 p.p.** in credit card payments and **R$ 1.2 million** less in chargebacks.',
+              'AI catalog: led the creation of the product data sheet that classifies products and extracts and standardizes data, with **R$ 900,000 per year** in savings and **28%** less registration time.',
+              'Conversational AI: led the launch of the NLP and generative AI assistant on product pages, with **+5 p.p.** conversion to cart.',
+              'AI-powered reviews: led the launch of reviews with photos, videos and AI-generated summaries, with **+316%** reviews per month.',
+              'Martech: led the unification of cross-channel data, with a **10%** reduction in marketing costs.',
             ],
           },
         ],
@@ -117,9 +120,9 @@ const en: Content = {
           {
             title: 'Key achievements',
             items: [
-              'Led the fraud prevention strategy: **−52%** in chargebacks approved by manual review and **−0.1 p.p.** per year in chargebacks.',
-              'Led cross-functional teams that raised receivables reconciliation from **50% to 84%**.',
-              'Consolidated the financial products area and managed the backlog and roadmap of the company’s B2B ERP (BSeller, JV with PetLove).',
+              'Fraud prevention: led the anti-fraud strategy, with a **52%** reduction in chargebacks approved by manual review.',
+              'Reconciliation: led the teams that raised receivables reconciliation from **50% to 84%**.',
+              'Consolidated the financial products area, bringing together payments, processes and teams, and drove the roadmap of the company’s B2B ERP (BSeller).',
             ],
           },
         ],
@@ -129,16 +132,15 @@ const en: Content = {
         company: 'Mais TODOS (Grupo Cartão de TODOS)',
         location: 'Ribeirão Preto – SP',
         period: 'Nov/2020 – May/2023',
-        paragraphs: ['Technology startup of the Cartão de TODOS Group. Became CPO in less than two years in the group. Owned the entire digital product line and a **25-person** area (PMs, POs, QA, UX, UI, UX Writing and UX Research).'],
+        paragraphs: ['Directed the entire digital portfolio of the Cartão de TODOS Group. Became CPO in less than two years and grew the product organization to **25 people** (PMs, POs, QA, UX, UI, UX Writing and UX Research).'],
         groups: [
           {
             title: 'Key achievements',
             items: [
-              'Led the creation of the Cartão de TODOS SuperApp (B2C wallet), from zero to more than **5 million users** and **20 million** beneficiaries, integrated with the clinics’ healthcare ERP, with **500,000+** appointments booked per month and exam results in the app.',
-              'Led the development of a PCI-DSS certified payment gateway and a smart recurring payments engine that processes **10-digit amounts per year**.',
-              'Led the creation of the merchant platform, with closed-loop cashback, private label and POS, connected through APIs to partners such as Raia Drogasil, Ultragaz, TIM and AWIN.',
-              'Led the development of a B2C credit engine for medical and dental procedures (**~R$ 10 million per year**), with multiple partners.',
-              'Led the development of digital banks for individuals and companies via BaaS (Banking as a Service) and B2B and B2B2C portals for merchants and business units.',
+              'SuperApp: led the creation of the Cartão de TODOS B2C wallet, from zero to **5 million users**, integrated with the healthcare ERP, with more than **500,000** appointments booked per month.',
+              'Payments: led the development of the PCI-DSS certified gateway and the recurring payments engine, which processes **10-digit amounts per year**.',
+              'Cashback and loyalty: led the merchant platform, with closed-loop cashback, private label and POS, connected through APIs to partners such as Raia Drogasil, Ultragaz and TIM.',
+              'Credit and banking: led the development of the B2C credit engine for medical and dental procedures (about **R$ 10 million per year**) and of personal and business digital accounts via BaaS (Banking as a Service).',
             ],
           },
         ],
@@ -153,8 +155,7 @@ const en: Content = {
             title: 'Key achievements',
             items: [
               'Took the startup from 0 to 1, from ideation to market: the foundation for growth from **zero to 7 digits** in revenue in 2 years.',
-              'Hired and led the product team and structured the discovery and delivery pipeline.',
-              'Defined personalization and loyalty strategies and implemented satisfaction metrics (F4P, CSAT and NPS).',
+              'Hired and led the product team, structured the discovery and delivery pipeline and implemented satisfaction metrics (CSAT and NPS).',
             ],
           },
         ],
@@ -168,7 +169,7 @@ const en: Content = {
           {
             title: 'Key achievements',
             items: [
-              'Defined the product vision, managed and prioritized the backlog and ran product discovery and lean inception with business stakeholders and agile teams.',
+              'Defined the product vision and ran product discovery and lean inception, aligning business and agile teams.',
             ],
           },
         ],
@@ -182,8 +183,7 @@ const en: Content = {
           {
             title: 'Key achievements',
             items: [
-              'Managed software projects end to end (scope, schedule, budget, risk and quality) in the industrial, food, gas, security and healthcare segments, with clients such as PifPaf, Promed and Gasox.',
-              'Handled stakeholder management and client relationships.',
+              'Ran end-to-end software projects (scope, schedule, budget, risk and quality) for the industrial, food, gas, security and healthcare segments, with clients such as PifPaf, Promed and Gasox.',
             ],
           },
         ],
@@ -197,7 +197,7 @@ const en: Content = {
           {
             title: 'Key achievements',
             items: [
-              'Performed systems analysis, designed custom modules for each client and coordinated testing, acceptance and delivery.',
+              'Designed custom modules for each client and coordinated testing, acceptance and delivery.',
             ],
           },
         ],
