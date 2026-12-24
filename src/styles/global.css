@@ -735,159 +735,66 @@ button {
   line-height: 1.65;
 }
 
-/* ---------- Agentes de IA em produção ---------- */
-.agent-list {
-  display: grid;
-  gap: 20px;
+/* ---------- Agentes de IA, dentro do card da Octadesk ---------- */
+.agents {
+  margin-top: 28px;
 }
-.agent-card {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  grid-template-areas:
-    'main metrics'
-    'flow flow';
-  align-items: center;
-  gap: 22px 36px;
-  padding: 28px 32px;
-  border: 1px solid var(--line);
-  border-radius: 20px;
-  background: var(--paper);
-  box-shadow: var(--shadow);
-}
-.agent-card--plain {
-  grid-template-columns: minmax(0, 1fr);
-  grid-template-areas:
-    'main'
-    'flow';
-}
-.agent-main {
-  grid-area: main;
-}
-.agent-main h3 {
-  font-size: 20px;
+.agents-title {
+  font-size: 17.5px;
   font-weight: 650;
   letter-spacing: -0.015em;
 }
-.agent-main p {
-  margin-top: 8px;
-  max-width: 62ch;
-  color: var(--muted);
-  font-size: 16px;
-  line-height: 1.6;
+.agent-grid {
+  margin-top: 14px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 12px;
 }
-.agent-flow {
-  grid-area: flow;
-  margin: 0;
-  padding: 20px 0 0;
-  border-top: 1px solid var(--line);
-  list-style: none;
+.agent-card {
   display: flex;
-  flex-wrap: wrap;
-  gap: 8px 14px;
+  flex-direction: column;
+  padding: 18px 20px;
+  border-radius: 14px;
+  background: var(--tone-soft);
 }
-.agent-flow li {
-  position: relative;
-  padding: 6px 12px;
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  background: var(--wash);
-  color: var(--text);
-  font-size: 13.5px;
-  font-weight: 550;
+.agent-card h5 {
+  color: var(--ink);
+  font-size: 16px;
+  font-weight: 650;
+  letter-spacing: -0.01em;
   line-height: 1.3;
 }
-.agent-flow li:not(:last-child)::after {
-  content: '';
-  position: absolute;
-  top: 50%;
-  right: -12px;
-  width: 10px;
-  height: 1px;
-  background: var(--line-strong);
-}
-.agent-flow li:last-child {
-  border-color: transparent;
-  background: var(--accent-soft);
-  color: var(--accent-ink);
-}
-/* O que o agente resolve: sem ordem, então sem traços e sem destaque no último */
-.agent-flow--tasks li::after {
-  display: none;
-}
-.agent-flow--tasks li:last-child {
-  border-color: var(--line);
-  background: var(--wash);
+.agent-card p {
+  margin-top: 6px;
   color: var(--text);
+  font-size: 14.5px;
+  line-height: 1.55;
 }
 .agent-metrics {
-  grid-area: metrics;
-  margin: 0;
-  padding-left: 36px;
-  border-left: 1px solid var(--line);
+  margin-top: auto;
+  padding-top: 14px;
   display: flex;
-  gap: 32px;
+  gap: 22px;
 }
 .agent-metrics div {
   display: flex;
   flex-direction: column-reverse;
   justify-content: flex-end;
-  min-width: 120px;
 }
 .agent-metrics dd {
   margin: 0;
-  color: var(--accent);
-  font-size: clamp(32px, 3.6vw, 42px);
-  font-weight: 650;
-  letter-spacing: -0.035em;
-  line-height: 1.05;
+  color: var(--tone);
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
 }
 .agent-metrics dt {
-  margin-top: 6px;
-  max-width: 16ch;
+  margin-top: 2px;
   color: var(--muted);
-  font-size: 14px;
-  line-height: 1.4;
-}
-@media (max-width: 860px) {
-  .agent-card {
-    grid-template-columns: minmax(0, 1fr);
-    grid-template-areas:
-      'main'
-      'flow'
-      'metrics';
-    gap: 20px;
-    padding: 22px 20px;
-  }
-  /* No celular as etapas descem uma por linha, ligadas por um traço vertical */
-  .agent-flow {
-    padding-top: 0;
-    border-top: 0;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 10px;
-  }
-  .agent-flow li:not(:last-child)::after {
-    top: 100%;
-    right: auto;
-    left: 20px;
-    width: 1px;
-    height: 10px;
-  }
-  .agent-flow--tasks {
-    flex-direction: row;
-    flex-wrap: wrap;
-    gap: 8px;
-  }
-  .agent-metrics {
-    padding: 18px 0 0;
-    border-left: 0;
-    border-top: 1px solid var(--line);
-    gap: 24px;
-  }
-  .agent-metrics div {
-    flex: 1;
-    min-width: 0;
-  }
+  font-size: 13px;
+  line-height: 1.3;
 }
 
 /* ---------- AI Cases ---------- */

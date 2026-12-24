@@ -113,6 +113,29 @@ const icon = {
                   ))}
                 </ol>
               )}
+              {p.agents && (
+                <div class="agents" id="agentes">
+                  <h4 class="agents-title">{p.agents.title}</h4>
+                  <ul class="agent-grid">
+                    {p.agents.items.map((ag) => (
+                      <li class="agent-card">
+                        <h5>{ag.title}</h5>
+                        <p>{ag.text}</p>
+                        {ag.metrics && (
+                          <dl class="agent-metrics">
+                            {ag.metrics.map((m) => (
+                              <div>
+                                <dt>{m.label}</dt>
+                                <dd>{m.value}</dd>
+                              </div>
+                            ))}
+                          </dl>
+                        )}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
               {p.steps && (
                 <ol class="steps">
                   {p.steps.map((s) => (
@@ -184,47 +207,6 @@ const icon = {
               </li>
             );
           })
-        }
-      </ul>
-    </div>
-  </section>
-
-  <section class="section section--tight" id="agentes" aria-labelledby="agentes-h">
-    <div class="wrap">
-      <header class="section-head">
-        <h2 id="agentes-h">{h.agents.title}</h2>
-        <p>{h.agents.intro}</p>
-      </header>
-      <ul class="agent-list">
-        {
-          h.agents.items.map((a) => (
-            <li class:list={['agent-card', !a.metrics?.length && 'agent-card--plain']}>
-              <div class="agent-main">
-                <h3>{a.title}</h3>
-                <p>{a.text}</p>
-              </div>
-              {a.flow && (
-                <ol class="agent-flow" aria-label={h.agents.flowLabel}>
-                  {a.flow.map((step) => <li>{step}</li>)}
-                </ol>
-              )}
-              {a.tasks && (
-                <ul class="agent-flow agent-flow--tasks" aria-label={h.agents.tasksLabel}>
-                  {a.tasks.map((task) => <li>{task}</li>)}
-                </ul>
-              )}
-              {a.metrics?.length && (
-                <dl class="agent-metrics">
-                  {a.metrics.map((m) => (
-                    <div>
-                      <dt>{m.label}</dt>
-                      <dd>{m.value}</dd>
-                    </div>
-                  ))}
-                </dl>
-              )}
-            </li>
-          ))
         }
       </ul>
     </div>

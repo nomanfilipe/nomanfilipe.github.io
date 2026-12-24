@@ -13,6 +13,8 @@ export type Passage = {
   text: string;
   wins?: string[];
   /** Evolução de cargos dentro da empresa, do primeiro ao último. */
+  /** Agentes de IA em produção, mostrados dentro do card da empresa. */
+  agents?: { title: string; items: HomeAgent[] };
   steps?: {
     /** Vazio quando a data exata do cargo não foi informada. */
     period?: string;
@@ -26,17 +28,8 @@ export type Passage = {
 
 export type HomeCase = { key: 'cotacao' | 'voos' | 'danfe'; title: string; text: string; link?: string };
 
-/** Agentes de IA feitos na Octadesk: o caminho da conversa e o resultado medido. */
-export type HomeAgent = {
-  title: string;
-  text: string;
-  /** Etapas em sequência (aparecem ligadas). */
-  flow?: string[];
-  /** O que o agente resolve, sem ordem. */
-  tasks?: string[];
-  /** Resultados medidos; o card fica sem a coluna de números quando não há. */
-  metrics?: { value: string; label: string }[];
-};
+/** Agente de IA em produção: o que faz e, quando houver, o resultado medido. */
+export type HomeAgent = { title: string; text: string; metrics?: { value: string; label: string }[] };
 
 export type HomeContent = {
   role: string;
@@ -46,7 +39,6 @@ export type HomeContent = {
   /** O que ele faz, em quatro frases, sem números (os números ficam na trajetória). */
   value: { title: string; items: { title: string; text: string }[] };
   journey: { title: string; intro: string; winsLabel: string; climbLabel: string; items: Passage[] };
-  agents: { title: string; intro: string; flowLabel: string; tasksLabel: string; items: HomeAgent[] };
   cases: { title: string; intro: string; visit: string; items: HomeCase[] };
   education: {
     title: string;
@@ -100,6 +92,31 @@ const pt: HomeContent = {
         place: 'São Paulo, híbrido',
         role: 'AI Domain Product Lead, domínio Cross',
         text: 'SaaS B2B de atendimento conversacional e BSP oficial da Meta.',
+        agents: {
+          title: 'Agentes de IA em produção',
+          items: [
+            {
+              title: 'Agente SDR para o segmento educacional',
+              text: 'Atende o lead da campanha na Meta, faz pré-qualificação e follow-up e conduz até a inscrição no vestibular, com a conversão devolvida para a Conversions API da Meta.',
+              metrics: [
+                { value: '+19%', label: 'de inscrições' },
+                { value: '1.000', label: 'atendimentos por dia' },
+              ],
+            },
+            {
+              title: 'Agente de pós-venda para varejo',
+              text: 'Primeiro atendimento integrado à VTEX: segunda via de boleto, nota fiscal, status do pagamento e rastreio. Quando há problema, abre o ticket na Octadesk com o pedido e os produtos.',
+              metrics: [
+                { value: '+85', label: 'NPS' },
+                { value: '+50%', label: 'de resolução E2E' },
+              ],
+            },
+            {
+              title: 'Agente de compras para varejo',
+              text: 'Concierge que recomenda produtos conforme o pedido do cliente e monta o carrinho com as escolhas e as quantidades.',
+            },
+          ],
+        },
         steps: [
           {
             period: 'Jan/2026 – Ago/2026',
@@ -233,37 +250,6 @@ const pt: HomeContent = {
       },
     ],
   },
-  agents: {
-    title: 'Agentes de IA em produção',
-    intro: 'Agentes que desenvolvi na Octadesk, com resultado medido.',
-    flowLabel: 'Etapas do atendimento',
-    tasksLabel: 'O que o agente resolve',
-    items: [
-      {
-        title: 'Agente SDR para o segmento educacional',
-        text: 'Atende o lead que chega da campanha na Meta e conduz a conversa até a inscrição no vestibular. A conversão volta para a API da Meta (Conversions API).',
-        flow: ['Lead da campanha Meta', 'Pré-qualificação', 'Follow-up', 'Inscrição no vestibular', 'Conversão na Meta'],
-        metrics: [
-          { value: '+19%', label: 'de inscrições' },
-          { value: '1.000', label: 'atendimentos por dia, em média' },
-        ],
-      },
-      {
-        title: 'Agente de pós-venda para varejo',
-        text: 'Agente de primeiro atendimento integrado à VTEX. Resolve as dúvidas de pós-venda na conversa e, quando há problema, abre o ticket na Octadesk a partir do pedido e dos produtos selecionados.',
-        tasks: ['Segunda via de boleto', 'Nota fiscal', 'Status do pagamento', 'Rastreio da compra', 'Ticket na Octadesk'],
-        metrics: [
-          { value: '+85', label: 'NPS' },
-          { value: '+50%', label: 'de resolução E2E (ponta a ponta)' },
-        ],
-      },
-      {
-        title: 'Agente de compras para varejo',
-        text: 'Atua como concierge: recomenda produtos de acordo com o que o cliente pede e, a partir das escolhas e das quantidades, monta o carrinho de compras.',
-        flow: ['Pedido do cliente', 'Recomendação de produtos', 'Escolha e quantidade', 'Carrinho montado'],
-      },
-    ],
-  },
   cases: {
     title: 'AI Cases',
     intro: 'Projetos próprios com IA: da ideia ao produto no ar em dias.',
@@ -350,6 +336,31 @@ const en: HomeContent = {
         place: 'São Paulo, hybrid',
         role: 'AI Domain Product Lead, Cross domain',
         text: 'B2B conversational customer service SaaS and official Meta BSP.',
+        agents: {
+          title: 'AI agents in production',
+          items: [
+            {
+              title: 'SDR agent for education',
+              text: 'Handles leads from Meta campaigns, pre-qualifies and follows up, and carries them through to the entrance exam enrollment, sending the conversion back to Meta’s Conversions API.',
+              metrics: [
+                { value: '+19%', label: 'enrollments' },
+                { value: '1,000', label: 'conversations a day' },
+              ],
+            },
+            {
+              title: 'Post-sale agent for retail',
+              text: 'First-contact agent integrated with VTEX: duplicate boletos, invoices, payment status and order tracking. When something is wrong, it opens a ticket in Octadesk with the order and products.',
+              metrics: [
+                { value: '+85', label: 'NPS' },
+                { value: '+50%', label: 'E2E resolution' },
+              ],
+            },
+            {
+              title: 'Shopping agent for retail',
+              text: 'A concierge that recommends products based on the customer’s request and builds the cart from their choices and quantities.',
+            },
+          ],
+        },
         steps: [
           {
             period: 'Jan 2026 – Aug 2026',
@@ -483,37 +494,6 @@ const en: HomeContent = {
       },
     ],
   },
-  agents: {
-    title: 'AI agents in production',
-    intro: 'Agents I developed at Octadesk, with measured results.',
-    flowLabel: 'Conversation stages',
-    tasksLabel: 'What the agent handles',
-    items: [
-      {
-        title: 'SDR agent for education',
-        text: 'Handles the lead coming from a Meta campaign and carries the conversation through to the university entrance exam enrollment. The conversion is sent back to Meta’s Conversions API.',
-        flow: ['Lead from a Meta campaign', 'Pre-qualification', 'Follow-up', 'Entrance exam enrollment', 'Conversion sent to Meta'],
-        metrics: [
-          { value: '+19%', label: 'enrollments' },
-          { value: '1,000', label: 'conversations a day on average' },
-        ],
-      },
-      {
-        title: 'Post-sale agent for retail',
-        text: 'First-contact agent integrated with VTEX. It answers post-sale questions in the conversation and, when something is wrong, opens a ticket in Octadesk from the order and the selected products.',
-        tasks: ['Duplicate boleto', 'Invoice (NF-e)', 'Payment status', 'Order tracking', 'Ticket in Octadesk'],
-        metrics: [
-          { value: '+85', label: 'NPS' },
-          { value: '+50%', label: 'end-to-end (E2E) resolution' },
-        ],
-      },
-      {
-        title: 'Shopping agent for retail',
-        text: 'Works as a concierge: recommends products based on what the customer asks for and, from their choices and quantities, builds the shopping cart.',
-        flow: ['Customer request', 'Product recommendations', 'Choice and quantity', 'Cart built'],
-      },
-    ],
-  },
   cases: {
     title: 'AI Cases',
     intro: 'Side projects with AI: from idea to live product in days.',
@@ -600,6 +580,31 @@ const es: HomeContent = {
         place: 'São Paulo, híbrido',
         role: 'AI Domain Product Lead, dominio Cross',
         text: 'SaaS B2B de atención conversacional y BSP oficial de Meta.',
+        agents: {
+          title: 'Agentes de IA en producción',
+          items: [
+            {
+              title: 'Agente SDR para el sector educativo',
+              text: 'Atiende al lead de la campaña en Meta, hace la precalificación y el follow-up y lo lleva hasta la inscripción en el examen de admisión, con la conversión devuelta a la Conversions API de Meta.',
+              metrics: [
+                { value: '+19%', label: 'de inscripciones' },
+                { value: '1.000', label: 'atenciones por día' },
+              ],
+            },
+            {
+              title: 'Agente de posventa para retail',
+              text: 'Primera atención integrada a VTEX: segunda vía del boleto, factura, estado del pago y seguimiento. Cuando hay un problema, abre el ticket en Octadesk con el pedido y los productos.',
+              metrics: [
+                { value: '+85', label: 'NPS' },
+                { value: '+50%', label: 'de resolución E2E' },
+              ],
+            },
+            {
+              title: 'Agente de compras para retail',
+              text: 'Concierge que recomienda productos según el pedido del cliente y arma el carrito con sus elecciones y cantidades.',
+            },
+          ],
+        },
         steps: [
           {
             period: 'Ene/2026 – Ago/2026',
@@ -730,37 +735,6 @@ const es: HomeContent = {
             wins: [],
           },
         ],
-      },
-    ],
-  },
-  agents: {
-    title: 'Agentes de IA en producción',
-    intro: 'Agentes que desarrollé en Octadesk, con resultados medidos.',
-    flowLabel: 'Etapas de la atención',
-    tasksLabel: 'Qué resuelve el agente',
-    items: [
-      {
-        title: 'Agente SDR para el sector educativo',
-        text: 'Atiende al lead que llega de la campaña en Meta y conduce la conversación hasta la inscripción en el examen de admisión. La conversión vuelve a la API de Meta (Conversions API).',
-        flow: ['Lead de la campaña en Meta', 'Precalificación', 'Follow-up', 'Inscripción al examen', 'Conversión en Meta'],
-        metrics: [
-          { value: '+19%', label: 'de inscripciones' },
-          { value: '1.000', label: 'atenciones por día, en promedio' },
-        ],
-      },
-      {
-        title: 'Agente de posventa para retail',
-        text: 'Agente de primera atención integrado a VTEX. Resuelve las dudas de posventa en la conversación y, cuando hay un problema, abre el ticket en Octadesk a partir del pedido y de los productos seleccionados.',
-        tasks: ['Segunda vía del boleto', 'Factura (NF-e)', 'Estado del pago', 'Seguimiento del pedido', 'Ticket en Octadesk'],
-        metrics: [
-          { value: '+85', label: 'NPS' },
-          { value: '+50%', label: 'de resolución E2E (de punta a punta)' },
-        ],
-      },
-      {
-        title: 'Agente de compras para retail',
-        text: 'Actúa como concierge: recomienda productos según lo que pide el cliente y, a partir de sus elecciones y cantidades, arma el carrito de compras.',
-        flow: ['Pedido del cliente', 'Recomendación de productos', 'Elección y cantidad', 'Carrito armado'],
       },
     ],
   },
