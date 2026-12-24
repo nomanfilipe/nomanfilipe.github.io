@@ -34,7 +34,8 @@ export type HomeAgent = {
   flow?: string[];
   /** O que o agente resolve, sem ordem. */
   tasks?: string[];
-  metrics: { value: string; label: string }[];
+  /** Resultados medidos; o card fica sem a coluna de números quando não há. */
+  metrics?: { value: string; label: string }[];
 };
 
 export type HomeContent = {
@@ -255,6 +256,11 @@ const pt: HomeContent = {
           { value: '+85', label: 'NPS' },
           { value: '+50%', label: 'de resolução E2E (ponta a ponta)' },
         ],
+      },
+      {
+        title: 'Agente de compras para varejo',
+        text: 'Atua como concierge: recomenda produtos de acordo com o que o cliente pede e, a partir das escolhas e das quantidades, monta o carrinho de compras.',
+        flow: ['Pedido do cliente', 'Recomendação de produtos', 'Escolha e quantidade', 'Carrinho montado'],
       },
     ],
   },
@@ -501,6 +507,11 @@ const en: HomeContent = {
           { value: '+50%', label: 'end-to-end (E2E) resolution' },
         ],
       },
+      {
+        title: 'Shopping agent for retail',
+        text: 'Works as a concierge: recommends products based on what the customer asks for and, from their choices and quantities, builds the shopping cart.',
+        flow: ['Customer request', 'Product recommendations', 'Choice and quantity', 'Cart built'],
+      },
     ],
   },
   cases: {
@@ -745,6 +756,11 @@ const es: HomeContent = {
           { value: '+85', label: 'NPS' },
           { value: '+50%', label: 'de resolución E2E (de punta a punta)' },
         ],
+      },
+      {
+        title: 'Agente de compras para retail',
+        text: 'Actúa como concierge: recomienda productos según lo que pide el cliente y, a partir de sus elecciones y cantidades, arma el carrito de compras.',
+        flow: ['Pedido del cliente', 'Recomendación de productos', 'Elección y cantidad', 'Carrito armado'],
       },
     ],
   },
