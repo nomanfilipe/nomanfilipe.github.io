@@ -74,7 +74,7 @@ const pt: HomeContent = {
         scope:
           'Lidero o domínio Cross: IA, integrações e automações, Meta e canais. Respondo por visão, estratégia de produto, roadmap e go-to-market em um SaaS B2B de atendimento conversacional, BSP oficial da Meta.',
         agents: {
-          title: 'Agentes de IA em produção',
+          title: 'Use cases de agentes de IA',
           items: [
             {
               title: 'SDR para educação',
@@ -286,7 +286,7 @@ const en: HomeContent = {
         scope:
           'I lead the Cross domain: AI, integrations and automation, Meta and channels. I own vision, product strategy, roadmap and go-to-market at a B2B conversational customer service SaaS and official Meta BSP.',
         agents: {
-          title: 'AI agents in production',
+          title: 'AI agent use cases',
           items: [
             {
               title: 'SDR for education',
@@ -498,7 +498,7 @@ const es: HomeContent = {
         scope:
           'Lidero el dominio Cross: IA, integraciones y automatizaciones, Meta y canales. Respondo por visión, estrategia de producto, roadmap y go-to-market en un SaaS B2B de atención conversacional, BSP oficial de Meta.',
         agents: {
-          title: 'Agentes de IA en producción',
+          title: 'Casos de uso de agentes de IA',
           items: [
             {
               title: 'SDR para educación',
