@@ -49,28 +49,16 @@ const pt: Extra = {
     intro: 'Respostas diretas sobre a minha trajetória.',
     items: [
       {
-        q: 'Quem é Luiz Filipe Noman?',
-        a: 'AI Product Lead e Head de Produto brasileiro, com mais de 10 anos de experiência em SaaS conversacional, fintech, saúde e e-commerce de alto volume. Hoje é AI Domain Product Lead na Octadesk (grupo LWSA) e lidera o domínio Cross, que reúne os pods de IA, integrações e automações, Meta e canais.',
+        q: 'Qual é a sua experiência com agentes de IA e LLMs?',
+        a: 'Lidero o WOZ, motor de agentes de IA generativa da Octadesk, e concebi o WOZ 4: prompt único com tool calling nativo (function calling), RAG com embeddings e banco vetorial, guardrails e memória de sessão. Também trabalho com reranking, busca híbrida, fine-tuning, multiagentes, MCP, multi-LLM, engenharia de prompt e de contexto, observabilidade e governança de IA com LGPD.',
       },
       {
-        q: 'Que experiência ele tem com agentes de IA e LLMs?',
-        a: 'Lidera o WOZ, motor de agentes de IA generativa da Octadesk, e concebeu o WOZ 4: arquitetura de prompt único com tool calling nativo (function calling), RAG com embeddings e banco vetorial, guardrails e memória de sessão. Também trabalha com reranking, busca híbrida, fine-tuning, multiagentes, MCP, multi-LLM, engenharia de prompt e de contexto, observabilidade e governança de IA com LGPD.',
-      },
-      {
-        q: 'Como ele mede a qualidade de um produto de IA?',
+        q: 'Como você mede a qualidade de um produto de IA?',
         a: 'Com métricas de qualidade de resposta, taxa de resolução e custo mensal, apoiadas em testes dos agentes (evals), testes A/B de prompts e modelos, revisão humana (human-in-the-loop) e observabilidade do pipeline. O roteamento de modelos por complexidade equilibra qualidade e custo de inferência.',
       },
       {
-        q: 'Em quais setores ele já atuou?',
-        a: 'SaaS B2B de atendimento conversacional, fintech (pagamentos, crédito, antifraude e banking), saúde, e-commerce e varejo omnichannel, em operações B2B, B2C e B2B2C.',
-      },
-      {
-        q: 'Que times ele já liderou?',
-        a: 'Uma área de produto de 25 pessoas na Mais TODOS, com PMs, POs, QA, UX, UI, UX Writing e UX Research, e um time de 14 pessoas na Loja do Mecânico. Hoje lidera os quatro pods do domínio Cross na Octadesk: IA, integrações e automações, Meta e canais.',
-      },
-      {
-        q: 'Qual é a formação dele e quais idiomas ele fala?',
-        a: 'Pós-graduação em Inteligência Artificial pela UFV (2026), MBA em IA, Data Science e Big Data pela PUC-RS e graduação em Sistemas de Informação pela UFVJM. Tem certificações como PMP, SAFe 6 Agilist, CSPO e PSM I. Fala português (nativo), inglês (intermediário avançado) e espanhol (intermediário).',
+        q: 'Que times você já liderou?',
+        a: 'Uma área de produto de 25 pessoas na Mais TODOS, com PMs, POs, QA, UX, UI, UX Writing e UX Research, e um time de 14 pessoas na Loja do Mecânico. Hoje lidero os quatro pods do domínio Cross na Octadesk: IA, integrações e automações, Meta e canais.',
       },
     ],
   },
@@ -119,28 +107,16 @@ const en: Extra = {
     intro: 'Straight answers about my career.',
     items: [
       {
-        q: 'Who is Luiz Filipe Noman?',
-        a: 'A Brazilian AI Product Lead and Head of Product with more than 10 years of experience in conversational SaaS, fintech, healthcare and high-volume e-commerce. He is currently AI Domain Product Lead at Octadesk (LWSA group), leading the Cross domain, which brings together the AI, integrations and automation, Meta and channels pods.',
+        q: 'What is your experience with AI agents and LLMs?',
+        a: 'I lead WOZ, Octadesk’s generative AI agent engine, and designed WOZ 4: a single prompt with native tool calling (function calling), RAG with embeddings and a vector database, guardrails and session memory. I also work with reranking, hybrid search, fine-tuning, multi-agent systems, MCP, multi-LLM, prompt and context engineering, observability and AI governance under LGPD, Brazil’s data protection law.',
       },
       {
-        q: 'What experience does he have with AI agents and LLMs?',
-        a: 'He leads WOZ, Octadesk’s generative AI agent engine, and designed WOZ 4: a single-prompt architecture with native tool calling (function calling), RAG with embeddings and a vector database, guardrails and session memory. He also works with reranking, hybrid search, fine-tuning, multi-agent systems, MCP, multi-LLM, prompt and context engineering, observability and AI governance under LGPD, Brazil’s data protection law.',
-      },
-      {
-        q: 'How does he measure the quality of an AI product?',
+        q: 'How do you measure the quality of an AI product?',
         a: 'With answer-quality metrics, resolution rate and monthly cost, supported by agent testing (evals), A/B testing of prompts and models, human-in-the-loop review and pipeline observability. Model routing by complexity balances quality and inference cost.',
       },
       {
-        q: 'Which industries has he worked in?',
-        a: 'B2B conversational customer service SaaS, fintech (payments, credit, fraud prevention and banking), healthcare, e-commerce and omnichannel retail, across B2B, B2C and B2B2C operations.',
-      },
-      {
-        q: 'What teams has he led?',
-        a: 'A 25-person product organization at Mais TODOS, with PMs, POs, QA, UX, UI, UX Writing and UX Research, and a 14-person team at Loja do Mecânico. Today he leads the four pods of the Cross domain at Octadesk: AI, integrations and automation, Meta and channels.',
-      },
-      {
-        q: 'What is his education and which languages does he speak?',
-        a: 'A postgraduate degree in Artificial Intelligence from UFV (2026), an MBA in AI, Data Science and Big Data from PUC-RS and a bachelor’s degree in Information Systems from UFVJM. Certifications include PMP, SAFe 6 Agilist, CSPO and PSM I. He speaks Portuguese (native), English (upper intermediate) and Spanish (intermediate).',
+        q: 'What teams have you led?',
+        a: 'A 25-person product organization at Mais TODOS, with PMs, POs, QA, UX, UI, UX Writing and UX Research, and a 14-person team at Loja do Mecânico. Today I lead the four pods of the Cross domain at Octadesk: AI, integrations and automation, Meta and channels.',
       },
     ],
   },
@@ -189,28 +165,16 @@ const es: Extra = {
     intro: 'Respuestas directas sobre mi trayectoria.',
     items: [
       {
-        q: '¿Quién es Luiz Filipe Noman?',
-        a: 'AI Product Lead y Head de Producto brasileño, con más de 10 años de experiencia en SaaS conversacional, fintech, salud y e-commerce de alto volumen. Hoy es AI Domain Product Lead en Octadesk (grupo LWSA) y lidera el dominio Cross, que reúne los pods de IA, integraciones y automatizaciones, Meta y canales.',
+        q: '¿Cuál es tu experiencia con agentes de IA y LLMs?',
+        a: 'Lidero WOZ, el motor de agentes de IA generativa de Octadesk, y diseñé WOZ 4: prompt único con tool calling nativo (function calling), RAG con embeddings y base de datos vectorial, guardrails y memoria de sesión. También trabajo con reranking, búsqueda híbrida, fine-tuning, multiagentes, MCP, multi-LLM, ingeniería de prompt y de contexto, observabilidad y gobernanza de IA con LGPD.',
       },
       {
-        q: '¿Qué experiencia tiene con agentes de IA y LLMs?',
-        a: 'Lidera WOZ, el motor de agentes de IA generativa de Octadesk, y diseñó WOZ 4: arquitectura de prompt único con tool calling nativo (function calling), RAG con embeddings y base de datos vectorial, guardrails y memoria de sesión. También trabaja con reranking, búsqueda híbrida, fine-tuning, multiagentes, MCP, multi-LLM, ingeniería de prompts y de contexto, observabilidad y gobernanza de IA con LGPD, la ley brasileña de protección de datos.',
-      },
-      {
-        q: '¿Cómo mide la calidad de un producto de IA?',
+        q: '¿Cómo mides la calidad de un producto de IA?',
         a: 'Con métricas de calidad de respuesta, tasa de resolución y costo mensual, apoyadas en pruebas de los agentes (evals), pruebas A/B de prompts y modelos, revisión humana (human-in-the-loop) y observabilidad del pipeline. El enrutamiento de modelos por complejidad equilibra calidad y costo de inferencia.',
       },
       {
-        q: '¿En qué sectores ha trabajado?',
-        a: 'SaaS B2B de atención conversacional, fintech (pagos, crédito, antifraude y banking), salud, e-commerce y retail omnicanal, en operaciones B2B, B2C y B2B2C.',
-      },
-      {
-        q: '¿Qué equipos ha liderado?',
-        a: 'Un área de producto de 25 personas en Mais TODOS, con PMs, POs, QA, UX, UI, UX Writing y UX Research, y un equipo de 14 personas en Loja do Mecânico. Hoy lidera los cuatro pods del dominio Cross en Octadesk: IA, integraciones y automatizaciones, Meta y canales.',
-      },
-      {
-        q: '¿Cuál es su formación y qué idiomas habla?',
-        a: 'Posgrado en Inteligencia Artificial por la UFV (2026), MBA en IA, Data Science y Big Data por la PUC-RS y grado en Sistemas de Información por la UFVJM. Tiene certificaciones como PMP, SAFe 6 Agilist, CSPO y PSM I. Habla portugués (nativo), inglés (intermedio avanzado) y español (intermedio).',
+        q: '¿Qué equipos has liderado?',
+        a: 'Un área de producto de 25 personas en Mais TODOS, con PMs, POs, QA, UX, UI, UX Writing y UX Research, y un equipo de 14 personas en Loja do Mecânico. Hoy lidero los cuatro pods del dominio Cross en Octadesk: IA, integraciones y automatizaciones, Meta y canales.',
       },
     ],
   },

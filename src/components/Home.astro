@@ -23,24 +23,14 @@ const rich = (text: string) =>
     .replace(/&/g, '&amp;')
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;')
-    .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
-// Nas entregas, o primeiro destaque (ex.: "**Agentes de IA:**") é o rótulo; os demais são números.
-const richWin = (text: string) => rich(text).replace(/^<strong>(.+?)<\/strong>/, '<b>$1</b>');
-const initials = (n: string) =>
-  n
-    .split(' ')
-    .map((w) => w[0])
-    .slice(0, 2)
-    .join('');
+    .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+    // Termos que não podem quebrar no meio da linha.
+    .replace(/C-[Ll]evel|go-to-market|[+−]\d+ p\.p\.|500 mil\+/g, '<span class="nowrap">$&</span>');
 const icon = {
   download:
     '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>',
   linkedin:
     '<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm7 0h3.8v1.6h.06c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.77 2.5 4.77 5.76V21h-4v-5.1c0-1.22-.02-2.78-1.77-2.78-1.77 0-2.04 1.31-2.04 2.69V21H10V9.75Z"/></svg>',
-  check:
-    '<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>',
-  arrow:
-    '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>',
   mail: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>',
   chat: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1-4.2A8 8 0 1 1 20 12Z"/></svg>',
 };
@@ -48,30 +38,28 @@ const icon = {
 
 <Base t={t} title={t.meta.title} description={t.meta.description} isHome type="profile" alternates={homePath} jsonLd={homeGraph(t, t.lang)}>
   <section class="hero">
-    <div class="hero-bg" aria-hidden="true"></div>
     <div class="wrap">
       <h1>{site.name}</h1>
-      <p class="hero-role">{h.role}</p>
-      {h.pitch.split('\n\n').map((para) => <p class="hero-pitch" set:html={rich(para)} />)}
-      <div class="hero-actions">
-        <a class="btn btn--primary btn--lg" href={site.cv[t.lang]} download><Fragment set:html={icon.download} />{t.hero.cv}</a>
-        <a class="btn btn--lg" href="#contato"><Fragment set:html={icon.chat} />{h.cta.talk}</a>
-        <a class="btn btn--lg" href={site.linkedin} target="_blank" rel="me noopener"><Fragment set:html={icon.linkedin} />{h.cta.linkedin}</a>
+      <div class="hero-grid">
+        <div>
+          <p class="hero-role">{h.role}</p>
+          <div class="hero-actions">
+            <a class="btn btn--primary btn--lg" href={site.cv[t.lang]} download><Fragment set:html={icon.download} />{t.hero.cv}</a>
+            <a class="btn btn--lg" href="#contato">{h.cta.talk}</a>
+            <a class="btn btn--lg" href={site.linkedin} target="_blank" rel="me noopener"><Fragment set:html={icon.linkedin} />{h.cta.linkedin}</a>
+          </div>
+        </div>
+        <div class="hero-pitch">
+          {h.pitch.split('\n\n').map((para) => <p set:html={rich(para)} />)}
+        </div>
       </div>
-    </div>
-  </section>
-
-  <section class="section section--value" id="valor" aria-labelledby="valor-h">
-    <div class="wrap">
-      <header class="section-head">
-        <h2 id="valor-h">{h.value.title}</h2>
-      </header>
-      <ul class="value-grid">
+      <h2 class="sr-only">{h.value.title}</h2>
+      <ul class="focus">
         {
           h.value.items.map((v) => (
             <li>
               <h3>{v.title}</h3>
-              <p>{v.text}</p>
+              <p set:html={rich(v.text)} />
             </li>
           ))
         }
@@ -79,54 +67,40 @@ const icon = {
     </div>
   </section>
 
-  <section class="band" id="trajetoria" aria-labelledby="trajetoria-h">
+  <section class="section" id="trajetoria" aria-labelledby="trajetoria-h">
     <div class="wrap">
-      <header class="section-head">
-        <h2 id="trajetoria-h">{h.journey.title}</h2>
-        <p>{h.journey.intro}</p>
-      </header>
-      <ol class="timeline">
+      <h2 class="section-title" id="trajetoria-h">{h.journey.title}</h2>
+      <ol class="journey">
         {
           h.journey.items.map((p) => (
-            <li class="role-card" data-tone={p.tone}>
-              <div class="role-head">
-                <span class="seal" aria-hidden="true">{p.initials}</span>
-                <div class="role-id">
-                  <h3>{p.company}</h3>
-                  <p class="role-title">{p.role}</p>
-                </div>
-                <div class="role-when">
-                  <span class="pill">{p.period}</span>
-                  <span class="role-place">{p.place}</span>
-                </div>
-              </div>
-              <p class="role-text">{p.text}</p>
-              {p.steps && (
-                <ol class="climb" aria-label={h.journey.climbLabel}>
-                  {p.steps.map((s, i) => (
-                    <li style={`--i:${i}`}>
-                      <span class="climb-role">{s.climb.role}</span>
-                      <span class="climb-scope">{s.climb.scope}</span>
-                      {s.climb.when && <span class="climb-when">{s.climb.when}</span>}
-                      {i > 0 && <span class="climb-up" set:html={icon.arrow} />}
+            <li class:list={['passage', p.agents && 'passage--agents']}>
+              <header class="passage-id">
+                <h3>{p.company}</h3>
+                <ol class="path" aria-label={h.journey.pathLabel}>
+                  {p.path.map((s) => (
+                    <li>
+                      <span class="path-role">{s.role}</span>
+                      <span class="path-when">{s.when}</span>
                     </li>
                   ))}
                 </ol>
-              )}
+                <p class="passage-place">{p.place}</p>
+              </header>
+              <p class="scope" set:html={rich(p.scope)} />
               {p.agents && (
                 <div class="agents" id="agentes">
-                  <h4 class="agents-title">{p.agents.title}</h4>
-                  <ul class="agent-grid">
+                  <h4>{p.agents.title}</h4>
+                  <ul>
                     {p.agents.items.map((ag) => (
-                      <li class:list={['agent-card', !ag.metrics && 'agent-card--compact']}>
+                      <li>
                         <h5>{ag.title}</h5>
                         <p>{ag.text}</p>
-                        {ag.metrics && (
-                          <dl class="agent-metrics">
-                            {ag.metrics.map((m) => (
+                        {ag.results && (
+                          <dl>
+                            {ag.results.map((r) => (
                               <div>
-                                <dt>{m.label}</dt>
-                                <dd>{m.value}</dd>
+                                <dt>{r.label}</dt>
+                                <dd>{r.value}</dd>
                               </div>
                             ))}
                           </dl>
@@ -136,37 +110,23 @@ const icon = {
                   </ul>
                 </div>
               )}
-              {p.steps && (
-                <ol class="steps">
-                  {p.steps.map((s) => (
-                    <li>
-                      <div class="step-head">
-                        <h4>{s.role}</h4>
-                        {s.period && <span class="step-when">{s.period}</span>}
-                      </div>
-                      <p set:html={richWin(s.text)} />
-                      {s.wins.length > 0 && (
-                        <ul class="wins">
-                          {s.wins.map((w) => (
-                            <li>
-                              <span class="tick" set:html={icon.check} />
-                              <span set:html={richWin(w)} />
-                            </li>
-                          ))}
-                        </ul>
-                      )}
-                    </li>
-                  ))}
-                </ol>
-              )}
               {p.wins && (
                 <>
-                  <h4 class="wins-label">{h.journey.winsLabel}</h4>
+                  <h4 class="wins-title">{p.winsTitle}</h4>
                   <ul class="wins">
                     {p.wins.map((w) => (
-                      <li>
-                        <span class="tick" set:html={icon.check} />
-                        <span set:html={richWin(w)} />
+                      <li class:list={[!w.results && 'is-wide']}>
+                        <h5>{w.area}</h5>
+                        <p set:html={rich(w.text)} />
+                        {w.results && (
+                          <ul class="results">
+                            {w.results.map((r) => (
+                              <li>
+                                <strong>{r.value}</strong> <span>{r.label}</span>
+                              </li>
+                            ))}
+                          </ul>
+                        )}
                       </li>
                     ))}
                   </ul>
@@ -181,29 +141,22 @@ const icon = {
 
   <section class="section" id="depoimentos" aria-labelledby="depoimentos-h">
     <div class="wrap">
-      <header class="section-head">
-        <h2 id="depoimentos-h">{h.quotes.title}</h2>
-        <p>{h.quotes.intro}</p>
-      </header>
-      <ul class="quotes">
+      <h2 class="section-title" id="depoimentos-h">{h.quotes.title}</h2>
+      <ul class="quotes swipe">
         {
           h.quotes.keys.map((k) => {
             const p = people[k];
             return (
-              <li class="quote-card">
-                <span class="quote-mark" aria-hidden="true">“</span>
+              <li>
                 <blockquote>
                   <p>{p.quote}</p>
                 </blockquote>
-                <div class="quote-by">
-                  <span class="avatar avatar--sm" aria-hidden="true">{initials(p.name)}</span>
-                  <p>
-                    <a href={testimonialLinks[k]} target="_blank" rel="noopener">
-                      {p.name}
-                    </a>
-                    <span>{p.role}</span>
-                  </p>
-                </div>
+                <p class="quote-by">
+                  <a href={testimonialLinks[k]} target="_blank" rel="noopener">
+                    {p.name}
+                  </a>
+                  <span>{p.role}</span>
+                </p>
               </li>
             );
           })
@@ -212,29 +165,23 @@ const icon = {
     </div>
   </section>
 
-  <section class="section section--tight" id="cases" aria-labelledby="cases-h">
+  <section class="section" id="cases" aria-labelledby="cases-h">
     <div class="wrap">
-      <header class="section-head">
-        <h2 id="cases-h">{h.cases.title}</h2>
-        <p>{h.cases.intro}</p>
-      </header>
-      <ul class="case-grid">
+      <h2 class="section-title" id="cases-h">{h.cases.title}</h2>
+      <ul class="cases swipe">
         {
           h.cases.items.map((c) => {
             const img = caseImages[c.key];
             return (
-              <li class="case-card">
-                <h3 class="case-title">{c.title}</h3>
-                <img class="case-img" src={img.src} width={img.width} height={img.height} alt="" loading="lazy" decoding="async" />
-                <div class="case-body">
-                  <p>{c.text}</p>
-                  {c.link && (
-                    <a class="case-link" href={c.link} target="_blank" rel="noopener">
-                      {h.cases.visit}
-                      <Fragment set:html={icon.arrow} />
-                    </a>
-                  )}
-                </div>
+              <li>
+                <img src={img.src} width={img.width} height={img.height} alt="" loading="lazy" decoding="async" />
+                <h3>{c.title}</h3>
+                <p>{c.text}</p>
+                {c.link && (
+                  <a class="link" href={c.link} target="_blank" rel="noopener">
+                    {h.cases.visit}
+                  </a>
+                )}
               </li>
             );
           })
@@ -243,13 +190,11 @@ const icon = {
     </div>
   </section>
 
-  <section class="section section--tight" id="formacao" aria-labelledby="formacao-h">
-    <div class="wrap">
-      <header class="section-head">
-        <h2 id="formacao-h">{h.education.title}</h2>
-      </header>
-      <div class="edu-grid">
-        <ul class="edu-card">
+  <section class="section" id="formacao" aria-labelledby="formacao-h">
+    <div class="wrap split">
+      <h2 class="section-title" id="formacao-h">{h.education.title}</h2>
+      <div>
+        <ul class="edu">
           {
             h.education.items.map((e) => (
               <li>
@@ -261,22 +206,15 @@ const icon = {
             ))
           }
         </ul>
-        <div class="edu-card">
-          <h3>{h.education.certsTitle}</h3>
-          <ul class="chips chips--quiet">
-            {certs.map((c) => <li>{c}</li>)}
-          </ul>
-        </div>
+        <h3 class="certs-title">{h.education.certsTitle}</h3>
+        <p class="certs">{certs.join(', ')}.</p>
       </div>
     </div>
   </section>
 
-  <section class="section section--tight" id="perguntas" aria-labelledby="perguntas-h">
-    <div class="wrap faq-grid">
-      <header class="section-head">
-        <h2 id="perguntas-h">{faq.title}</h2>
-        <p>{faq.intro}</p>
-      </header>
+  <section class="section" id="perguntas" aria-labelledby="perguntas-h">
+    <div class="wrap split">
+      <h2 class="section-title" id="perguntas-h">{faq.title}</h2>
       <div class="faq">
         {
           faq.items.map((f) => (
@@ -292,11 +230,9 @@ const icon = {
 
   {
     posts.length > 0 && (
-      <section class="section section--tight" id="blog" aria-labelledby="blog-h">
+      <section class="section" id="blog" aria-labelledby="blog-h">
         <div class="wrap">
-          <header class="section-head">
-            <h2 id="blog-h">{h.posts.title}</h2>
-          </header>
+          <h2 class="section-title" id="blog-h">{h.posts.title}</h2>
           <PostList posts={posts} showTags={false} />
           <p class="more">
             <a class="link" href="/blog/">{h.posts.all}</a>
@@ -307,12 +243,10 @@ const icon = {
   }
 
   <section class="section" id="contato" aria-labelledby="contato-h">
-    <div class="wrap">
-      <div class="cta-card">
-        <div>
-          <h2 id="contato-h">{h.contact.title}</h2>
-          <p>{h.contact.text}</p>
-        </div>
+    <div class="wrap split">
+      <h2 class="section-title" id="contato-h">{h.contact.title}</h2>
+      <div>
+        <p class="contact-text">{h.contact.text}</p>
         <div class="cta-actions">
           <a class="btn btn--primary" href={site.cv[t.lang]} download>
             <Fragment set:html={icon.download} />
