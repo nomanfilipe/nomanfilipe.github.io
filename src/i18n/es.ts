@@ -132,7 +132,7 @@ const es: Content = {
         company: 'Mais TODOS (Grupo Cartão de TODOS)',
         location: 'Ribeirão Preto – SP',
         period: 'Nov/2020 – May/2023',
-        paragraphs: ['Dirigí todo el portafolio digital del Grupo Cartão de TODOS. Llegué a CPO (Chief Product Officer) en menos de dos años y llevé el área de producto a **25 personas** (PMs, POs, QA, UX, UI, UX Writing y UX Research).'],
+        paragraphs: ['Dirigí todo el portafolio digital del Grupo Cartão de TODOS. Llegué a CPO (Chief Product Officer) en menos de dos años y armé el área de producto desde cero, con **25 personas** (PMs, POs, QA, UX, UI, UX Writing y UX Research).'],
         groups: [
           {
             title: 'Logros y resultados',

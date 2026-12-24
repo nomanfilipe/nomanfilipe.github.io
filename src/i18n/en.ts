@@ -132,7 +132,7 @@ const en: Content = {
         company: 'Mais TODOS (Grupo Cartão de TODOS)',
         location: 'Ribeirão Preto – SP',
         period: 'Nov/2020 – May/2023',
-        paragraphs: ['Directed the entire digital portfolio of the Cartão de TODOS Group. Became CPO in less than two years and grew the product organization to **25 people** (PMs, POs, QA, UX, UI, UX Writing and UX Research).'],
+        paragraphs: ['Directed the entire digital portfolio of the Cartão de TODOS Group. Became CPO in less than two years and built the product organization from scratch, with **25 people** (PMs, POs, QA, UX, UI, UX Writing and UX Research).'],
         groups: [
           {
             title: 'Key achievements',
