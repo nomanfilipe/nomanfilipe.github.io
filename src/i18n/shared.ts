@@ -13,7 +13,7 @@ export const site = {
   /** Currículo em PDF, gerado a cada publicação (scripts/cv-pdf.mjs). É a única versão do currículo no site. */
   cv: { pt: '/CV_LuizFilipeNoman.pdf', en: '/CV_LuizFilipeNoman_EN.pdf', es: '/CV_LuizFilipeNoman_ES.pdf' } as Record<Lang, string>,
   github: 'https://github.com/nomanfilipe',
-  locality: 'Bebedouro',
+  locality: 'Ribeirão Preto',
   region: 'SP',
   country: 'BR',
   employer: { name: 'Octadesk', url: 'https://www.octadesk.com', parent: 'LWSA' },
@@ -70,7 +70,7 @@ export const tools = [
   'Claude', 'ChatGPT', 'Gemini', 'Grok', 'Perplexity', 'Cursor', 'Lovable', 'OpenClaw', 'Supabase',
   'SQL', 'BigQuery', 'Snowflake', 'Metabase', 'Power BI', 'Mixpanel', 'Google Analytics', 'Hotjar', 'Microsoft Clarity',
   'Smartlook', 'Adjust', 'Firebase Remote Config', 'Google Cloud Platform (GCP)', 'GitHub', 'GitLab', 'Postman',
-  'Jira', 'Jira Advanced Roadmaps', 'Confluence', 'Notion', 'Trello', 'MS Project', 'Miro', 'Mural',
+  'HubSpot', 'VTEX', 'Jira', 'Jira Advanced Roadmaps', 'Confluence', 'Notion', 'Trello', 'MS Project', 'Miro', 'Mural',
   'Figma', 'FigJam', 'Zeplin', 'Maze', 'Typeform', 'SurveyMonkey',
 ];
 
