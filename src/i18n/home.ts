@@ -27,7 +27,15 @@ export type Passage = {
 export type HomeCase = { key: 'cotacao' | 'voos' | 'danfe'; title: string; text: string; link?: string };
 
 /** Agentes de IA feitos na Octadesk: o caminho da conversa e o resultado medido. */
-export type HomeAgent = { title: string; text: string; flow: string[]; metrics: { value: string; label: string }[] };
+export type HomeAgent = {
+  title: string;
+  text: string;
+  /** Etapas em sequência (aparecem ligadas). */
+  flow?: string[];
+  /** O que o agente resolve, sem ordem. */
+  tasks?: string[];
+  metrics: { value: string; label: string }[];
+};
 
 export type HomeContent = {
   role: string;
@@ -37,7 +45,7 @@ export type HomeContent = {
   /** O que ele faz, em quatro frases, sem números (os números ficam na trajetória). */
   value: { title: string; items: { title: string; text: string }[] };
   journey: { title: string; intro: string; winsLabel: string; climbLabel: string; items: Passage[] };
-  agents: { title: string; intro: string; flowLabel: string; items: HomeAgent[] };
+  agents: { title: string; intro: string; flowLabel: string; tasksLabel: string; items: HomeAgent[] };
   cases: { title: string; intro: string; visit: string; items: HomeCase[] };
   education: {
     title: string;
@@ -228,6 +236,7 @@ const pt: HomeContent = {
     title: 'Agentes de IA em produção',
     intro: 'Agentes que desenvolvi na Octadesk, com resultado medido.',
     flowLabel: 'Etapas do atendimento',
+    tasksLabel: 'O que o agente resolve',
     items: [
       {
         title: 'Agente SDR para o segmento educacional',
@@ -236,6 +245,15 @@ const pt: HomeContent = {
         metrics: [
           { value: '+19%', label: 'de inscrições' },
           { value: '1.000', label: 'atendimentos por dia, em média' },
+        ],
+      },
+      {
+        title: 'Agente de pós-venda para varejo',
+        text: 'Agente de primeiro atendimento integrado à VTEX. Resolve as dúvidas de pós-venda na conversa e, quando há problema, abre o ticket na Octadesk a partir do pedido e dos produtos selecionados.',
+        tasks: ['Segunda via de boleto', 'Nota fiscal', 'Status do pagamento', 'Rastreio da compra', 'Ticket na Octadesk'],
+        metrics: [
+          { value: '+85', label: 'NPS' },
+          { value: '+50%', label: 'de resolução E2E (ponta a ponta)' },
         ],
       },
     ],
@@ -463,6 +481,7 @@ const en: HomeContent = {
     title: 'AI agents in production',
     intro: 'Agents I developed at Octadesk, with measured results.',
     flowLabel: 'Conversation stages',
+    tasksLabel: 'What the agent handles',
     items: [
       {
         title: 'SDR agent for education',
@@ -471,6 +490,15 @@ const en: HomeContent = {
         metrics: [
           { value: '+19%', label: 'enrollments' },
           { value: '1,000', label: 'conversations a day on average' },
+        ],
+      },
+      {
+        title: 'Post-sale agent for retail',
+        text: 'First-contact agent integrated with VTEX. It answers post-sale questions in the conversation and, when something is wrong, opens a ticket in Octadesk from the order and the selected products.',
+        tasks: ['Duplicate boleto', 'Invoice (NF-e)', 'Payment status', 'Order tracking', 'Ticket in Octadesk'],
+        metrics: [
+          { value: '+85', label: 'NPS' },
+          { value: '+50%', label: 'end-to-end (E2E) resolution' },
         ],
       },
     ],
@@ -698,6 +726,7 @@ const es: HomeContent = {
     title: 'Agentes de IA en producción',
     intro: 'Agentes que desarrollé en Octadesk, con resultados medidos.',
     flowLabel: 'Etapas de la atención',
+    tasksLabel: 'Qué resuelve el agente',
     items: [
       {
         title: 'Agente SDR para el sector educativo',
@@ -706,6 +735,15 @@ const es: HomeContent = {
         metrics: [
           { value: '+19%', label: 'de inscripciones' },
           { value: '1.000', label: 'atenciones por día, en promedio' },
+        ],
+      },
+      {
+        title: 'Agente de posventa para retail',
+        text: 'Agente de primera atención integrado a VTEX. Resuelve las dudas de posventa en la conversación y, cuando hay un problema, abre el ticket en Octadesk a partir del pedido y de los productos seleccionados.',
+        tasks: ['Segunda vía del boleto', 'Factura (NF-e)', 'Estado del pago', 'Seguimiento del pedido', 'Ticket en Octadesk'],
+        metrics: [
+          { value: '+85', label: 'NPS' },
+          { value: '+50%', label: 'de resolución E2E (de punta a punta)' },
         ],
       },
     ],
