@@ -1,0 +1,62 @@
+---
+// Botão "Baixar CV" que abre as três versões do currículo. É um <details>: funciona até sem JavaScript.
+import { site, langs, langNames } from '../i18n/shared';
+
+interface Props {
+  label: string;
+  /** Classes do botão (por exemplo, "btn btn--primary"). */
+  button?: string;
+  /** Classes extras do contêiner. */
+  class?: string;
+  icon?: boolean;
+}
+const { label, button = 'btn btn--primary', class: extraClass, icon = false } = Astro.props;
+---
+
+<details class:list={['cv-menu', extraClass]}>
+  <summary class={button}>
+    {
+      icon && (
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14" />
+        </svg>
+      )
+    }
+    {label}
+    <svg class="cv-menu-arrow" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="m6 9 6 6 6-6"></path>
+    </svg>
+  </summary>
+  <ul>
+    {
+      langs.map((l) => (
+        <li>
+          <a href={site.cv[l]} hreflang={l} type="application/pdf" download>
+            <span lang={l}>{langNames[l]}</span>
+            <span class="cv-menu-type">PDF</span>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</details>
+
+<script>
+  const menus = document.querySelectorAll<HTMLDetailsElement>('details.cv-menu');
+  document.addEventListener('click', (e) => {
+    const target = e.target as Element;
+    menus.forEach((m) => {
+      // Fecha ao clicar fora ou depois de escolher o idioma.
+      if (m.open && (!m.contains(target) || target.closest('a'))) m.open = false;
+    });
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    menus.forEach((m) => {
+      if (!m.open) return;
+      const hadFocus = m.contains(document.activeElement);
+      m.open = false;
+      if (hadFocus) m.querySelector('summary')?.focus();
+    });
+  });
+</script>

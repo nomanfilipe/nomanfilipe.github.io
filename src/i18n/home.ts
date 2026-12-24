@@ -29,7 +29,7 @@ export type HomeContent = {
   role: string;
   pitch: string;
   cta: { talk: string; linkedin: string };
-  nav: { journey: string; agents: string; cases: string; blog: string; cv: string; contact: string };
+  nav: { journey: string; agents: string; cases: string; blog: string; contact: string };
   /** Frentes de atuação, uma frase cada. */
   value: { title: string; items: { title: string; text: string }[] };
   journey: { title: string; pathLabel: string; items: Passage[] };
@@ -50,7 +50,7 @@ const pt: HomeContent = {
   pitch:
     'Mais de 10 anos de experiência em gestão de produtos: SaaS conversacional, fintech, saúde, e-commerce e marketplace de alto volume. Atualmente lidero o **domínio Cross** da Octadesk (LWSA): **agentes de IA**, **integrações e automações**, a parceria com a **Meta** e os **novos canais**.\n\nMontei times do zero, liderei até **25 pessoas** e entrego produto com resultado medido em conversão, receita e custo.',
   cta: { talk: 'Vamos conversar', linkedin: 'LinkedIn' },
-  nav: { journey: 'Trajetória', agents: 'Agentes de IA', cases: 'Projetos', blog: 'Blog', cv: 'Currículo', contact: 'Contato' },
+  nav: { journey: 'Trajetória', agents: 'Agentes de IA', cases: 'Projetos', blog: 'Blog', contact: 'Contato' },
   value: {
     title: 'Frentes de atuação',
     items: [
@@ -182,7 +182,7 @@ const pt: HomeContent = {
           { role: 'Product Manager', when: 'Fev – Set 2019' },
         ],
         scope:
-          'Do 0 a 1 da startup de tecnologia do Cartão de TODOS à direção de todo o portfólio digital e ao faturamento de 7 dígitos. Área de produto montada do zero, com 25 pessoas, incluindo QA.',
+          'Do 0 a 1 da startup de tecnologia do Cartão de TODOS à direção de todo o portfólio digital e ao faturamento de 7 dígitos em 2 anos. Área de produto montada do zero, com 25 pessoas, incluindo QA.',
         winsTitle: 'Entregas que liderei',
         wins: [
           {
@@ -193,7 +193,6 @@ const pt: HomeContent = {
           {
             area: 'Startup',
             text: 'Lançamento dos primeiros produtos e estruturação de discovery e delivery.',
-            results: [{ value: '7 dígitos', label: 'de faturamento em 2 anos' }],
           },
           {
             area: 'Pagamentos',
@@ -262,7 +261,7 @@ const en: HomeContent = {
   pitch:
     'More than 10 years of experience in product management: conversational SaaS, fintech, healthcare, and high-volume e-commerce and marketplaces. I currently lead the **Cross domain** at Octadesk (LWSA): **AI agents**, **integrations and automation**, the **Meta** partnership and **new channels**.\n\nI have built teams from the ground up, led up to **25 people** and ship products with results measured in conversion, revenue and cost.',
   cta: { talk: 'Let’s talk', linkedin: 'LinkedIn' },
-  nav: { journey: 'Experience', agents: 'AI agents', cases: 'Projects', blog: 'Blog', cv: 'Resume', contact: 'Contact' },
+  nav: { journey: 'Experience', agents: 'AI agents', cases: 'Projects', blog: 'Blog', contact: 'Contact' },
   value: {
     title: 'Areas of focus',
     items: [
@@ -394,7 +393,7 @@ const en: HomeContent = {
           { role: 'Product Manager', when: 'Feb – Sep 2019' },
         ],
         scope:
-          'From the 0 to 1 of Cartão de TODOS’ technology startup to leading the entire digital portfolio and reaching 7-digit revenue. Product organization built from scratch, with 25 people, including QA.',
+          'From the 0 to 1 of Cartão de TODOS’ technology startup to leading the entire digital portfolio and reaching 7-digit revenue in 2 years. Product organization built from scratch, with 25 people, including QA.',
         winsTitle: 'Results I led',
         wins: [
           {
@@ -405,7 +404,6 @@ const en: HomeContent = {
           {
             area: 'Startup',
             text: 'Launch of the first products, with discovery and delivery set up from scratch.',
-            results: [{ value: '7 digits', label: 'in revenue in 2 years' }],
           },
           {
             area: 'Payments',
@@ -474,7 +472,7 @@ const es: HomeContent = {
   pitch:
     'Más de 10 años de experiencia en gestión de productos: SaaS conversacional, fintech, salud, e-commerce y marketplace de alto volumen. Actualmente lidero el **dominio Cross** de Octadesk (LWSA): **agentes de IA**, **integraciones y automatizaciones**, la alianza con **Meta** y los **nuevos canales**.\n\nArmé equipos desde cero, lideré hasta **25 personas** y entrego productos con resultados medidos en conversión, ingresos y costo.',
   cta: { talk: 'Conversemos', linkedin: 'LinkedIn' },
-  nav: { journey: 'Trayectoria', agents: 'Agentes de IA', cases: 'Proyectos', blog: 'Blog', cv: 'CV', contact: 'Contacto' },
+  nav: { journey: 'Trayectoria', agents: 'Agentes de IA', cases: 'Proyectos', blog: 'Blog', contact: 'Contacto' },
   value: {
     title: 'Áreas de actuación',
     items: [
@@ -606,7 +604,7 @@ const es: HomeContent = {
           { role: 'Product Manager', when: 'Feb – Sep 2019' },
         ],
         scope:
-          'Del 0 a 1 de la startup de tecnología de Cartão de TODOS a la dirección de todo el portafolio digital y a la facturación de 7 dígitos. Área de producto armada desde cero, con 25 personas, incluido QA.',
+          'Del 0 a 1 de la startup de tecnología de Cartão de TODOS a la dirección de todo el portafolio digital y a la facturación de 7 dígitos en 2 años. Área de producto armada desde cero, con 25 personas, incluido QA.',
         winsTitle: 'Entregas que lideré',
         wins: [
           {
@@ -617,7 +615,6 @@ const es: HomeContent = {
           {
             area: 'Startup',
             text: 'Lanzamiento de los primeros productos y estructuración de discovery y delivery.',
-            results: [{ value: '7 dígitos', label: 'de facturación en 2 años' }],
           },
           {
             area: 'Pagos',
