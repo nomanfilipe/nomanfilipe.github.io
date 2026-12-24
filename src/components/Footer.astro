@@ -1,4 +1,5 @@
 ---
+import CvMenu from './CvMenu.astro';
 import { site } from '../i18n/shared';
 import type { Content } from '../i18n/types';
 import { extra } from '../i18n/extra';
@@ -18,7 +19,7 @@ const hasPosts = (await getPosts()).length > 0;
     <nav aria-label="Rodapé">
       <a href={site.linkedin} rel="me noopener" target="_blank">LinkedIn</a>
       <a href={site.github} rel="me noopener" target="_blank">GitHub</a>
-      <a href={site.cv[t.lang]} target="_blank" rel="noopener">{extra[t.lang].cv.nav}</a>
+      <CvMenu label={extra[t.lang].cv.nav} button="footer-cv" class="cv-menu--up cv-menu--end" />
       {hasPosts && <a href="/blog/">{t.nav.blog}</a>}
       {hasPosts && <a href="/rss.xml">{t.footer.rss}</a>}
     </nav>

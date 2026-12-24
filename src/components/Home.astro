@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import PostList from './PostList.astro';
+import CvMenu from './CvMenu.astro';
 import { site, certifications, testimonialLinks, caseImages, homePath } from '../i18n/shared';
 import type { Content } from '../i18n/types';
 import { home } from '../i18n/home';
@@ -27,8 +28,6 @@ const rich = (text: string) =>
     // Termos que não podem quebrar no meio da linha.
     .replace(/C-[Ll]evel|go-to-market|[+−]\d+ p\.p\.|500 mil\+/g, '<span class="nowrap">$&</span>');
 const icon = {
-  download:
-    '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>',
   linkedin:
     '<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm7 0h3.8v1.6h.06c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.77 2.5 4.77 5.76V21h-4v-5.1c0-1.22-.02-2.78-1.77-2.78-1.77 0-2.04 1.31-2.04 2.69V21H10V9.75Z"/></svg>',
   mail: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>',
@@ -44,7 +43,7 @@ const icon = {
         <div>
           <p class="hero-role">{h.role}</p>
           <div class="hero-actions">
-            <a class="btn btn--primary btn--lg" href={site.cv[t.lang]} download><Fragment set:html={icon.download} />{t.hero.cv}</a>
+            <CvMenu label={t.hero.cv} button="btn btn--primary btn--lg" icon />
             <a class="btn btn--lg" href="#contato">{h.cta.talk}</a>
             <a class="btn btn--lg" href={site.linkedin} target="_blank" rel="me noopener"><Fragment set:html={icon.linkedin} />{h.cta.linkedin}</a>
           </div>
@@ -248,10 +247,7 @@ const icon = {
       <div>
         <p class="contact-text">{h.contact.text}</p>
         <div class="cta-actions">
-          <a class="btn btn--primary" href={site.cv[t.lang]} download>
-            <Fragment set:html={icon.download} />
-            {t.hero.cv}
-          </a>
+          <CvMenu label={t.hero.cv} icon />
           {
             site.email && (
               <a class="btn" href={`mailto:${site.email}`}>

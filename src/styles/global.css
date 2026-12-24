@@ -167,6 +167,74 @@ button {
   padding: 0 13px;
   font-size: 14px;
 }
+.cv-menu {
+  position: relative;
+}
+.cv-menu summary {
+  width: 100%;
+  cursor: pointer;
+  list-style: none;
+  user-select: none;
+}
+.cv-menu summary::-webkit-details-marker {
+  display: none;
+}
+.cv-menu-arrow {
+  margin-left: -2px;
+  transition: transform 0.15s;
+}
+.cv-menu[open] .cv-menu-arrow {
+  transform: rotate(180deg);
+}
+.cv-menu ul {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  z-index: 20;
+  min-width: max(100%, 200px);
+  padding: 6px;
+  border: 1px solid var(--line-strong);
+  border-radius: 10px;
+  background: var(--paper);
+  box-shadow: 0 1px 2px rgba(17, 20, 26, 0.06), 0 16px 36px -12px rgba(17, 20, 26, 0.24);
+}
+.cv-menu--end ul {
+  left: auto;
+  right: 0;
+}
+.cv-menu--up ul {
+  top: auto;
+  bottom: calc(100% + 8px);
+}
+.cv-menu ul a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  min-height: 44px;
+  padding: 0 12px;
+  border-radius: 6px;
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 500;
+}
+.cv-menu ul a:hover {
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+}
+.cv-menu-type {
+  color: var(--faint);
+  font-size: 13px;
+  font-weight: 400;
+}
+.footer-cv {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.footer-cv:hover {
+  color: var(--ink);
+}
 .link {
   color: var(--ink);
   font-weight: 500;
@@ -1081,7 +1149,7 @@ button {
     display: grid;
     grid-template-columns: 1fr 1fr;
   }
-  .hero-actions .btn--primary {
+  .hero-actions .cv-menu {
     grid-column: 1 / -1;
   }
   .focus {
@@ -1209,6 +1277,17 @@ button {
   .cta-actions {
     display: grid;
   }
+  /* O menu do rodapé alinha com o começo da linha, para nunca sair da tela */
+  .site-footer nav {
+    position: relative;
+  }
+  .site-footer .cv-menu {
+    position: static;
+  }
+  .site-footer .cv-menu ul {
+    left: 0;
+    right: auto;
+  }
   .post-row {
     grid-template-columns: minmax(0, 1fr);
   }
@@ -1227,6 +1306,19 @@ button {
     display: none;
   }
   .nav .nav-cv {
-    display: block;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0 20px;
+  }
+  .nav-cv span {
+    width: 100%;
+    padding-top: 14px;
+    color: var(--faint);
+    font-size: 14px;
+  }
+  .nav .nav-cv a {
+    border-bottom: 0;
+    font-weight: 500;
   }
 }

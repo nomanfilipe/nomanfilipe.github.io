@@ -88,6 +88,7 @@ export const caseImages = {
 };
 
 export const langs = ['pt', 'en', 'es'] as const;
+export const langNames = { pt: 'Português', en: 'English', es: 'Español' } as const;
 export type Lang = (typeof langs)[number];
 export const homePath: Record<Lang, string> = { pt: '/', en: '/en/', es: '/es/' };
 export const cvPath: Record<Lang, string> = { pt: '/cv/', en: '/en/cv/', es: '/es/cv/' };

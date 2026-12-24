@@ -1,5 +1,6 @@
 ---
-import { site, homePath, langs, type Lang } from '../i18n/shared';
+import CvMenu from './CvMenu.astro';
+import { site, homePath, langs, langNames, type Lang } from '../i18n/shared';
 import type { Content } from '../i18n/types';
 import { home } from '../i18n/home';
 import { getPosts } from '../lib/posts';
@@ -29,8 +30,11 @@ const links = [
     <a class="brand" href={homePath[t.lang]}>{site.name}</a>
     <nav class="nav" id="site-nav" aria-label={t.ui.menu}>
       {links.map((l) => <a href={l.href} aria-current={l.current ? 'page' : undefined}>{l.label}</a>)}
-      {/* No celular o botão do topo não cabe: o PDF entra no menu. */}
-      <a class="nav-cv" href={site.cv[t.lang]} target="_blank" rel="noopener">{n.cv}</a>
+      {/* No celular o botão do topo não cabe: os três PDFs entram no menu. */}
+      <div class="nav-cv" role="group" aria-label={t.hero.cv}>
+        <span>{t.hero.cv}</span>
+        {langs.map((l) => <a href={site.cv[l]} hreflang={l} lang={l} type="application/pdf" download>{langNames[l]}</a>)}
+      </div>
     </nav>
     <div class="tools">
       {
@@ -46,7 +50,7 @@ const links = [
           </div>
         )
       }
-      <a class="btn btn--primary btn--small header-cv" href={site.cv[t.lang]} download>{t.hero.cv}</a>
+      <CvMenu label={t.hero.cv} button="btn btn--primary btn--small" class="header-cv cv-menu--end" />
       <button class="menu-btn" type="button" id="menu-toggle" aria-controls="site-nav" aria-expanded="false" aria-label={t.ui.menu} data-open={t.ui.menu} data-close={t.ui.close}>
         <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"></path></svg>
       </button>
