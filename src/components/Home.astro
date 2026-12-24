@@ -118,7 +118,7 @@ const icon = {
                   <h4 class="agents-title">{p.agents.title}</h4>
                   <ul class="agent-grid">
                     {p.agents.items.map((ag) => (
-                      <li class="agent-card">
+                      <li class:list={['agent-card', !ag.metrics && 'agent-card--compact']}>
                         <h5>{ag.title}</h5>
                         <p>{ag.text}</p>
                         {ag.metrics && (

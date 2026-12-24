@@ -115,6 +115,10 @@ const pt: HomeContent = {
               title: 'Agente de compras para varejo',
               text: 'Concierge que recomenda produtos conforme o pedido do cliente e monta o carrinho com as escolhas e as quantidades.',
             },
+            {
+              title: 'Agente SDR de pré-qualificação de leads',
+              text: 'Integrado ao HubSpot: registra o lead no CRM como oportunidade, busca horários, faz o agendamento e entrega um resumo estruturado para o consultor.',
+            },
           ],
         },
         steps: [
@@ -359,6 +363,10 @@ const en: HomeContent = {
               title: 'Shopping agent for retail',
               text: 'A concierge that recommends products based on the customer’s request and builds the cart from their choices and quantities.',
             },
+            {
+              title: 'SDR agent for lead pre-qualification',
+              text: 'Integrated with HubSpot: logs the lead in the CRM as a deal, checks availability, books the meeting and hands a structured summary to the consultant.',
+            },
           ],
         },
         steps: [
@@ -602,6 +610,10 @@ const es: HomeContent = {
             {
               title: 'Agente de compras para retail',
               text: 'Concierge que recomienda productos según el pedido del cliente y arma el carrito con sus elecciones y cantidades.',
+            },
+            {
+              title: 'Agente SDR de precalificación de leads',
+              text: 'Integrado a HubSpot: registra el lead en el CRM como oportunidad, busca horarios, agenda la reunión y entrega un resumen estructurado al consultor.',
             },
           ],
         },
