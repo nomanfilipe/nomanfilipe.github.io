@@ -293,7 +293,6 @@ const pt: Content = {
         alt: 'Painel do monitor de voos saindo de Ribeirão Preto',
         summary:
           'Painel que acompanha, 3 vezes por dia, os preços das passagens saindo de Ribeirão Preto (RAO) para 28 destinos no Brasil, com calendário dos períodos de viagem e avisos de queda de preço.',
-        link: 'https://voos.filipenoman.com.br/',
         challenge:
           'Achar passagem barata saindo de um aeroporto regional exige pesquisar destino por destino e data por data no Google Voos, todos os dias, sem histórico para saber se o preço está bom.',
         solution:
@@ -302,7 +301,7 @@ const pt: Content = {
           'Do zero ao ar em um dia, construído com apoio de IA',
           '28 destinos e os próximos 30 dias conferidos 3 vezes por dia',
           'Roda de graça no GitHub Actions e no GitHub Pages, sem servidor',
-          'Painel no próprio domínio: voos.filipenoman.com.br',
+          'Painel em domínio próprio',
         ],
         tags: ['Python', 'GitHub Actions', 'GitHub Pages', 'Google Voos', 'Automação', 'Dados'],
       },
@@ -312,7 +311,6 @@ const pt: Content = {
         alt: 'Capa do case XML de NF-e em PDF com URL pública',
         summary:
           'Ferramenta gratuita e API pública que converte XML de NF-e em PDF do DANFE com URL pública — sem cadastro, sem chave de API e sem custo por documento.',
-        link: 'https://danfe-magic-maker.lovable.app/',
         challenge:
           'Endpoints da VTEX e de diversas plataformas, ERPs etc. retornam apenas o XML da NF-e, sem PDF do DANFE e sem URL pública para enviar ao cliente final. Hoje o mercado resolve isso com serviços pagos (MeuDanfe API, Focus NFe, NFe.io, WebmaniaBR) que cobram de R$ 0,03 a R$ 0,30 por documento e ainda exigem autenticação, billing e gestão de chaves. Para operações com alto volume isso vira custo recorrente relevante; para devs e pequenas operações vira fricção desnecessária.',
         solution:

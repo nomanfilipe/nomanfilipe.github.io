@@ -293,7 +293,6 @@ const en: Content = {
         alt: 'Dashboard of the flight monitor from Ribeirão Preto',
         summary:
           'A dashboard that tracks, 3 times a day, fares from Ribeirão Preto (RAO) to 28 destinations in Brazil, with a calendar for planned trip dates and price drop alerts.',
-        link: 'https://voos.filipenoman.com.br/',
         challenge:
           'Finding cheap fares from a regional airport means searching Google Flights destination by destination and date by date every day, with no history to tell whether a price is good.',
         solution:
@@ -302,7 +301,7 @@ const en: Content = {
           'From zero to live in one day, built with AI assistance',
           '28 destinations and the next 30 days checked 3 times a day',
           'Runs for free on GitHub Actions and GitHub Pages, no server',
-          'Dashboard on my own domain: voos.filipenoman.com.br',
+          'Dashboard on my own domain',
         ],
         tags: ['Python', 'GitHub Actions', 'GitHub Pages', 'Google Flights', 'Automation', 'Data'],
       },
@@ -312,7 +311,6 @@ const en: Content = {
         alt: 'Cover of the NF-e XML to PDF case',
         summary:
           'Free tool and public API that converts NF-e XML into a DANFE PDF with a public URL — no signup, no API key and no per-document cost.',
-        link: 'https://danfe-magic-maker.lovable.app/',
         challenge:
           'VTEX endpoints and many other platforms, ERPs, etc. only return the NF-e XML without the DANFE PDF and without a public URL to send to the end customer. Today the market solves this with paid services (MeuDanfe API, Focus NFe, NFe.io, WebmaniaBR) that charge from R$0.03 to R$0.30 per document and still require authentication, billing and key management. For high-volume operations this becomes meaningful recurring cost; for devs and small operations it adds unnecessary friction.',
         solution:
