@@ -16,6 +16,6 @@ Então trouxe o site para o **filipenoman.com.br**. O conteúdo continua o mesmo
 
 - Bastidores de produto com IA: agentes, automações e dados
 - Aprendizados de projetos que estou tocando
-- Experimentos rápidos, como o monitor de voos que roda em [voos.filipenoman.com.br](https://voos.filipenoman.com.br)
+- Experimentos rápidos, como o monitor de voos
 
 Se quiser acompanhar, os posts novos também aparecem no meu LinkedIn.
