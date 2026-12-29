@@ -23,7 +23,7 @@ export type Passage = {
   wins?: Win[];
 };
 
-export type HomeCase = { key: 'cotacao' | 'voos' | 'danfe'; title: string; text: string; link?: string };
+export type HomeCase = { key: 'cotacao' | 'boacha' | 'voos' | 'danfe'; title: string; text: string; /** Versão curta para o currículo, que precisa caber em 3 páginas. */ cv?: string; link?: string };
 
 export type HomeContent = {
   role: string;
@@ -227,6 +227,12 @@ const pt: HomeContent = {
         key: 'cotacao',
         title: 'Agente de cotação e compras para farmácias',
         text: 'Toda noite, cota a lista de reposição em mais de 20 fornecedores, compara os preços e faz o pedido.',
+      },
+      {
+        key: 'boacha',
+        title: 'Site da Produtos Boachá',
+        text: 'Catálogo, revenda e festas da fábrica de picolés e sorvetes, com SEO e GEO. No ar em produtosboacha.com.br.',
+        cv: 'Catálogo, revenda e festas, com SEO e GEO. No ar em produtosboacha.com.br.',
       },
       {
         key: 'voos',
@@ -438,9 +444,16 @@ const en: HomeContent = {
         text: 'Every night, it quotes the restock list with more than 20 suppliers, compares prices and places the order.',
       },
       {
+        key: 'boacha',
+        title: 'Produtos Boachá website',
+        text: 'Catalog, reseller and party requests for a popsicle and ice cream maker, with SEO and GEO. Live at produtosboacha.com.br.',
+        cv: 'Catalog, reseller and party requests, SEO and GEO. Live at produtosboacha.com.br.',
+      },
+      {
         key: 'voos',
         title: 'Flight monitor from Ribeirão Preto',
         text: 'Tracks fares to 28 destinations, 3 times a day, and alerts when they drop. From zero to live in one day.',
+        cv: 'Tracks fares to 28 destinations and alerts when they drop. Live in one day.',
       },
       {
         key: 'danfe',
@@ -647,9 +660,16 @@ const es: HomeContent = {
         text: 'Cada noche, cotiza la lista de reposición con más de 20 proveedores, compara los precios y hace el pedido.',
       },
       {
+        key: 'boacha',
+        title: 'Sitio de Produtos Boachá',
+        text: 'Catálogo, reventa y fiestas de la fábrica de paletas y helados, con SEO y GEO. En línea en produtosboacha.com.br.',
+        cv: 'Catálogo, reventa y fiestas, con SEO y GEO. En línea en produtosboacha.com.br.',
+      },
+      {
         key: 'voos',
         title: 'Monitor de vuelos desde Ribeirão Preto',
         text: 'Sigue los precios a 28 destinos, 3 veces al día, y avisa cuando bajan. De cero a en línea en un día.',
+        cv: 'Sigue los precios a 28 destinos y avisa cuando bajan. En línea en un día.',
       },
       {
         key: 'danfe',

@@ -288,6 +288,24 @@ const es: Content = {
         tags: ['Agentes de IA', 'Automatización de navegador', 'Computer use', 'Compras', 'Retail farmacéutico'],
       },
       {
+        key: 'boacha',
+        title: 'Sitio de Produtos Boachá',
+        alt: 'Portada del sitio de Produtos Boachá, con una paleta de acerola y la frase Onde a fruta é fruta',
+        summary:
+          'Sitio de Produtos Boachá, fábrica de paletas, helados, açaí y pulpas de fruta de Ipaba (Brasil), creado con apoyo de IA, del diseño visual al código. En línea en produtosboacha.com.br.',
+        challenge:
+          'Presentar decenas de sabores en varias líneas de producto, recibir pedidos de reventa y de fiestas y lograr que la marca se encuentre en buscadores y en asistentes de IA.',
+        solution:
+          'Sitio estático con carruseles por línea de producto, catálogo en PDF, una página para cada línea y tres formularios: contacto, reventa con congelador y fiestas. Los datos estructurados, el sitemap y llms.txt hacen que buscadores y asistentes de IA puedan leer el contenido.',
+        results: [
+          'En producción en produtosboacha.com.br',
+          '10 páginas, con 46 sabores de paleta y 5 mini paletas organizados por línea',
+          '19 preguntas frecuentes publicadas también como datos estructurados',
+          'Alojado en GitHub Pages, sin servidor',
+        ],
+        tags: ['IA generativa', 'Sitio institucional', 'SEO', 'GEO', 'Datos estructurados', 'GitHub Pages'],
+      },
+      {
         key: 'voos',
         title: 'Monitor de vuelos desde Ribeirão Preto',
         alt: 'Panel del monitor de vuelos desde Ribeirão Preto',

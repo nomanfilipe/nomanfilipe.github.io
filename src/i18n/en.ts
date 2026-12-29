@@ -288,6 +288,24 @@ const en: Content = {
         tags: ['AI agents', 'Browser automation', 'Computer use', 'Procurement', 'Pharmacy retail'],
       },
       {
+        key: 'boacha',
+        title: 'Produtos Boachá website',
+        alt: 'Opening screen of the Produtos Boachá website, with an acerola popsicle and the slogan Onde a fruta é fruta',
+        summary:
+          'Website for Produtos Boachá, a maker of popsicles, ice cream, açaí and fruit pulps in Ipaba, Brazil, created with AI support from visuals to code. Live at produtosboacha.com.br.',
+        challenge:
+          'Present dozens of flavors across several product lines, receive reseller and party requests, and make the brand easy to find in search engines and AI assistants.',
+        solution:
+          'A static website with carousels by product line, a PDF catalog, one page per line and three forms: contact, reselling with a freezer, and parties. Structured data, a sitemap and llms.txt make the content readable to search engines and AI assistants.',
+        results: [
+          'In production at produtosboacha.com.br',
+          '10 pages, with 46 popsicle flavors and 5 mini paletas organized by line',
+          '19 frequently asked questions also published as structured data',
+          'Hosted on GitHub Pages, with no server',
+        ],
+        tags: ['Generative AI', 'Corporate website', 'SEO', 'GEO', 'Structured data', 'GitHub Pages'],
+      },
+      {
         key: 'voos',
         title: 'Flight monitor from Ribeirão Preto',
         alt: 'Dashboard of the flight monitor from Ribeirão Preto',
