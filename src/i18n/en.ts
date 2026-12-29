@@ -270,7 +270,7 @@ const en: Content = {
     items: [
       {
         key: 'cotacao',
-        title: 'Quoting and purchasing agent for pharmacies',
+        title: 'AI agent that quotes medicines with 20+ suppliers and places the order',
         alt: 'Price comparison by supplier built by the quoting agent',
         summary:
           'An AI agent that reads the pharmacy’s restock list, logs into the ordering systems of more than 20 suppliers, checks the price of each medicine, builds a side-by-side comparison and places the order. It runs every night, from quote to purchase.',
@@ -289,14 +289,14 @@ const en: Content = {
       },
       {
         key: 'boacha',
-        title: 'Produtos Boachá website',
+        title: 'Immersive website with 3D products and reseller lead capture',
         alt: 'Opening screen of the Produtos Boachá website, with an acerola popsicle and the slogan Onde a fruta é fruta',
         summary:
           'Website for Produtos Boachá, a maker of popsicles, ice cream, açaí and fruit pulps in Ipaba, Brazil, created with AI support from visuals to code. Live at produtosboacha.com.br.',
         challenge:
           'Present dozens of flavors across several product lines, receive reseller and party requests, and make the brand easy to find in search engines and AI assistants.',
         solution:
-          'A static website with carousels by product line, a PDF catalog, one page per line and three forms: contact, reselling with a freezer, and parties. Structured data, a sitemap and llms.txt make the content readable to search engines and AI assistants.',
+          'A static website with 3D popsicles, carousels by product line, a PDF catalog, one page per line and three forms: contact, reselling with a freezer, and parties. Structured data, a sitemap and llms.txt make the content readable to search engines and AI assistants.',
         results: [
           'In production at produtosboacha.com.br',
           '10 pages, with 46 popsicle flavors and 5 mini paletas organized by line',
@@ -307,7 +307,7 @@ const en: Content = {
       },
       {
         key: 'voos',
-        title: 'Flight monitor from Ribeirão Preto',
+        title: 'Travel agent that hunts down cheap flights and takes you straight to booking',
         alt: 'Dashboard of the flight monitor from Ribeirão Preto',
         summary:
           'A dashboard that tracks, 3 times a day, fares from Ribeirão Preto (RAO) to 28 destinations in Brazil, with a calendar for planned trip dates and price drop alerts.',
@@ -325,7 +325,7 @@ const en: Content = {
       },
       {
         key: 'danfe',
-        title: 'XML de NF-e em PDF com URL pública',
+        title: 'Free API that instantly turns Brazilian e-invoice XML into a PDF with a public link',
         alt: 'Cover of the NF-e XML to PDF case',
         summary:
           'Free tool and public API that converts NF-e XML into a DANFE PDF with a public URL — no signup, no API key and no per-document cost.',
