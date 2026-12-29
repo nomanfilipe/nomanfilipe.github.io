@@ -634,6 +634,13 @@ button {
 .quote-by span {
   color: var(--faint);
 }
+/* Quatro projetos: duas colunas no computador; no celular a lista desliza (.swipe). */
+@media (min-width: 761px) {
+  .cases {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 40px 32px;
+  }
+}
 .cases img {
   width: 100%;
   aspect-ratio: 16 / 10;
