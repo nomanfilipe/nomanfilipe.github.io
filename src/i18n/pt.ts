@@ -270,7 +270,7 @@ const pt: Content = {
     items: [
       {
         key: 'cotacao',
-        title: 'Agente de cotação e compras para farmácias',
+        title: 'Agente de IA que cota medicamentos em mais de 20 fornecedores e já faz a compra',
         alt: 'Comparativo de preços por fornecedor montado pelo agente de cotação',
         summary:
           'Agente de IA que lê a lista de reposição da farmácia, entra nos sistemas de pedido de mais de 20 fornecedores, consulta o preço de cada medicamento, monta um comparativo lado a lado e faz o pedido. Roda toda noite, da cotação à compra.',
@@ -289,14 +289,14 @@ const pt: Content = {
       },
       {
         key: 'boacha',
-        title: 'Site da Produtos Boachá',
+        title: 'Website imersivo com produtos em 3D e captação de revendedores',
         alt: 'Abertura do site da Produtos Boachá, com um picolé de acerola e a frase Onde a fruta é fruta',
         summary:
           'Site da Produtos Boachá, fábrica de picolés, sorvetes, açaí e polpas de Ipaba (MG), criado com apoio de IA do visual ao código. No ar em produtosboacha.com.br.',
         challenge:
           'Apresentar dezenas de sabores em várias linhas de produto, receber pedidos de revenda e de festas e fazer a marca ser encontrada em buscadores e em assistentes de IA.',
         solution:
-          'Site estático com carrosséis por linha de produto, catálogo em PDF, uma página para cada linha e três formulários: contato, revenda com freezer e festas. Dados estruturados, sitemap e llms.txt deixam o conteúdo legível para buscadores e assistentes de IA.',
+          'Site estático com picolés em 3D, carrosséis por linha de produto, catálogo em PDF, uma página para cada linha e três formulários: contato, revenda com freezer e festas. Dados estruturados, sitemap e llms.txt deixam o conteúdo legível para buscadores e assistentes de IA.',
         results: [
           'Em produção em produtosboacha.com.br',
           '10 páginas, com 46 sabores de picolé e 5 mini paletas organizados por linha',
@@ -307,7 +307,7 @@ const pt: Content = {
       },
       {
         key: 'voos',
-        title: 'Monitor de voos saindo de Ribeirão Preto',
+        title: 'Agente de viagens que caça passagens baratas e leva direto à compra',
         alt: 'Painel do monitor de voos saindo de Ribeirão Preto',
         summary:
           'Painel que acompanha, 3 vezes por dia, os preços das passagens saindo de Ribeirão Preto (RAO) para 28 destinos no Brasil, com calendário dos períodos de viagem e avisos de queda de preço.',
@@ -325,7 +325,7 @@ const pt: Content = {
       },
       {
         key: 'danfe',
-        title: 'XML de NF-e em PDF com URL pública',
+        title: 'API gratuita que transforma XML de NF-e em PDF com link público na hora',
         alt: 'Capa do case XML de NF-e em PDF com URL pública',
         summary:
           'Ferramenta gratuita e API pública que converte XML de NF-e em PDF do DANFE com URL pública — sem cadastro, sem chave de API e sem custo por documento.',
