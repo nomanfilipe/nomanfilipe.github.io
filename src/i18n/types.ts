@@ -13,7 +13,7 @@ export type Experience = {
 };
 
 export type Case = {
-  key: 'cotacao' | 'voos' | 'danfe';
+  key: 'cotacao' | 'boacha' | 'voos' | 'danfe';
   title: string;
   alt: string;
   summary: string;

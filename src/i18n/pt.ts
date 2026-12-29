@@ -288,6 +288,24 @@ const pt: Content = {
         tags: ['Agentes de IA', 'Automação de navegador', 'Computer use', 'Compras', 'Varejo farmacêutico'],
       },
       {
+        key: 'boacha',
+        title: 'Site da Produtos Boachá',
+        alt: 'Abertura do site da Produtos Boachá, com um picolé de acerola e a frase Onde a fruta é fruta',
+        summary:
+          'Site da Produtos Boachá, fábrica de picolés, sorvetes, açaí e polpas de Ipaba (MG), criado com apoio de IA do visual ao código. No ar em produtosboacha.com.br.',
+        challenge:
+          'Apresentar dezenas de sabores em várias linhas de produto, receber pedidos de revenda e de festas e fazer a marca ser encontrada em buscadores e em assistentes de IA.',
+        solution:
+          'Site estático com carrosséis por linha de produto, catálogo em PDF, uma página para cada linha e três formulários: contato, revenda com freezer e festas. Dados estruturados, sitemap e llms.txt deixam o conteúdo legível para buscadores e assistentes de IA.',
+        results: [
+          'Em produção em produtosboacha.com.br',
+          '10 páginas, com 46 sabores de picolé e 5 mini paletas organizados por linha',
+          '19 perguntas frequentes publicadas também como dados estruturados',
+          'Hospedado no GitHub Pages, sem servidor',
+        ],
+        tags: ['IA generativa', 'Site institucional', 'SEO', 'GEO', 'Dados estruturados', 'GitHub Pages'],
+      },
+      {
         key: 'voos',
         title: 'Monitor de voos saindo de Ribeirão Preto',
         alt: 'Painel do monitor de voos saindo de Ribeirão Preto',

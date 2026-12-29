@@ -79,7 +79,7 @@ const rich = (text: string) =>
         {
           projects.items.map((p) => (
             <li>
-              <strong>{p.title}:</strong> <Fragment set:html={rich(p.text)} />
+              <strong>{p.title}:</strong> <Fragment set:html={rich(p.cv ?? p.text)} />
               {p.link && <>{' '}<a class="keep" href={p.link}>{host(p.link)}</a></>}
             </li>
           ))
