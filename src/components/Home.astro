@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import PostList from './PostList.astro';
 import CvMenu from './CvMenu.astro';
-import { site, certifications, testimonialLinks, caseImages, homePath } from '../i18n/shared';
+import { site, certifications, testimonialLinks, caseImages, homePath, companies } from '../i18n/shared';
 import type { Content } from '../i18n/types';
 import { home } from '../i18n/home';
 import { extra } from '../i18n/extra';
@@ -17,6 +17,7 @@ const h = home[t.lang];
 const faq = extra[t.lang].faq;
 const posts = (await getPosts()).slice(0, 3);
 const people = Object.fromEntries(t.testimonials.items.map((p) => [p.key, p]));
+const host = (u: string) => u.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
 const certs = certifications.map((c) => c.replace(/\s–\s[\d/]+$/, ''));
 // Texto simples com **destaques**: escapa o HTML e transforma os destaques em <strong>.
 const rich = (text: string) =>
@@ -43,9 +44,11 @@ const unbroken = (text: string) =>
 ---
 
 <Base t={t} title={t.meta.title} description={t.meta.description} isHome type="profile" alternates={homePath} jsonLd={homeGraph(t, t.lang)}>
-  <section class="hero">
+  <section class="hero" data-hero>
+    {/* Esfera de pontos em 3D, desenhada por motion.ts. Só decoração: o texto da página não depende dela. */}
+    <div class="hero-fx" aria-hidden="true"><canvas class="hero-orb"></canvas></div>
     <div class="wrap">
-      <h1>{site.name}</h1>
+      <h1 data-reveal>{site.name}</h1>
       <div class="hero-grid">
         <div>
           <p class="hero-role">{h.role}</p>
@@ -63,7 +66,7 @@ const unbroken = (text: string) =>
       <ul class="focus">
         {
           h.value.items.map((v) => (
-            <li>
+            <li data-reveal>
               <h3>{v.title}</h3>
               <p set:html={rich(v.text)} />
             </li>
@@ -75,12 +78,16 @@ const unbroken = (text: string) =>
 
   <section class="section" id="trajetoria" aria-labelledby="trajetoria-h">
     <div class="wrap">
-      <h2 class="section-title" id="trajetoria-h">{h.journey.title}</h2>
+      <h2 class="section-title" id="trajetoria-h" data-reveal>{h.journey.title}</h2>
       <ol class="journey">
         {
           h.journey.items.map((p) => (
-            <li class:list={['passage', p.agents && 'passage--agents']}>
+            <li class:list={['passage', p.agents && 'passage--agents', p.featured && 'passage--featured']} data-reveal data-parallax={p.featured ? '' : undefined}>
               <header class="passage-id">
+                {p.featured && <p class="eyebrow">{h.journey.featured}</p>}
+                {companies[p.key].logo && (
+                  <img class="co-logo" src={companies[p.key].logo} alt="" height="22" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()" />
+                )}
                 <h3>{p.company}</h3>
                 <ol class="path" aria-label={h.journey.pathLabel}>
                   {p.path.map((s) => (
@@ -91,6 +98,11 @@ const unbroken = (text: string) =>
                   ))}
                 </ol>
                 <p class="passage-place">{p.place}</p>
+                {companies[p.key].site && (
+                  <a class="co-site" href={companies[p.key].site} target="_blank" rel="noopener">
+                    {host(companies[p.key].site!)}
+                  </a>
+                )}
               </header>
               <p class="scope" set:html={rich(p.scope)} />
               {p.agents && (
@@ -98,7 +110,7 @@ const unbroken = (text: string) =>
                   <h4>{p.agents.title}</h4>
                   <ul>
                     {p.agents.items.map((ag) => (
-                      <li>
+                      <li data-tilt>
                         <h5>{ag.title}</h5>
                         <p>{ag.text}</p>
                         {ag.results && (
@@ -121,7 +133,7 @@ const unbroken = (text: string) =>
                   <h4 class="wins-title">{p.winsTitle}</h4>
                   <ul class="wins">
                     {p.wins.map((w) => (
-                      <li class:list={[!w.results && 'is-wide']}>
+                      <li class:list={[!w.results && 'is-wide']} data-tilt={p.featured ? '' : undefined}>
                         <h5>{w.area}</h5>
                         <p set:html={rich(w.text)} />
                         {w.items && (
@@ -147,12 +159,33 @@ const unbroken = (text: string) =>
           ))
         }
       </ol>
+      <div class="earlier" data-reveal>
+        <h3 class="earlier-title">{h.journey.earlier.title}</h3>
+        <ul>
+          {
+            h.journey.earlier.items.map((e) => {
+              const c = companies[e.key];
+              return (
+                <li>
+                  <a href={c.site} target="_blank" rel="noopener" aria-label={`${c.name}, ${host(c.site!)}`}>
+                    {c.logo ? (
+                      <img class="co-logo" src={c.logo} alt="" height="22" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()" />
+                    ) : null}
+                    <span class="earlier-name">{c.name}</span>
+                  </a>
+                  <span class="earlier-when">{e.when}</span>
+                </li>
+              );
+            })
+          }
+        </ul>
+      </div>
     </div>
   </section>
 
   <section class="section" id="depoimentos" aria-labelledby="depoimentos-h">
     <div class="wrap">
-      <h2 class="section-title" id="depoimentos-h">{h.quotes.title}</h2>
+      <h2 class="section-title" id="depoimentos-h" data-reveal>{h.quotes.title}</h2>
       <ul class="quotes swipe">
         {
           h.quotes.keys.map((k) => {
@@ -178,13 +211,13 @@ const unbroken = (text: string) =>
 
   <section class="section" id="cases" aria-labelledby="cases-h">
     <div class="wrap">
-      <h2 class="section-title" id="cases-h">{h.cases.title}</h2>
+      <h2 class="section-title" id="cases-h" data-reveal>{h.cases.title}</h2>
       <ul class="cases swipe">
         {
           h.cases.items.map((c) => {
             const img = caseImages[c.key];
             return (
-              <li>
+              <li data-reveal data-tilt>
                 <h3 set:html={unbroken(c.title)} />
                 <img src={img.src} width={img.width} height={img.height} alt="" loading="lazy" decoding="async" />
                 <p>{c.text}</p>
@@ -203,7 +236,7 @@ const unbroken = (text: string) =>
 
   <section class="section" id="formacao" aria-labelledby="formacao-h">
     <div class="wrap split">
-      <h2 class="section-title" id="formacao-h">{h.education.title}</h2>
+      <h2 class="section-title" id="formacao-h" data-reveal>{h.education.title}</h2>
       <div>
         <ul class="edu">
           {
@@ -225,7 +258,7 @@ const unbroken = (text: string) =>
 
   <section class="section" id="perguntas" aria-labelledby="perguntas-h">
     <div class="wrap split">
-      <h2 class="section-title" id="perguntas-h">{faq.title}</h2>
+      <h2 class="section-title" id="perguntas-h" data-reveal>{faq.title}</h2>
       <div class="faq">
         {
           faq.items.map((f) => (
@@ -255,7 +288,7 @@ const unbroken = (text: string) =>
 
   <section class="section" id="contato" aria-labelledby="contato-h">
     <div class="wrap split">
-      <h2 class="section-title" id="contato-h">{h.contact.title}</h2>
+      <h2 class="section-title" id="contato-h" data-reveal>{h.contact.title}</h2>
       <div>
         <p class="contact-text">{h.contact.text}</p>
         <div class="cta-actions">
@@ -281,3 +314,7 @@ const unbroken = (text: string) =>
     </div>
   </section>
 </Base>
+
+<script>
+  import '../scripts/motion';
+</script>

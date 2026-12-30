@@ -81,6 +81,20 @@ export const testimonialLinks = {
   fernanda: 'https://www.linkedin.com/in/fernanda-queiroz',
 };
 
+/**
+ * Empresas da trajetória: site oficial e logotipo (carregado do próprio site da empresa e mostrado em preto).
+ * Sem logotipo, o nome aparece em texto. Para trocar por um arquivo próprio, ponha em public/logos/ e use '/logos/arquivo'.
+ */
+export const companies = {
+  octadesk: { name: 'Octadesk', site: 'https://www.octadesk.com', logo: 'https://cdn.prod.website-files.com/60e35c6041d222f27a068d89/691db469e7d2951439a3561e_logotipo-octadesk-branco.svg' },
+  lojadomecanico: { name: 'Loja do Mecânico', site: 'https://www.lojadomecanico.com.br' },
+  maistodos: { name: 'Mais TODOS', site: 'https://maistodos.com.br', logo: 'https://maistodos.com.br/wp-content/uploads/2024/08/logo-white-and-green.webp' },
+  genialsoft: { name: 'Genialsoft' },
+  usiminas: { name: 'Usiminas', site: 'https://www.usiminas.com', logo: 'https://usiminas.com/wp-content/themes/usiminas/dist/images/logo-usiminas.svg' },
+  cenibra: { name: 'Cenibra', site: 'https://www.cenibra.com.br' },
+} as const satisfies Record<string, { name: string; site?: string; logo?: string }>;
+export type CompanyKey = keyof typeof companies;
+
 export const caseImages = {
   cotacao: { src: '/cases/cotacao.svg', width: 960, height: 600 },
   boacha: { src: '/cases/boacha.webp', width: 1280, height: 800 },

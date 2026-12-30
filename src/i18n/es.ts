@@ -137,10 +137,10 @@ const es: Content = {
           {
             title: 'Logros y resultados',
             items: [
-              'SuperApp: lideré la creación de la wallet B2C Cartão de TODOS, de cero a **5 millones de usuarios**, integrada al ERP de salud, con más de **500 mil** consultas agendadas por mes, resultados de exámenes en la app y una base de **20 millones** de beneficiarios.',
-              'Pagos: lideré el desarrollo del gateway con certificación PCI-DSS y del motor de recurrencia, que transacciona **10 dígitos por año**.',
+              'SuperApp: lideré la creación de la wallet B2C Cartão de TODOS, de cero a **5 millones de usuarios**, integrada al ERP de salud, con más de **500 mil** consultas agendadas por mes, resultados de exámenes y recuperación de mensualidades en la app y una base de **20 millones** de beneficiarios.',
+              'Pagos: lideré la creación del gateway de pagos desde cero, con certificación PCI-DSS, y del motor de recurrencia de suscripciones, que transacciona **10 dígitos por año**.',
               'Cashback y fidelización: lideré la plataforma de comercios, con cashback closed loop, private label y POS, conectada por APIs a socios como Raia Drogasil, Ultragaz y TIM.',
-              'Crédito y banca: lideré el desarrollo del motor de crédito B2C para procedimientos médicos y odontológicos (cerca de **R$ 10 millones por año**) y de las cuentas digitales para personas y empresas vía BaaS (Banking as a Service).',
+              'Crédito y banca: lideré el motor de crédito conectado a varios socios, para financiamiento odontológico, médico, de clínicas y de franquicias (cerca de **R$ 10 millones por año**), y las cuentas digitales para personas y empresas vía BaaS (Banking as a Service).',
               'Portales B2B y B2B2C: lideré los portales de compra de productos y servicios para comercios y unidades de negocio, y conduje el portafolio con el C-Level de tecnología, marketing, operaciones y ventas.',
             ],
           },

@@ -1,6 +1,6 @@
 // Textos da página inicial. O detalhe completo de cada cargo continua em pt.ts, en.ts e es.ts
 // (usado no currículo em PDF). O que estiver entre **asteriscos** aparece em destaque.
-import type { Lang } from './shared';
+import type { Lang, CompanyKey } from './shared';
 
 /** Número em destaque e o que ele mede. */
 export type Result = { value: string; label: string };
@@ -12,7 +12,10 @@ export type Win = { area: string; text: string; /** Detalhes da entrega, uma lin
 export type HomeAgent = { title: string; text: string; results?: Result[] };
 
 export type Passage = {
+  key: CompanyKey;
   company: string;
+  /** O maior case da carreira: ganha destaque visual. */
+  featured?: boolean;
   place: string;
   /** Cargos na empresa, do mais recente ao primeiro. */
   path: { role: string; when: string }[];
@@ -32,7 +35,7 @@ export type HomeContent = {
   nav: { journey: string; agents: string; cases: string; blog: string; contact: string };
   /** Frentes de atuação, uma frase cada. */
   value: { title: string; items: { title: string; text: string }[] };
-  journey: { title: string; pathLabel: string; items: Passage[] };
+  journey: { title: string; pathLabel: string; featured: string; site: string; items: Passage[]; earlier: { title: string; items: { key: CompanyKey; when: string }[] } };
   cases: { title: string; visit: string; items: HomeCase[] };
   education: {
     title: string;
@@ -63,8 +66,11 @@ const pt: HomeContent = {
   journey: {
     title: 'Trajetória',
     pathLabel: 'Cargos na empresa',
+    featured: 'Maior case da carreira',
+    site: 'Site',
     items: [
       {
+        key: 'octadesk',
         company: 'Octadesk (LWSA)',
         place: 'São Paulo, híbrido',
         path: [
@@ -133,6 +139,7 @@ const pt: HomeContent = {
         ],
       },
       {
+        key: 'lojadomecanico',
         company: 'Loja do Mecânico',
         place: 'Barueri – SP',
         path: [
@@ -174,6 +181,8 @@ const pt: HomeContent = {
         ],
       },
       {
+        key: 'maistodos',
+        featured: true,
         company: 'Mais TODOS (Grupo Cartão de TODOS)',
         place: 'Ribeirão Preto – SP',
         path: [
@@ -190,6 +199,7 @@ const pt: HomeContent = {
             text: 'Wallet B2C Cartão de TODOS, criada do zero e integrada ao ERP de saúde das clínicas.',
             items: [
               'Agendamento de consultas e resultados de exames no app',
+              'Recuperação de mensalidades dentro do app',
               'Base de 20 milhões de beneficiários',
               'APIs de parceiros como Raia Drogasil, Ultragaz, TIM e AWIN',
             ],
@@ -210,7 +220,11 @@ const pt: HomeContent = {
           },
           {
             area: 'Pagamentos',
-            text: 'Gateway de pagamentos próprio, com certificação PCI-DSS, e motor de recorrência inteligente.',
+            text: 'A infraestrutura de pagamentos do grupo, construída do zero.',
+            items: [
+              'Gateway próprio, da primeira linha à certificação PCI-DSS',
+              'Motor de recorrência inteligente para as assinaturas',
+            ],
             results: [{ value: '10 dígitos', label: 'por ano na recorrência' }],
           },
           {
@@ -222,13 +236,17 @@ const pt: HomeContent = {
             ],
           },
           {
-            area: 'Crédito e banking',
-            text: 'Motor de crédito B2C conectado a vários parceiros e contas digitais PF e PJ via BaaS.',
+            area: 'Crédito',
+            text: 'Motor de crédito conectado a vários parceiros financeiros.',
             items: [
-              'Crédito para procedimentos médicos e odontológicos',
-              'Contas integradas a todo o ecossistema de pagamentos',
+              'Financiamento de procedimentos odontológicos e médicos',
+              'Crédito para clínicas e franquias',
             ],
             results: [{ value: '~R$ 10 milhões', label: 'por ano em crédito' }],
+          },
+          {
+            area: 'Banking',
+            text: 'Contas digitais PF e PJ via BaaS, integradas a todo o ecossistema de pagamentos.',
           },
           {
             area: 'Portais B2B e B2B2C',
@@ -246,6 +264,7 @@ const pt: HomeContent = {
         ],
       },
       {
+        key: 'genialsoft',
         company: 'Genialsoft',
         place: 'Belo Horizonte – MG',
         path: [
@@ -257,6 +276,13 @@ const pt: HomeContent = {
           'Projetos de software de ponta a ponta para indústria, alimentos, gás, segurança e saúde, com clientes como PifPaf, Promed e Gasox.',
       },
     ],
+    earlier: {
+      title: 'Início da carreira',
+      items: [
+        { key: 'usiminas', when: '2004 – 2005' },
+        { key: 'cenibra', when: '2004' },
+      ],
+    },
   },
   cases: {
     title: 'Projetos próprios com IA',
@@ -320,8 +346,11 @@ const en: HomeContent = {
   journey: {
     title: 'Experience',
     pathLabel: 'Roles at the company',
+    featured: 'Career-defining case',
+    site: 'Website',
     items: [
       {
+        key: 'octadesk',
         company: 'Octadesk (LWSA)',
         place: 'São Paulo, hybrid',
         path: [
@@ -390,6 +419,7 @@ const en: HomeContent = {
         ],
       },
       {
+        key: 'lojadomecanico',
         company: 'Loja do Mecânico',
         place: 'Barueri, Brazil',
         path: [
@@ -431,6 +461,8 @@ const en: HomeContent = {
         ],
       },
       {
+        key: 'maistodos',
+        featured: true,
         company: 'Mais TODOS (Cartão de TODOS Group)',
         place: 'Ribeirão Preto, Brazil',
         path: [
@@ -447,6 +479,7 @@ const en: HomeContent = {
             text: 'Cartão de TODOS B2C wallet, built from scratch and integrated with the clinics’ healthcare ERP.',
             items: [
               'Appointment booking and lab results in the app',
+              'Membership fee recovery inside the app',
               'A base of 20 million beneficiaries',
               'Partner APIs such as Raia Drogasil, Ultragaz, TIM and AWIN',
             ],
@@ -467,7 +500,11 @@ const en: HomeContent = {
           },
           {
             area: 'Payments',
-            text: 'In-house payment gateway, PCI-DSS certified, and a smart recurring payments engine.',
+            text: 'The group’s payment infrastructure, built from scratch.',
+            items: [
+              'In-house gateway, from the first line of code to PCI-DSS certification',
+              'Smart recurring billing engine for subscriptions',
+            ],
             results: [{ value: '10 digits', label: 'a year in recurring payments' }],
           },
           {
@@ -479,13 +516,17 @@ const en: HomeContent = {
             ],
           },
           {
-            area: 'Credit and banking',
-            text: 'B2C credit engine connected to multiple partners, and personal and business digital accounts via BaaS.',
+            area: 'Credit',
+            text: 'Credit engine connected to multiple financial partners.',
             items: [
-              'Credit for medical and dental procedures',
-              'Accounts integrated with the whole payments ecosystem',
+              'Financing for dental and medical procedures',
+              'Credit for clinics and franchises',
             ],
             results: [{ value: '~R$ 10 million', label: 'a year in credit' }],
+          },
+          {
+            area: 'Banking',
+            text: 'Personal and business digital accounts via BaaS, integrated with the whole payments ecosystem.',
           },
           {
             area: 'B2B and B2B2C portals',
@@ -503,6 +544,7 @@ const en: HomeContent = {
         ],
       },
       {
+        key: 'genialsoft',
         company: 'Genialsoft',
         place: 'Belo Horizonte, Brazil',
         path: [
@@ -514,6 +556,13 @@ const en: HomeContent = {
           'End-to-end software projects for the industrial, food, gas, security and healthcare segments, with clients such as PifPaf, Promed and Gasox.',
       },
     ],
+    earlier: {
+      title: 'Early career',
+      items: [
+        { key: 'usiminas', when: '2004 – 2005' },
+        { key: 'cenibra', when: '2004' },
+      ],
+    },
   },
   cases: {
     title: 'Side projects with AI',
@@ -577,8 +626,11 @@ const es: HomeContent = {
   journey: {
     title: 'Trayectoria',
     pathLabel: 'Cargos en la empresa',
+    featured: 'Mayor caso de mi carrera',
+    site: 'Sitio',
     items: [
       {
+        key: 'octadesk',
         company: 'Octadesk (LWSA)',
         place: 'São Paulo, híbrido',
         path: [
@@ -647,6 +699,7 @@ const es: HomeContent = {
         ],
       },
       {
+        key: 'lojadomecanico',
         company: 'Loja do Mecânico',
         place: 'Barueri, Brasil',
         path: [
@@ -688,6 +741,8 @@ const es: HomeContent = {
         ],
       },
       {
+        key: 'maistodos',
+        featured: true,
         company: 'Mais TODOS (Grupo Cartão de TODOS)',
         place: 'Ribeirão Preto, Brasil',
         path: [
@@ -704,6 +759,7 @@ const es: HomeContent = {
             text: 'Wallet B2C Cartão de TODOS, creada desde cero e integrada al ERP de salud de las clínicas.',
             items: [
               'Agenda de consultas y resultados de exámenes en la app',
+              'Recuperación de mensualidades dentro de la app',
               'Base de 20 millones de beneficiarios',
               'APIs de socios como Raia Drogasil, Ultragaz, TIM y AWIN',
             ],
@@ -724,7 +780,11 @@ const es: HomeContent = {
           },
           {
             area: 'Pagos',
-            text: 'Gateway de pagos propio, con certificación PCI-DSS, y motor de recurrencia inteligente.',
+            text: 'La infraestructura de pagos del grupo, construida desde cero.',
+            items: [
+              'Gateway propio, de la primera línea a la certificación PCI-DSS',
+              'Motor de recurrencia inteligente para las suscripciones',
+            ],
             results: [{ value: '10 dígitos', label: 'por año en recurrencia' }],
           },
           {
@@ -736,13 +796,17 @@ const es: HomeContent = {
             ],
           },
           {
-            area: 'Crédito y banca',
-            text: 'Motor de crédito B2C conectado a varios socios y cuentas digitales para personas y empresas vía BaaS.',
+            area: 'Crédito',
+            text: 'Motor de crédito conectado a varios socios financieros.',
             items: [
-              'Crédito para procedimientos médicos y odontológicos',
-              'Cuentas integradas a todo el ecosistema de pagos',
+              'Financiamiento de procedimientos odontológicos y médicos',
+              'Crédito para clínicas y franquicias',
             ],
             results: [{ value: '~R$ 10 millones', label: 'por año en crédito' }],
+          },
+          {
+            area: 'Banca',
+            text: 'Cuentas digitales para personas y empresas vía BaaS, integradas a todo el ecosistema de pagos.',
           },
           {
             area: 'Portales B2B y B2B2C',
@@ -760,6 +824,7 @@ const es: HomeContent = {
         ],
       },
       {
+        key: 'genialsoft',
         company: 'Genialsoft',
         place: 'Belo Horizonte, Brasil',
         path: [
@@ -771,6 +836,13 @@ const es: HomeContent = {
           'Proyectos de software de punta a punta para industria, alimentos, gas, seguridad y salud, con clientes como PifPaf, Promed y Gasox.',
       },
     ],
+    earlier: {
+      title: 'Inicio de carrera',
+      items: [
+        { key: 'usiminas', when: '2004 – 2005' },
+        { key: 'cenibra', when: '2004' },
+      ],
+    },
   },
   cases: {
     title: 'Proyectos propios con IA',
