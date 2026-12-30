@@ -62,3 +62,29 @@ export async function ogImage(opts: { title: string; kicker: string; footer?: st
   const svg = await satori(tree as never, { width: 1200, height: 630, fonts });
   return new Resvg(svg, { fitTo: { mode: 'width', value: 1200 } }).render().asPng();
 }
+
+/** Prévia do link do site (WhatsApp, LinkedIn): só nome, cargo e três números (o resto vai no texto do link), legível no tamanho de um celular. */
+export async function ogPerfil(opts: { role: string; facts: { value: string; label: string }[] }) {
+  const tree = h(
+    'div',
+    { width: 1072, height: 510, display: 'flex', flexDirection: 'column', justifyContent: 'space-between', background: '#111F4D', color: '#FFFFFF', padding: '60px 64px', fontFamily: 'Inter' },
+    [
+      h('div', { display: 'flex', flexDirection: 'column', width: '100%' }, [
+        h('div', { display: 'flex', fontSize: 122, fontWeight: 600, letterSpacing: '-0.045em', lineHeight: 1.05, marginLeft: -6 }, 'Luiz Filipe Noman'),
+        h('div', { display: 'flex', fontSize: 48, fontWeight: 500, letterSpacing: '-0.02em', color: '#A9BBFF', marginTop: 20 }, opts.role),
+      ]),
+      h(
+        'div',
+        { display: 'flex', width: '100%', justifyContent: 'space-between' },
+        opts.facts.map((f) =>
+          h('div', { display: 'flex', flexDirection: 'column' }, [
+            h('div', { display: 'flex', fontSize: 27, color: '#A9B4DA', marginBottom: 10, whiteSpace: 'nowrap' }, f.label),
+            h('div', { display: 'flex', fontSize: 60, fontWeight: 600, letterSpacing: '-0.045em', lineHeight: 1.05, whiteSpace: 'nowrap' }, f.value),
+          ]),
+        ),
+      ),
+    ],
+  );
+  const svg = await satori(tree as never, { width: 1200, height: 630, fonts });
+  return new Resvg(svg, { fitTo: { mode: 'width', value: 1200 } }).render().asPng();
+}

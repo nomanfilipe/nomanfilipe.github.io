@@ -95,4 +95,23 @@ export const homePath: Record<Lang, string> = { pt: '/', en: '/en/', es: '/es/' 
 export const cvPath: Record<Lang, string> = { pt: '/cv/', en: '/en/cv/', es: '/es/cv/' };
 export const htmlLang: Record<Lang, string> = { pt: 'pt-BR', en: 'en', es: 'es' };
 export const ogLocale: Record<Lang, string> = { pt: 'pt_BR', en: 'en_US', es: 'es_ES' };
-export const ogSite: Record<Lang, string> = { pt: '/og/site.png', en: '/og/site-en.png', es: '/og/site-es.png' };
+export const ogSite: Record<Lang, string> = { pt: '/og/perfil-pt.png', en: '/og/perfil-en.png', es: '/og/perfil-es.png' };
+
+/** Título e texto que acompanham a imagem quando o link da página inicial é compartilhado (os do Google ficam em meta). */
+export const ogTexto: Record<Lang, { title: string; description: string }> = {
+  pt: {
+    title: 'Luiz Filipe Noman | AI Product Lead | Head de Produto',
+    description:
+      'Lidero agentes de IA, automações, a parceria com a Meta e os novos canais da Octadesk. Na carreira, levei SuperApp, pagamentos, crédito e e-commerce à escala.',
+  },
+  en: {
+    title: 'Luiz Filipe Noman | AI Product Lead | Head of Product',
+    description:
+      'I lead AI agents, automation, the Meta partnership and new channels at Octadesk. Over my career, I have taken a SuperApp, payments, credit and e-commerce to scale.',
+  },
+  es: {
+    title: 'Luiz Filipe Noman | AI Product Lead | Head de Producto',
+    description:
+      'Lidero agentes de IA, automatizaciones, la alianza con Meta y los nuevos canales de Octadesk. En mi carrera, llevé a escala una SuperApp, pagos, crédito y e-commerce.',
+  },
+};
