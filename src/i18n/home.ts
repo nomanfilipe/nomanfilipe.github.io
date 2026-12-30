@@ -6,7 +6,7 @@ import type { Lang } from './shared';
 export type Result = { value: string; label: string };
 
 /** Uma linha da lista de entregas: a frente, o que foi feito e o resultado (quando medido). */
-export type Win = { area: string; text: string; results?: Result[] };
+export type Win = { area: string; text: string; /** Detalhes da entrega, uma linha curta cada. */ items?: string[]; results?: Result[] };
 
 /** Agente de IA em produção. */
 export type HomeAgent = { title: string; text: string; results?: Result[] };
@@ -182,27 +182,66 @@ const pt: HomeContent = {
           { role: 'Product Manager', when: 'Fev – Set 2019' },
         ],
         scope:
-          'Do 0 a 1 da startup de tecnologia do Cartão de TODOS à direção de todo o portfólio digital e ao faturamento de 7 dígitos em 2 anos. Área de produto montada do zero, com 25 pessoas, incluindo QA.',
+          'Do 0 a 1 da startup de tecnologia do Cartão de TODOS à direção de todo o portfólio digital do grupo: app, pagamentos, crédito, contas digitais e portais B2B, integrados ao ERP e às unidades de negócio. Faturamento de 7 dígitos em 2 anos.',
         winsTitle: 'Entregas que liderei',
         wins: [
           {
             area: 'SuperApp',
-            text: 'Wallet B2C integrada ao ERP de saúde, com 500 mil+ consultas agendadas por mês.',
-            results: [{ value: '5 milhões', label: 'de usuários, a partir do zero' }],
+            text: 'Wallet B2C Cartão de TODOS, criada do zero e integrada ao ERP de saúde das clínicas.',
+            items: [
+              'Agendamento de consultas e resultados de exames no app',
+              'Base de 20 milhões de beneficiários',
+              'APIs de parceiros como Raia Drogasil, Ultragaz, TIM e AWIN',
+            ],
+            results: [
+              { value: '5 milhões', label: 'de usuários, a partir do zero' },
+              { value: '500 mil+', label: 'consultas agendadas por mês' },
+            ],
           },
           {
             area: 'Startup',
-            text: 'Lançamento dos primeiros produtos e estruturação de discovery e delivery.',
+            text: 'O 0 a 1 da startup de tecnologia do grupo, da ideação ao mercado.',
+            items: [
+              'Lançamento dos primeiros produtos da companhia',
+              'Discovery, delivery e lean inception estruturados do zero',
+              'Métricas de engajamento e satisfação: CSAT, NPS e F4P',
+            ],
+            results: [{ value: '7 dígitos', label: 'de faturamento em 2 anos' }],
           },
           {
             area: 'Pagamentos',
-            text: 'Gateway PCI-DSS, motor de recorrência e cashback closed loop com Raia Drogasil, Ultragaz e TIM.',
+            text: 'Gateway de pagamentos próprio, com certificação PCI-DSS, e motor de recorrência inteligente.',
             results: [{ value: '10 dígitos', label: 'por ano na recorrência' }],
           },
           {
+            area: 'Cashback e fidelidade',
+            text: 'Plataforma unificada de lojistas, com cashback closed loop.',
+            items: [
+              'Private label e POS em toda a rede de parceiros',
+              'Parceiros como Raia Drogasil, Ultragaz e TIM',
+            ],
+          },
+          {
             area: 'Crédito e banking',
-            text: 'Motor de crédito B2C para saúde e contas digitais PF e PJ via BaaS.',
+            text: 'Motor de crédito B2C conectado a vários parceiros e contas digitais PF e PJ via BaaS.',
+            items: [
+              'Crédito para procedimentos médicos e odontológicos',
+              'Contas integradas a todo o ecossistema de pagamentos',
+            ],
             results: [{ value: '~R$ 10 milhões', label: 'por ano em crédito' }],
+          },
+          {
+            area: 'Portais B2B e B2B2C',
+            text: 'Compra de cestas de produtos e serviços pelos lojistas e pelas unidades de negócio.',
+          },
+          {
+            area: 'Área de produto',
+            text: 'Montada do zero, com 25 pessoas: PMs, POs, QA, UX, UI, UX Writing e UX Research.',
+            items: [
+              'Visão, roadmap e ciclo de vida de todo o portfólio digital',
+              'Decisões conduzidas com o C-Level de tecnologia, marketing, operações e vendas',
+              'Contratação e desenvolvimento do time, com cultura orientada a dados',
+            ],
           },
         ],
       },
@@ -400,27 +439,66 @@ const en: HomeContent = {
           { role: 'Product Manager', when: 'Feb – Sep 2019' },
         ],
         scope:
-          'From the 0 to 1 of Cartão de TODOS’ technology startup to leading the entire digital portfolio and reaching 7-digit revenue in 2 years. Product organization built from scratch, with 25 people, including QA.',
+          'From the 0 to 1 of Cartão de TODOS’ technology startup to leading the group’s entire digital portfolio: app, payments, credit, digital accounts and B2B portals, integrated with the ERP and the business units. 7-digit revenue in 2 years.',
         winsTitle: 'Results I led',
         wins: [
           {
             area: 'SuperApp',
-            text: 'B2C wallet integrated with the healthcare ERP, with 500k+ appointments booked per month.',
-            results: [{ value: '5 million', label: 'users, starting from zero' }],
+            text: 'Cartão de TODOS B2C wallet, built from scratch and integrated with the clinics’ healthcare ERP.',
+            items: [
+              'Appointment booking and lab results in the app',
+              'A base of 20 million beneficiaries',
+              'Partner APIs such as Raia Drogasil, Ultragaz, TIM and AWIN',
+            ],
+            results: [
+              { value: '5 million', label: 'users, starting from zero' },
+              { value: '500k+', label: 'appointments booked per month' },
+            ],
           },
           {
             area: 'Startup',
-            text: 'Launch of the first products, with discovery and delivery set up from scratch.',
+            text: 'The 0 to 1 of the group’s technology startup, from ideation to market.',
+            items: [
+              'Launch of the company’s first products',
+              'Discovery, delivery and lean inception set up from scratch',
+              'Engagement and satisfaction metrics: CSAT, NPS and F4P',
+            ],
+            results: [{ value: '7 digits', label: 'in revenue within 2 years' }],
           },
           {
             area: 'Payments',
-            text: 'PCI-DSS gateway, recurring payments engine and closed-loop cashback with Raia Drogasil, Ultragaz and TIM.',
+            text: 'In-house payment gateway, PCI-DSS certified, and a smart recurring payments engine.',
             results: [{ value: '10 digits', label: 'a year in recurring payments' }],
           },
           {
+            area: 'Cashback and loyalty',
+            text: 'Unified merchant platform with closed-loop cashback.',
+            items: [
+              'Private label and POS across the partner network',
+              'Partners such as Raia Drogasil, Ultragaz and TIM',
+            ],
+          },
+          {
             area: 'Credit and banking',
-            text: 'B2C credit engine for healthcare, and personal and business digital accounts via BaaS.',
+            text: 'B2C credit engine connected to multiple partners, and personal and business digital accounts via BaaS.',
+            items: [
+              'Credit for medical and dental procedures',
+              'Accounts integrated with the whole payments ecosystem',
+            ],
             results: [{ value: '~R$ 10 million', label: 'a year in credit' }],
+          },
+          {
+            area: 'B2B and B2B2C portals',
+            text: 'Purchase of product and service bundles by merchants and business units.',
+          },
+          {
+            area: 'Product organization',
+            text: 'Built from scratch, with 25 people: PMs, POs, QA, UX, UI, UX Writing and UX Research.',
+            items: [
+              'Vision, roadmap and lifecycle of the entire digital portfolio',
+              'Decisions driven with the C-Level in technology, marketing, operations and sales',
+              'Hiring and developing the team, with a data-driven culture',
+            ],
           },
         ],
       },
@@ -618,27 +696,66 @@ const es: HomeContent = {
           { role: 'Product Manager', when: 'Feb – Sep 2019' },
         ],
         scope:
-          'Del 0 a 1 de la startup de tecnología de Cartão de TODOS a la dirección de todo el portafolio digital y a la facturación de 7 dígitos en 2 años. Área de producto armada desde cero, con 25 personas, incluido QA.',
+          'Del 0 a 1 de la startup de tecnología de Cartão de TODOS a la dirección de todo el portafolio digital del grupo: app, pagos, crédito, cuentas digitales y portales B2B, integrados al ERP y a las unidades de negocio. Facturación de 7 dígitos en 2 años.',
         winsTitle: 'Entregas que lideré',
         wins: [
           {
             area: 'SuperApp',
-            text: 'Wallet B2C integrada al ERP de salud, con 500 mil+ consultas agendadas por mes.',
-            results: [{ value: '5 millones', label: 'de usuarios, desde cero' }],
+            text: 'Wallet B2C Cartão de TODOS, creada desde cero e integrada al ERP de salud de las clínicas.',
+            items: [
+              'Agenda de consultas y resultados de exámenes en la app',
+              'Base de 20 millones de beneficiarios',
+              'APIs de socios como Raia Drogasil, Ultragaz, TIM y AWIN',
+            ],
+            results: [
+              { value: '5 millones', label: 'de usuarios, desde cero' },
+              { value: '500 mil+', label: 'consultas agendadas por mes' },
+            ],
           },
           {
             area: 'Startup',
-            text: 'Lanzamiento de los primeros productos y estructuración de discovery y delivery.',
+            text: 'El 0 a 1 de la startup de tecnología del grupo, de la ideación al mercado.',
+            items: [
+              'Lanzamiento de los primeros productos de la compañía',
+              'Discovery, delivery y lean inception estructurados desde cero',
+              'Métricas de engagement y satisfacción: CSAT, NPS y F4P',
+            ],
+            results: [{ value: '7 dígitos', label: 'de facturación en 2 años' }],
           },
           {
             area: 'Pagos',
-            text: 'Gateway PCI-DSS, motor de recurrencia y cashback closed loop con Raia Drogasil, Ultragaz y TIM.',
+            text: 'Gateway de pagos propio, con certificación PCI-DSS, y motor de recurrencia inteligente.',
             results: [{ value: '10 dígitos', label: 'por año en recurrencia' }],
           },
           {
+            area: 'Cashback y fidelización',
+            text: 'Plataforma unificada de comercios, con cashback closed loop.',
+            items: [
+              'Private label y POS en toda la red de socios',
+              'Socios como Raia Drogasil, Ultragaz y TIM',
+            ],
+          },
+          {
             area: 'Crédito y banca',
-            text: 'Motor de crédito B2C para salud y cuentas digitales para personas y empresas vía BaaS.',
+            text: 'Motor de crédito B2C conectado a varios socios y cuentas digitales para personas y empresas vía BaaS.',
+            items: [
+              'Crédito para procedimientos médicos y odontológicos',
+              'Cuentas integradas a todo el ecosistema de pagos',
+            ],
             results: [{ value: '~R$ 10 millones', label: 'por año en crédito' }],
+          },
+          {
+            area: 'Portales B2B y B2B2C',
+            text: 'Compra de canastas de productos y servicios por comercios y unidades de negocio.',
+          },
+          {
+            area: 'Área de producto',
+            text: 'Armada desde cero, con 25 personas: PMs, POs, QA, UX, UI, UX Writing y UX Research.',
+            items: [
+              'Visión, roadmap y ciclo de vida de todo el portafolio digital',
+              'Decisiones conducidas con el C-Level de tecnología, marketing, operaciones y ventas',
+              'Contratación y desarrollo del equipo, con cultura orientada a datos',
+            ],
           },
         ],
       },

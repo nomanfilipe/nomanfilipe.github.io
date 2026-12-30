@@ -124,6 +124,11 @@ const unbroken = (text: string) =>
                       <li class:list={[!w.results && 'is-wide']}>
                         <h5>{w.area}</h5>
                         <p set:html={rich(w.text)} />
+                        {w.items && (
+                          <ul class="win-items">
+                            {w.items.map((i) => <li set:html={rich(i)} />)}
+                          </ul>
+                        )}
                         {w.results && (
                           <ul class="results">
                             {w.results.map((r) => (

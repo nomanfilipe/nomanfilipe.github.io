@@ -497,6 +497,37 @@ button {
 .wins > .is-wide > p {
   grid-column: 2 / -1;
 }
+/* Detalhes de uma entrega: linhas curtas embaixo do texto, com o resultado ao lado. */
+.win-items {
+  grid-column: 2;
+  display: grid;
+  gap: 4px;
+  margin-top: 4px;
+}
+.wins > .is-wide > .win-items {
+  grid-column: 2 / -1;
+}
+.win-items li {
+  position: relative;
+  padding-left: 16px;
+  color: var(--muted);
+  font-size: 14.5px;
+  line-height: 1.5;
+}
+.win-items li::before {
+  content: '';
+  position: absolute;
+  left: 2px;
+  top: 0.68em;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--line-strong, #c9ccd1);
+}
+.wins > li > .results {
+  grid-column: 3;
+  grid-row: 1 / span 2;
+}
 .results {
   display: grid;
   gap: 8px;
@@ -1100,8 +1131,16 @@ button {
     grid-template-columns: minmax(0, 1fr) 160px;
   }
   .wins h5,
-  .wins > .is-wide > p {
+  .wins > .is-wide > p,
+  .wins > .is-wide > .win-items {
     grid-column: 1 / -1;
+  }
+  .win-items {
+    grid-column: 1;
+  }
+  .wins > li > .results {
+    grid-column: 2;
+    grid-row: 2 / span 2;
   }
 }
 @media (max-width: 860px) {
