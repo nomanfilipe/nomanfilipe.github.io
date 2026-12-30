@@ -196,4 +196,9 @@ const es: Extra = {
   },
 };
 
+// Primeira pergunta: a definição do perfil em terceira pessoa, visível na página. É o trecho que o Google e os
+// assistentes de IA citam quando alguém pergunta quem ele é (o mesmo texto do resumo, então não diverge).
+const who: Record<Lang, string> = { pt: 'Quem é Luiz Filipe Noman?', en: 'Who is Luiz Filipe Noman?', es: '¿Quién es Luiz Filipe Noman?' };
+for (const [lang, x] of Object.entries({ pt, en, es }) as [Lang, Extra][]) x.faq.items.unshift({ q: who[lang], a: x.summary.text });
+
 export const extra: Record<Lang, Extra> = { pt, en, es };

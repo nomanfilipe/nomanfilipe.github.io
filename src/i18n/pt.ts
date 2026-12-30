@@ -3,9 +3,9 @@ import type { Content } from './types';
 const pt: Content = {
   lang: 'pt',
   meta: {
-    title: 'Luiz Filipe Noman | AI Product Lead | Agentes de IA e SaaS',
+    title: 'Luiz Filipe Noman | AI Product Lead e Head de Produto',
     description:
-      'AI Product Lead e Head de Produto com 10+ anos em SaaS, fintech, saúde e e-commerce. Agentes de IA, LLMs, RAG e pagamentos. Veja o currículo.',
+      'Mais de 10 anos liderando produto em SaaS, fintech, saúde e e-commerce. Agentes de IA, IA generativa, LLMs, RAG e pagamentos. Veja o currículo.',
   },
   nav: {
     experience: 'Experiência',

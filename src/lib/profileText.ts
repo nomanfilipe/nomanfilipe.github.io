@@ -2,6 +2,7 @@
 import { site, certifications, tools } from '../i18n/shared';
 import type { Content } from '../i18n/types';
 import { extra } from '../i18n/extra';
+import { updatedAt } from './updated';
 
 /** Tira o destaque (**negrito**) usado no PDF. */
 const plain = (s?: string) => s?.replace(/\*\*/g, '');
@@ -34,7 +35,7 @@ export function profileMarkdown(t: Content) {
   out.push(`## ${t.skills.title}`, '', ...t.skills.groups.map((g) => `- **${g.name}:** ${g.items.join(', ')}`), '');
   out.push(`## ${t.skills.toolsTitle}`, '', tools.join(', '), '');
   out.push(`## ${t.education.languagesTitle}`, '', bullets(t.education.languages.map((l) => `${l.name}: ${l.level}`)), '');
-  out.push(`## ${x.faq.title}`, '', ...x.faq.items.flatMap((f) => [`### ${f.q}`, '', f.a, '']));
+  out.push(`## ${x.faq.title}`, '', ...x.faq.items.slice(1).flatMap((f) => [`### ${f.q}`, '', f.a, '']));
   out.push(`## ${t.contact.title}`, '');
   out.push(bullets([`LinkedIn: ${site.linkedin}`, `WhatsApp: ${site.whatsappLabel}`, ...(site.email ? [`E-mail: ${site.email}`] : []), `Site: ${site.url}`]), '');
   return out.join('\n');
@@ -93,6 +94,6 @@ export function jsonResume(t: Content) {
     languages: t.education.languages.map((l) => ({ language: l.name, fluency: l.level })),
     projects: t.cases.items.map((c) => ({ name: c.title, description: c.summary, url: c.link, keywords: c.tags })),
     references: t.testimonials.items.map((q) => ({ name: `${q.name}, ${q.role}`, reference: q.quote })),
-    meta: { canonical: `${site.url}/resume.json`, lastModified: new Date().toISOString() },
+    meta: { canonical: `${site.url}/resume.json`, lastModified: updatedAt.toISOString() },
   };
 }

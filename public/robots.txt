@@ -1,7 +1,25 @@
 # Site pessoal de Luiz Filipe Noman. Buscadores e assistentes de IA são bem-vindos.
+# O resumo do perfil para IAs fica em /llms.txt (e completo em /llms-full.txt).
 User-agent: *
 Allow: /
 
+# Google, Bing (base do ChatGPT Search e do Copilot) e Apple
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# OpenAI (ChatGPT)
 User-agent: GPTBot
 Allow: /
 
@@ -11,19 +29,40 @@ Allow: /
 User-agent: ChatGPT-User
 Allow: /
 
+# Anthropic (Claude)
 User-agent: ClaudeBot
 Allow: /
 
 User-agent: Claude-SearchBot
 Allow: /
 
+User-agent: Claude-User
+Allow: /
+
+# Perplexity
 User-agent: PerplexityBot
 Allow: /
 
-User-agent: Google-Extended
+User-agent: Perplexity-User
 Allow: /
 
-User-agent: Applebot-Extended
+# Meta AI, Amazon (Alexa e Rufus), Mistral, DuckDuckGo e Common Crawl (base de vários modelos)
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Meta-ExternalFetcher
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: MistralAI-User
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: CCBot
 Allow: /
 
 Sitemap: https://filipenoman.com.br/sitemap-index.xml

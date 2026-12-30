@@ -1,5 +1,6 @@
 // Dados estruturados (JSON-LD) para o Google e para buscadores de IA (GEO).
-import { site, certifications, caseImages, htmlLang, homePath, cvPath, type Lang } from '../i18n/shared';
+import { site, certifications, caseImages, htmlLang, homePath, cvPath, ogSite, type Lang } from '../i18n/shared';
+import { updatedAt } from './updated';
 import type { Content } from '../i18n/types';
 import { extra } from '../i18n/extra';
 import { home } from '../i18n/home';
@@ -16,10 +17,10 @@ export function person(t: Content) {
     alternateName: ['Filipe Noman', 'Luiz Filipe'],
     givenName: 'Luiz Filipe',
     familyName: 'Noman',
-    jobTitle: ['AI Product Lead', 'Head de Produto', 'Head of Product', 'Product Lead'],
+    jobTitle: ['AI Product Lead', 'AI Domain Product Lead', 'Head de Produto', 'Head of Product', 'Product Lead'],
     description: x.summary.text,
     url: site.url,
-    image: `${site.url}/og/site.png`,
+    image: `${site.url}${ogSite[t.lang]}`,
     ...(site.email ? { email: `mailto:${site.email}` } : {}),
     worksFor: {
       '@type': 'Organization',
@@ -81,7 +82,7 @@ export function homeGraph(t: Content, lang: Lang) {
         inLanguage: htmlLang[lang],
         isPartOf: { '@id': website['@id'] },
         mainEntity: { '@id': personId },
-        dateModified: new Date().toISOString(),
+        dateModified: updatedAt.toISOString(),
       },
       person(t),
       {
@@ -135,7 +136,7 @@ export function cvGraph(t: Content, lang: Lang) {
         isPartOf: { '@id': website['@id'] },
         mainEntity: { '@id': personId },
         breadcrumb: { '@id': `${url}#breadcrumb` },
-        dateModified: new Date().toISOString(),
+        dateModified: updatedAt.toISOString(),
       },
       {
         '@type': 'BreadcrumbList',

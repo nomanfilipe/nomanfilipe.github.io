@@ -50,6 +50,19 @@ jobs:
       - id: deploy
         uses: actions/deploy-pages@v4
 
+  # A cada publicação por commit, avisa os buscadores do IndexNow (Bing, que alimenta o ChatGPT Search e o Copilot).
+  indexnow:
+    needs: deploy
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/indexnow.mjs
+
   linkedin:
     needs: deploy
     runs-on: ubuntu-latest

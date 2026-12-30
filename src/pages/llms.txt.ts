@@ -32,7 +32,8 @@ export const GET: APIRoute = async () => {
     '',
     `## ${x.faq.title}`,
     '',
-    ...x.faq.items.flatMap((f) => [`### ${f.q}`, '', f.a, '']),
+    // A primeira pergunta repete o resumo do topo.
+    ...x.faq.items.slice(1).flatMap((f) => [`### ${f.q}`, '', f.a, '']),
     '## Contato',
     '',
     `- LinkedIn: ${site.linkedin}`,
