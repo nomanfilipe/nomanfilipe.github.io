@@ -82,8 +82,8 @@ const unbroken = (text: string) =>
       <ol class="journey">
         {
           h.journey.items.map((p) => (
-            <li class:list={['passage', p.agents && 'passage--agents', p.featured && 'passage--featured']} data-reveal data-parallax={p.featured ? '' : undefined}>
-              <header class="passage-id">
+            <li class:list={['passage', p.agents && 'passage--agents', p.featured && 'passage--featured']} data-parallax={p.featured ? '' : undefined}>
+              <header class="passage-id" data-reveal>
                 {p.featured && <p class="eyebrow">{h.journey.featured}</p>}
                 {companies[p.key].logo && (
                   <img class="co-logo" src={companies[p.key].logo} alt="" height="22" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()" />
@@ -104,9 +104,9 @@ const unbroken = (text: string) =>
                   </a>
                 )}
               </header>
-              <p class="scope" set:html={rich(p.scope)} />
+              <p class="scope" data-reveal set:html={rich(p.scope)} />
               {p.agents && (
-                <div class="agents" id="agentes">
+                <div class="agents" id="agentes" data-reveal>
                   <h4>{p.agents.title}</h4>
                   <ul>
                     {p.agents.items.map((ag) => (
@@ -130,10 +130,10 @@ const unbroken = (text: string) =>
               )}
               {p.wins && (
                 <>
-                  <h4 class="wins-title">{p.winsTitle}</h4>
+                  <h4 class="wins-title" data-reveal>{p.winsTitle}</h4>
                   <ul class="wins">
                     {p.wins.map((w) => (
-                      <li class:list={[!w.results && 'is-wide']} data-tilt={p.featured ? '' : undefined}>
+                      <li class:list={[!w.results && 'is-wide']} data-reveal data-tilt={p.featured ? '' : undefined}>
                         <h5>{w.area}</h5>
                         <p set:html={rich(w.text)} />
                         {w.items && (

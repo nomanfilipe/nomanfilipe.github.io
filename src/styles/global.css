@@ -1399,6 +1399,9 @@ button {
   z-index: -1;
   overflow: hidden;
   pointer-events: none;
+  /* Some aos poucos embaixo, sem linha de corte */
+  -webkit-mask-image: linear-gradient(to bottom, #000 55%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 55%, transparent 100%);
 }
 .hero-fx::before {
   /* Brilho suave atrás da esfera */

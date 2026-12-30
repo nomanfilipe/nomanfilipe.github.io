@@ -18,13 +18,13 @@ if (!reduce && 'IntersectionObserver' in window) {
         }
       }
     },
-    { rootMargin: '0px 0px -8% 0px', threshold: 0.08 },
+    { rootMargin: '0px 0px -6% 0px', threshold: 0 },
   );
   for (const el of revealables) {
     // O que já está na tela ao abrir aparece na hora, em cascata curta.
     const r = el.getBoundingClientRect();
     if (r.top < window.innerHeight * 0.92) {
-      el.style.transitionDelay = `${Math.min(revealables.indexOf(el), 6) * 70}ms`;
+      el.style.transitionDelay = `${Math.min(revealables.indexOf(el), 6) * 60}ms`;
       requestAnimationFrame(() => el.classList.add('is-in'));
       el.addEventListener('transitionend', () => (el.style.transitionDelay = ''), { once: true });
     } else io.observe(el);
