@@ -7,6 +7,12 @@ import { updatedAt } from './updated';
 /** Tira o destaque (**negrito**) usado no PDF. */
 const plain = (s?: string) => s?.replace(/\*\*/g, '');
 
+/** Só o ano: "Nov/2020 – Mai/2023" vira "2020 – 2023" (o site não mostra meses). */
+export const yearsOnly = (period: string) => {
+  const parts = period.split('–').map((x) => x.trim().replace(/^[^\d/]*\//, ''));
+  return parts.length === 2 && parts[0] === parts[1] ? parts[0] : parts.join(' – ');
+};
+
 const bullets = (items: string[]) => items.map((i) => `- ${i}`).join('\n');
 
 export function profileMarkdown(t: Content) {
@@ -17,7 +23,7 @@ export function profileMarkdown(t: Content) {
   out.push(`## ${x.pipeline.results}`, '', ...t.hero.ledger.map((r) => `- ${r.value} ${r.label} (${r.where})`), '');
   out.push(`## ${t.experience.title}`, '');
   for (const j of t.experience.items) {
-    out.push(`### ${j.role}, ${j.company} (${j.period})`, '', `${j.location}`, '');
+    out.push(`### ${j.role}, ${j.company} (${yearsOnly(j.period)})`, '', `${j.location}`, '');
     if (j.paragraphs) out.push(...j.paragraphs.flatMap((p) => [p, '']));
     for (const g of j.groups ?? []) out.push(`**${g.title}**`, '', bullets(g.items), '');
   }
@@ -29,7 +35,7 @@ export function profileMarkdown(t: Content) {
     if (c.solutionItems) out.push(bullets(c.solutionItems), '');
     if (c.results) out.push(`**${t.cases.results}:**`, '', bullets(c.results), '');
   }
-  out.push(`## ${t.education.academicTitle}`, '', bullets(t.education.academic.map((a) => `${a.course}, ${a.school} (${a.period}, ${a.status})`)), '');
+  out.push(`## ${t.education.academicTitle}`, '', bullets(t.education.academic.map((a) => `${a.course}, ${a.school} (${yearsOnly(a.period)}, ${a.status})`)), '');
   out.push(`## ${t.education.certsTitle}`, '', bullets(certifications), '');
   out.push(`## ${t.education.coursesTitle}`, '', bullets(t.education.courses), '');
   out.push(`## ${t.skills.title}`, '', ...t.skills.groups.map((g) => `- **${g.name}:** ${g.items.join(', ')}`), '');
@@ -50,9 +56,9 @@ export function jsonResume(t: Content) {
       jul: '07', ago: '08', aug: '08', set: '09', sep: '09', out: '10', oct: '10', nov: '11', dez: '12', dec: '12', ene: '01', dic: '12',
     };
     const r = p.trim().toLowerCase().match(/^([a-zç]{3})\w*\/(\d{2,4})$/);
-    if (!r) return undefined;
-    const y = r[2].length === 2 ? `20${r[2]}` : r[2];
-    return m[r[1]] ? `${y}-${m[r[1]]}` : undefined;
+    if (!r || !m[r[1]]) return undefined;
+    // Só o ano, como no site.
+    return r[2].length === 2 ? `20${r[2]}` : r[2];
   };
   const range = (period: string) => {
     const [a, b] = period.split('–').map((s) => s.trim());

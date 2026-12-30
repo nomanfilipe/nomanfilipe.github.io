@@ -74,11 +74,11 @@ const pt: HomeContent = {
         company: 'Octadesk (LWSA)',
         place: 'São Paulo, híbrido',
         path: [
-          { role: 'AI Domain Product Lead', when: 'Set 2026 – hoje' },
-          { role: 'AI Product Lead', when: 'Jan – Ago 2026' },
+          { role: 'AI Domain Product Lead', when: '2026 – hoje' },
+          { role: 'AI Product Lead', when: '2026' },
         ],
         scope:
-          'Lidero o domínio Cross: IA, integrações e automações, Meta e canais. Respondo por visão, estratégia de produto, roadmap e go-to-market em um SaaS B2B de atendimento conversacional, BSP oficial da Meta.',
+          'Lidero o domínio Cross: IA, integrações e automações, Meta e canais. Respondo por visão, estratégia de produto, roadmap e go-to-market em um SaaS B2B de atendimento conversacional, BSP oficial da Meta. A Octadesk faz parte da LWSA, grupo de capital aberto listado na B3 (LWSA3), dono de marcas como Locaweb, KingHost, Tray, Bling e Vindi.',
         agents: {
           title: 'Use cases de agentes de IA',
           items: [
@@ -143,8 +143,8 @@ const pt: HomeContent = {
         company: 'Loja do Mecânico',
         place: 'Barueri – SP',
         path: [
-          { role: 'Head de Produto', when: 'Mar 2024 – Out 2025' },
-          { role: 'Product Manager', when: 'Out 2023 – Mar 2024' },
+          { role: 'Head de Produto', when: '2024 – 2025' },
+          { role: 'Product Manager', when: '2023 – 2024' },
         ],
         scope:
           'Estratégia de produto dos canais digitais e omnichannel do maior e-commerce de máquinas e ferramentas do Brasil. Time de 14 pessoas, roadmap por OKRs e gestão de CAPEX e OPEX.',
@@ -186,9 +186,9 @@ const pt: HomeContent = {
         company: 'Mais TODOS (Grupo Cartão de TODOS)',
         place: 'Ribeirão Preto – SP',
         path: [
-          { role: 'CPO (Diretor de Produtos)', when: 'Nov 2020 – Mai 2023' },
-          { role: 'Head de Produto', when: 'Set 2019 – Nov 2020' },
-          { role: 'Product Manager', when: 'Fev – Set 2019' },
+          { role: 'CPO (Diretor de Produtos)', when: '2020 – 2023' },
+          { role: 'Head de Produto', when: '2019 – 2020' },
+          { role: 'Product Manager', when: '2019' },
         ],
         scope:
           'Do 0 a 1 da startup de tecnologia do Cartão de TODOS à direção de todo o portfólio digital do grupo: app, pagamentos, crédito, contas digitais e portais B2B, integrados ao ERP e às unidades de negócio. Faturamento de 7 dígitos em 2 anos.',
@@ -354,11 +354,11 @@ const en: HomeContent = {
         company: 'Octadesk (LWSA)',
         place: 'São Paulo, hybrid',
         path: [
-          { role: 'AI Domain Product Lead', when: 'Sep 2026 – now' },
-          { role: 'AI Product Lead', when: 'Jan – Aug 2026' },
+          { role: 'AI Domain Product Lead', when: '2026 – now' },
+          { role: 'AI Product Lead', when: '2026' },
         ],
         scope:
-          'I lead the Cross domain: AI, integrations and automation, Meta and channels. I own vision, product strategy, roadmap and go-to-market at a B2B conversational customer service SaaS and official Meta BSP.',
+          'I lead the Cross domain: AI, integrations and automation, Meta and channels. I own vision, product strategy, roadmap and go-to-market at a B2B conversational customer service SaaS and official Meta BSP. Octadesk is part of LWSA, a publicly traded group listed on B3 (LWSA3) that owns brands such as Locaweb, KingHost, Tray, Bling and Vindi.',
         agents: {
           title: 'AI agent use cases',
           items: [
@@ -423,8 +423,8 @@ const en: HomeContent = {
         company: 'Loja do Mecânico',
         place: 'Barueri, Brazil',
         path: [
-          { role: 'Head of Product', when: 'Mar 2024 – Oct 2025' },
-          { role: 'Product Manager', when: 'Oct 2023 – Mar 2024' },
+          { role: 'Head of Product', when: '2024 – 2025' },
+          { role: 'Product Manager', when: '2023 – 2024' },
         ],
         scope:
           'Product strategy for the digital and omnichannel channels of Brazil’s largest machinery and tools e-commerce. A team of 14, an OKR-driven roadmap, and CAPEX and OPEX management.',
@@ -466,9 +466,9 @@ const en: HomeContent = {
         company: 'Mais TODOS (Cartão de TODOS Group)',
         place: 'Ribeirão Preto, Brazil',
         path: [
-          { role: 'CPO (Director of Products)', when: 'Nov 2020 – May 2023' },
-          { role: 'Head of Product', when: 'Sep 2019 – Nov 2020' },
-          { role: 'Product Manager', when: 'Feb – Sep 2019' },
+          { role: 'CPO (Director of Products)', when: '2020 – 2023' },
+          { role: 'Head of Product', when: '2019 – 2020' },
+          { role: 'Product Manager', when: '2019' },
         ],
         scope:
           'From the 0 to 1 of Cartão de TODOS’ technology startup to leading the group’s entire digital portfolio: app, payments, credit, digital accounts and B2B portals, integrated with the ERP and the business units. 7-digit revenue in 2 years.',
@@ -634,11 +634,11 @@ const es: HomeContent = {
         company: 'Octadesk (LWSA)',
         place: 'São Paulo, híbrido',
         path: [
-          { role: 'AI Domain Product Lead', when: 'Sep 2026 – hoy' },
-          { role: 'AI Product Lead', when: 'Ene – Ago 2026' },
+          { role: 'AI Domain Product Lead', when: '2026 – hoy' },
+          { role: 'AI Product Lead', when: '2026' },
         ],
         scope:
-          'Lidero el dominio Cross: IA, integraciones y automatizaciones, Meta y canales. Respondo por visión, estrategia de producto, roadmap y go-to-market en un SaaS B2B de atención conversacional, BSP oficial de Meta.',
+          'Lidero el dominio Cross: IA, integraciones y automatizaciones, Meta y canales. Respondo por visión, estrategia de producto, roadmap y go-to-market en un SaaS B2B de atención conversacional, BSP oficial de Meta. Octadesk forma parte de LWSA, grupo de capital abierto listado en la B3 (LWSA3), dueño de marcas como Locaweb, KingHost, Tray, Bling y Vindi.',
         agents: {
           title: 'Casos de uso de agentes de IA',
           items: [
@@ -703,8 +703,8 @@ const es: HomeContent = {
         company: 'Loja do Mecânico',
         place: 'Barueri, Brasil',
         path: [
-          { role: 'Head de Producto', when: 'Mar 2024 – Oct 2025' },
-          { role: 'Product Manager', when: 'Oct 2023 – Mar 2024' },
+          { role: 'Head de Producto', when: '2024 – 2025' },
+          { role: 'Product Manager', when: '2023 – 2024' },
         ],
         scope:
           'Estrategia de producto de los canales digitales y omnicanal del mayor e-commerce de máquinas y herramientas de Brasil. Equipo de 14 personas, roadmap por OKRs y gestión de CAPEX y OPEX.',
@@ -746,9 +746,9 @@ const es: HomeContent = {
         company: 'Mais TODOS (Grupo Cartão de TODOS)',
         place: 'Ribeirão Preto, Brasil',
         path: [
-          { role: 'CPO (Director de Productos)', when: 'Nov 2020 – May 2023' },
-          { role: 'Head de Producto', when: 'Sep 2019 – Nov 2020' },
-          { role: 'Product Manager', when: 'Feb – Sep 2019' },
+          { role: 'CPO (Director de Productos)', when: '2020 – 2023' },
+          { role: 'Head de Producto', when: '2019 – 2020' },
+          { role: 'Product Manager', when: '2019' },
         ],
         scope:
           'Del 0 a 1 de la startup de tecnología de Cartão de TODOS a la dirección de todo el portafolio digital del grupo: app, pagos, crédito, cuentas digitales y portales B2B, integrados al ERP y a las unidades de negocio. Facturación de 7 dígitos en 2 años.',
