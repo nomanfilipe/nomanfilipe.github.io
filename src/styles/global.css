@@ -1507,6 +1507,9 @@ button {
   filter: brightness(0);
   opacity: 0.82;
 }
+.co-logo--square {
+  height: 44px;
+}
 .co-site {
   display: inline-block;
   margin-top: 6px;

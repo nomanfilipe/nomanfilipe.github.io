@@ -86,7 +86,7 @@ const unbroken = (text: string) =>
               <header class="passage-id" data-reveal>
                 {p.featured && <p class="eyebrow">{h.journey.featured}</p>}
                 {companies[p.key].logo && (
-                  <img class="co-logo" src={companies[p.key].logo} alt="" height="22" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()" />
+                  <img class:list={['co-logo', 'square' in companies[p.key] && 'co-logo--square']} src={companies[p.key].logo} alt="" height="22" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()" />
                 )}
                 <h3>{p.company}</h3>
                 <ol class="path" aria-label={h.journey.pathLabel}>
@@ -169,7 +169,7 @@ const unbroken = (text: string) =>
                 <li>
                   <a href={c.site} target="_blank" rel="noopener" aria-label={`${c.name}, ${host(c.site!)}`}>
                     {c.logo ? (
-                      <img class="co-logo" src={c.logo} alt="" height="22" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()" />
+                      <img class:list={['co-logo', 'square' in c && 'co-logo--square']} src={c.logo} alt="" height="22" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()" />
                     ) : null}
                     <span class="earlier-name">{c.name}</span>
                   </a>
