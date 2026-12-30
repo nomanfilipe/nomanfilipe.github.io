@@ -46,7 +46,6 @@ const unbroken = (text: string) =>
 <Base t={t} title={t.meta.title} description={t.meta.description} isHome type="profile" alternates={homePath} jsonLd={homeGraph(t, t.lang)}>
   <section class="hero" data-hero>
     {/* Esfera de pontos em 3D, desenhada por motion.ts. Só decoração: o texto da página não depende dela. */}
-    <div class="hero-fx" aria-hidden="true"><canvas class="hero-orb"></canvas></div>
     <div class="wrap">
       <h1 data-reveal>{site.name}</h1>
       <div class="hero-grid">
@@ -84,7 +83,6 @@ const unbroken = (text: string) =>
           h.journey.items.map((p) => (
             <li class:list={['passage', p.agents && 'passage--agents', p.featured && 'passage--featured']} data-parallax={p.featured ? '' : undefined}>
               <header class="passage-id" data-reveal>
-                {p.featured && <p class="eyebrow">{h.journey.featured}</p>}
                 {companies[p.key].logo && (
                   <img class:list={['co-logo', 'square' in companies[p.key] && 'co-logo--square']} src={companies[p.key].logo} alt="" height="22" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()" />
                 )}
