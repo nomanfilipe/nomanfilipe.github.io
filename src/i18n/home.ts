@@ -191,7 +191,7 @@ const pt: HomeContent = {
           { role: 'Product Manager', when: '2019' },
         ],
         scope:
-          'Do 0 a 1 da startup de tecnologia do Cartão de TODOS à direção de todo o portfólio digital do grupo: app, pagamentos, crédito, contas digitais e portais B2B, integrados ao ERP e às unidades de negócio. Faturamento de 7 dígitos em 2 anos.',
+          'Do 0 a 1 da startup de tecnologia do Cartão de TODOS à direção do portfólio digital da Mais TODOS: app, pagamentos, crédito, contas digitais e portais B2B, muito ligados ao Cartão de TODOS e em intersecção com as outras unidades de negócio do grupo. Faturamento de 7 dígitos em 2 anos.',
         winsTitle: 'Entregas que liderei',
         wins: [
           {
@@ -256,7 +256,7 @@ const pt: HomeContent = {
             area: 'Área de produto',
             text: 'Montada do zero, com 25 pessoas: PMs, POs, QA, UX, UI, UX Writing e UX Research.',
             items: [
-              'Visão, roadmap e ciclo de vida de todo o portfólio digital',
+              'Visão, roadmap e ciclo de vida do portfólio digital da Mais TODOS',
               'Decisões conduzidas com o C-Level de tecnologia, marketing, operações e vendas',
               'Contratação e desenvolvimento do time, com cultura orientada a dados',
             ],
@@ -471,7 +471,7 @@ const en: HomeContent = {
           { role: 'Product Manager', when: '2019' },
         ],
         scope:
-          'From the 0 to 1 of Cartão de TODOS’ technology startup to leading the group’s entire digital portfolio: app, payments, credit, digital accounts and B2B portals, integrated with the ERP and the business units. 7-digit revenue in 2 years.',
+          'From the 0 to 1 of Cartão de TODOS’ technology startup to leading Mais TODOS’ digital portfolio: app, payments, credit, digital accounts and B2B portals, closely tied to Cartão de TODOS and intersecting with the group’s other business units. 7-digit revenue in 2 years.',
         winsTitle: 'Results I led',
         wins: [
           {
@@ -536,7 +536,7 @@ const en: HomeContent = {
             area: 'Product organization',
             text: 'Built from scratch, with 25 people: PMs, POs, QA, UX, UI, UX Writing and UX Research.',
             items: [
-              'Vision, roadmap and lifecycle of the entire digital portfolio',
+              'Vision, roadmap and lifecycle of Mais TODOS’ digital portfolio',
               'Decisions driven with the C-Level in technology, marketing, operations and sales',
               'Hiring and developing the team, with a data-driven culture',
             ],
@@ -751,7 +751,7 @@ const es: HomeContent = {
           { role: 'Product Manager', when: '2019' },
         ],
         scope:
-          'Del 0 a 1 de la startup de tecnología de Cartão de TODOS a la dirección de todo el portafolio digital del grupo: app, pagos, crédito, cuentas digitales y portales B2B, integrados al ERP y a las unidades de negocio. Facturación de 7 dígitos en 2 años.',
+          'Del 0 a 1 de la startup de tecnología de Cartão de TODOS a la dirección del portafolio digital de Mais TODOS: app, pagos, crédito, cuentas digitales y portales B2B, muy ligados a Cartão de TODOS y en intersección con las demás unidades de negocio del grupo. Facturación de 7 dígitos en 2 años.',
         winsTitle: 'Entregas que lideré',
         wins: [
           {
@@ -816,7 +816,7 @@ const es: HomeContent = {
             area: 'Área de producto',
             text: 'Armada desde cero, con 25 personas: PMs, POs, QA, UX, UI, UX Writing y UX Research.',
             items: [
-              'Visión, roadmap y ciclo de vida de todo el portafolio digital',
+              'Visión, roadmap y ciclo de vida del portafolio digital de Mais TODOS',
               'Decisiones conducidas con el C-Level de tecnología, marketing, operaciones y ventas',
               'Contratación y desarrollo del equipo, con cultura orientada a datos',
             ],
