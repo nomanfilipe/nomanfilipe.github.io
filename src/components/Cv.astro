@@ -5,6 +5,7 @@ import { site, certifications, tools, htmlLang } from '../i18n/shared';
 import type { Content } from '../i18n/types';
 import { extra } from '../i18n/extra';
 import { home } from '../i18n/home';
+import { yearsOnly } from '../lib/profileText';
 
 interface Props {
   t: Content;
@@ -63,7 +64,7 @@ const rich = (text: string) =>
           <article>
             <div class="job">
               <h3>{job.role}</h3>
-              <p class="when">{job.period}</p>
+              <p class="when">{yearsOnly(job.period)}</p>
             </div>
             <p class="company"><strong>{job.company}</strong> | {job.location}</p>
             {job.paragraphs?.map((p) => <p set:html={rich(p)} />)}
