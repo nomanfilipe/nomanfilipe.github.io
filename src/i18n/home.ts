@@ -147,7 +147,7 @@ const pt: HomeContent = {
           { role: 'Product Manager', when: '2023 – 2024' },
         ],
         scope:
-          'Estratégia de produto dos canais digitais e omnichannel do maior e-commerce de máquinas e ferramentas do Brasil. Time de 14 pessoas, roadmap por OKRs e gestão de CAPEX e OPEX.',
+          'Liderei a estratégia de produto dos canais digitais e omnichannel, com foco em conversão, pagamentos e crédito. Respondi por visão, roadmap por OKRs e gestão de CAPEX e OPEX, à frente de um time de 14 pessoas. A Loja do Mecânico é o maior e-commerce de máquinas e ferramentas do Brasil, controlado pela eB Capital, com cerca de 50 mil itens no portfólio e lojas físicas em São Paulo e Belo Horizonte.',
         winsTitle: 'Entregas que liderei',
         wins: [
           { area: 'CRM no WhatsApp', text: 'Recuperação de carrinhos abandonados.', results: [{ value: '+400%', label: 'de receita' }] },
@@ -191,7 +191,7 @@ const pt: HomeContent = {
           { role: 'Product Manager', when: '2019' },
         ],
         scope:
-          'Do 0 a 1 da startup de tecnologia do Cartão de TODOS à direção do portfólio digital da Mais TODOS: app, pagamentos, crédito, contas digitais e portais B2B, muito ligados ao Cartão de TODOS e em intersecção com as outras unidades de negócio do grupo. Faturamento de 7 dígitos em 2 anos.',
+          'Liderei o portfólio digital da Mais TODOS, do 0 a 1 da startup de tecnologia à direção de produto: app, pagamentos, crédito, contas digitais e portais B2B. Respondi por visão, roadmap e ciclo de vida dos produtos, muito ligados ao Cartão de TODOS e em intersecção com as outras unidades de negócio do grupo. Faturamento de 7 dígitos em 2 anos. A Mais TODOS é a empresa de tecnologia do Grupo Cartão de TODOS, cartão de benefícios com foco em saúde e base de 20 milhões de beneficiários.',
         winsTitle: 'Entregas que liderei',
         wins: [
           {
@@ -427,7 +427,7 @@ const en: HomeContent = {
           { role: 'Product Manager', when: '2023 – 2024' },
         ],
         scope:
-          'Product strategy for the digital and omnichannel channels of Brazil’s largest machinery and tools e-commerce. A team of 14, an OKR-driven roadmap, and CAPEX and OPEX management.',
+          'I led product strategy for the digital and omnichannel channels, focused on conversion, payments and credit. I owned vision, an OKR-driven roadmap and CAPEX and OPEX management, leading a team of 14. Loja do Mecânico is Brazil’s largest machinery and tools e-commerce, controlled by eB Capital, with about 50,000 items in its portfolio and physical stores in São Paulo and Belo Horizonte.',
         winsTitle: 'Results I led',
         wins: [
           { area: 'CRM on WhatsApp', text: 'Abandoned cart recovery.', results: [{ value: '+400%', label: 'revenue' }] },
@@ -471,7 +471,7 @@ const en: HomeContent = {
           { role: 'Product Manager', when: '2019' },
         ],
         scope:
-          'From the 0 to 1 of Cartão de TODOS’ technology startup to leading Mais TODOS’ digital portfolio: app, payments, credit, digital accounts and B2B portals, closely tied to Cartão de TODOS and intersecting with the group’s other business units. 7-digit revenue in 2 years.',
+          'I led Mais TODOS’ digital portfolio, from the 0 to 1 of the technology startup to product leadership: app, payments, credit, digital accounts and B2B portals. I owned vision, roadmap and product lifecycle, closely tied to Cartão de TODOS and intersecting with the group’s other business units. 7-digit revenue in 2 years. Mais TODOS is the technology company of the Cartão de TODOS Group, a health-focused benefits card with a base of 20 million beneficiaries.',
         winsTitle: 'Results I led',
         wins: [
           {
@@ -707,7 +707,7 @@ const es: HomeContent = {
           { role: 'Product Manager', when: '2023 – 2024' },
         ],
         scope:
-          'Estrategia de producto de los canales digitales y omnicanal del mayor e-commerce de máquinas y herramientas de Brasil. Equipo de 14 personas, roadmap por OKRs y gestión de CAPEX y OPEX.',
+          'Lideré la estrategia de producto de los canales digitales y omnicanal, con foco en conversión, pagos y crédito. Respondí por visión, roadmap por OKRs y gestión de CAPEX y OPEX, al frente de un equipo de 14 personas. Loja do Mecânico es el mayor e-commerce de máquinas y herramientas de Brasil, controlado por eB Capital, con cerca de 50 mil artículos en su portafolio y tiendas físicas en São Paulo y Belo Horizonte.',
         winsTitle: 'Entregas que lideré',
         wins: [
           { area: 'CRM en WhatsApp', text: 'Recuperación de carritos abandonados.', results: [{ value: '+400%', label: 'de ingresos' }] },
@@ -751,7 +751,7 @@ const es: HomeContent = {
           { role: 'Product Manager', when: '2019' },
         ],
         scope:
-          'Del 0 a 1 de la startup de tecnología de Cartão de TODOS a la dirección del portafolio digital de Mais TODOS: app, pagos, crédito, cuentas digitales y portales B2B, muy ligados a Cartão de TODOS y en intersección con las demás unidades de negocio del grupo. Facturación de 7 dígitos en 2 años.',
+          'Lideré el portafolio digital de Mais TODOS, del 0 a 1 de la startup de tecnología a la dirección de producto: app, pagos, crédito, cuentas digitales y portales B2B. Respondí por visión, roadmap y ciclo de vida de los productos, muy ligados a Cartão de TODOS y en intersección con las demás unidades de negocio del grupo. Facturación de 7 dígitos en 2 años. Mais TODOS es la empresa de tecnología del Grupo Cartão de TODOS, tarjeta de beneficios con foco en salud y una base de 20 millones de beneficiarios.',
         winsTitle: 'Entregas que lideré',
         wins: [
           {
