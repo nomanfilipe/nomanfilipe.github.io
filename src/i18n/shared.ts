@@ -90,7 +90,8 @@ export const companies = {
   lojadomecanico: { name: 'Loja do Mecânico', site: 'https://www.lojadomecanico.com.br', logo: '/logos/lojadomecanico.png' },
   maistodos: { name: 'Mais TODOS', site: 'https://maistodos.com.br', logo: 'https://maistodos.com.br/wp-content/uploads/2024/08/logo-white-and-green.webp' },
   genialsoft: { name: 'Genialsoft', site: 'https://www.genialsoft.com.br' },
-  usiminas: { name: 'Usiminas', site: 'https://www.usiminas.com', logo: 'https://usiminas.com/wp-content/themes/usiminas/dist/images/logo-usiminas.svg' },
+  usiminas: { name: 'Usiminas', site: 'https://www.usiminas.com', logo: '/logos/usiminas.png' },
+  boacha: { name: 'Produtos Boachá', site: 'https://produtosboacha.com.br', logo: '/logos/boacha.png', square: true },
   cenibra: { name: 'Cenibra', site: 'https://www.cenibra.com.br', logo: '/logos/cenibra.png', square: true },
 } as const satisfies Record<string, { name: string; site?: string; logo?: string; square?: boolean }>;
 export type CompanyKey = keyof typeof companies;

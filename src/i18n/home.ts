@@ -279,6 +279,7 @@ const pt: HomeContent = {
     earlier: {
       title: 'Início da carreira',
       items: [
+        { key: 'boacha', when: '2012 – 2014' },
         { key: 'usiminas', when: '2004 – 2005' },
         { key: 'cenibra', when: '2004' },
       ],
@@ -559,6 +560,7 @@ const en: HomeContent = {
     earlier: {
       title: 'Early career',
       items: [
+        { key: 'boacha', when: '2012 – 2014' },
         { key: 'usiminas', when: '2004 – 2005' },
         { key: 'cenibra', when: '2004' },
       ],
@@ -839,6 +841,7 @@ const es: HomeContent = {
     earlier: {
       title: 'Inicio de carrera',
       items: [
+        { key: 'boacha', when: '2012 – 2014' },
         { key: 'usiminas', when: '2004 – 2005' },
         { key: 'cenibra', when: '2004' },
       ],
