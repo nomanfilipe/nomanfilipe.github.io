@@ -77,11 +77,11 @@ export const certGroups: { issuer: string; site: string; logo?: string; h?: numb
   { issuer: 'Flight Levels Academy', site: 'https://www.flightlevels.io', logo: '/logos/certs/flightlevels.png', h: 36, items: [{ name: 'Flight Levels Systems Architecture (FLSA)', year: '2023' }, { name: 'Flight Levels 2 Design (FL2D)', year: '2024' }] },
   { issuer: 'Tera', site: 'https://somostera.com', logo: '/logos/certs/tera.png', h: 30, items: [{ name: 'IA em Negócios Digitais', year: '2025' }, { name: 'Product Strategy', year: '2025' }, { name: 'Liderança e Estratégia de Negócios', year: '2025' }] },
   { issuer: 'Kanban University', site: 'https://kanban.university', logo: '/logos/certs/kanban.png', h: 38, items: [{ name: 'F4P', year: '2022' }] },
-  { issuer: 'Scrum Alliance', site: 'https://www.scrumalliance.org', logo: '/logos/certs/scrumalliance.png', h: 28, items: [{ name: 'CSPO', year: '2023' }] },
+  { issuer: 'Scrum Alliance', site: 'https://www.scrumalliance.org', logo: '/logos/certs/scrumalliance.png', h: 32, items: [{ name: 'CSPO', year: '2023' }] },
   { issuer: 'Scrum.org', site: 'https://www.scrum.org', logo: '/logos/certs/scrumorg.png', h: 44, items: [{ name: 'PSM I', year: '2023' }] },
   { issuer: 'Trybe', site: 'https://betrybe.com', logo: '/logos/certs/trybe.png', h: 28, items: [{ name: 'SQL para Product Managers', year: '2025' }] },
   { issuer: 'EXIN', site: 'https://www.exin.com', logo: '/logos/certs/exin.png', h: 32, items: [{ name: 'ISO/IEC 27001 ISFS', year: '2020' }, { name: 'DevOps Professional', year: '2020' }] },
-  { issuer: 'YesAgile', site: 'https://yesagile.com.br', logo: '/logos/certs/yesagile.png', h: 34, items: [{ name: 'JIRA com IA', year: '2023' }] },
+  { issuer: 'YesAgile', site: 'https://yesagile.com.br', logo: '/logos/certs/yesagile.png', h: 46, items: [{ name: 'JIRA com IA', year: '2023' }] },
   { issuer: 'UX-PM', site: '', items: [{ name: 'UX-PM Level 1', year: '2022' }] },
 ];
 
