@@ -248,7 +248,9 @@ const pt: HomeContent = {
           },
           {
             area: 'Banking',
-            text: 'Contas digitais PF e PJ via BaaS, integradas a todo o ecossistema de pagamentos.',
+            text: 'Dois bancos digitais construídos do zero via BaaS, integrados a todo o ecossistema de pagamentos.',
+            items: ['Banco PF, para pessoas físicas', 'Banco PJ, para empresas'],
+            results: [{ value: '2', label: 'bancos digitais, PF e PJ' }],
           },
           {
             area: 'Portais B2B e B2B2C',
@@ -531,7 +533,9 @@ const en: HomeContent = {
           },
           {
             area: 'Banking',
-            text: 'Personal and business digital accounts via BaaS, integrated with the whole payments ecosystem.',
+            text: 'Two digital banks built from scratch via BaaS, integrated with the whole payments ecosystem.',
+            items: ['Personal bank, for individuals', 'Business bank, for companies'],
+            results: [{ value: '2', label: 'digital banks, personal and business' }],
           },
           {
             area: 'B2B and B2B2C portals',
@@ -814,7 +818,9 @@ const es: HomeContent = {
           },
           {
             area: 'Banca',
-            text: 'Cuentas digitales para personas y empresas vía BaaS, integradas a todo el ecosistema de pagos.',
+            text: 'Dos bancos digitales construidos desde cero vía BaaS, integrados a todo el ecosistema de pagos.',
+            items: ['Banco para personas', 'Banco para empresas'],
+            results: [{ value: '2', label: 'bancos digitales, personas y empresas' }],
           },
           {
             area: 'Portales B2B y B2B2C',

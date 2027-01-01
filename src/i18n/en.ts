@@ -140,7 +140,7 @@ const en: Content = {
               'SuperApp: led the creation of the Cartão de TODOS B2C wallet, from zero to **5 million users**, integrated with the healthcare ERP, with more than **500,000** appointments booked per month, lab results, over **R$ 200k** per month in membership fees recovered in the app, and a base of **20 million** beneficiaries.',
               'Payments: led the creation of the payment gateway from scratch, PCI-DSS certified, and of the subscription recurring billing engine, which processes **10-digit amounts per year**.',
               'Cashback and loyalty: led the merchant platform, with closed-loop cashback (over **R$ 2 million** in cashback generated per month), private label and POS, connected through APIs to partners such as Raia Drogasil, Ultragaz and TIM.',
-              'Credit and banking: led the credit engine connected to multiple partners, financing dental and medical procedures, clinics and franchises (about **R$ 10 million per year**), and personal and business digital accounts via BaaS (Banking as a Service).',
+              'Credit and banking: led the credit engine connected to multiple partners, financing dental and medical procedures, clinics and franchises (about **R$ 10 million per year**), and **2 digital banks**, personal and business, built from scratch via BaaS (Banking as a Service).',
               'B2B and B2B2C portals: led the portals where merchants and business units buy products and services, and steered the portfolio with the C-Level in technology, marketing, operations and sales.',
             ],
           },

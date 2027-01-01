@@ -80,8 +80,10 @@ const unbroken = (text: string) =>
       <h2 class="section-title" id="trajetoria-h" data-reveal>{h.journey.title}</h2>
       <ol class="journey">
         {
-          h.journey.items.map((p) => (
-            <li class:list={['passage', p.agents && 'passage--agents', p.featured && 'passage--featured']} data-parallax={p.featured ? '' : undefined}>
+          h.journey.items.map((p) => {
+            const brand = 'brand' in companies[p.key] ? (companies[p.key] as { brand: { b1: string; b2: string; tint: string } }).brand : undefined;
+            return (
+            <li class:list={['passage', p.agents && 'passage--agents', brand && 'passage--featured']} data-parallax={brand ? '' : undefined} style={brand ? `--b1: ${brand.b1}; --b2: ${brand.b2}; --tint: ${brand.tint}` : undefined}>
               <header class="passage-id" data-reveal>
                 {companies[p.key].logo && (
                   <img class:list={['co-logo', 'square' in companies[p.key] && 'co-logo--square']} src={companies[p.key].logo} alt="" height="22" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()" />
@@ -131,7 +133,7 @@ const unbroken = (text: string) =>
                   <h4 class="wins-title" data-reveal>{p.winsTitle}</h4>
                   <ul class="wins">
                     {p.wins.map((w) => (
-                      <li class:list={[!w.results && 'is-wide']} data-reveal data-tilt={p.featured ? '' : undefined}>
+                      <li class:list={[!w.results && 'is-wide']} data-reveal data-tilt={brand ? '' : undefined}>
                         <h5>{w.area}</h5>
                         <p set:html={rich(w.text)} />
                         {w.items && (
@@ -154,7 +156,8 @@ const unbroken = (text: string) =>
                 </>
               )}
             </li>
-          ))
+            );
+          })
         }
       </ol>
       <div class="earlier" data-reveal>
