@@ -1557,43 +1557,71 @@ button {
   letter-spacing: -0.02em;
 }
 .earlier ul {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 18px 56px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  max-width: 620px;
 }
 .earlier li {
   display: flex;
-  flex-direction: column;
-  gap: 6px;
 }
 .earlier a {
   display: flex;
-  align-items: center;
-  gap: 10px;
+  flex: 1;
+  flex-direction: column;
+  align-items: stretch;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--paper);
   color: var(--ink);
   text-decoration: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
 }
-.earlier .co-logo {
-  margin: 0;
+.earlier a:hover {
+  border-color: var(--line-strong);
+  box-shadow: var(--shadow);
+  transform: translateY(-2px);
 }
-.earlier a:has(.co-logo) .earlier-name {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  clip-path: inset(50%);
+.earlier-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 92px;
+  padding: 16px 18px;
+}
+.earlier-img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 44px;
+  object-fit: contain;
+  filter: brightness(0);
+  opacity: 0.86;
+}
+.earlier-img--boacha {
+  max-height: 50px;
+}
+.earlier-img--usiminas {
+  max-height: 24px;
+}
+.earlier-img--cenibra {
+  max-height: 54px;
 }
 .earlier-name {
-  font-size: 17px;
+  font-size: 16px;
   font-weight: 640;
-}
-.earlier a:hover .earlier-name {
-  text-decoration: underline;
+  text-align: center;
 }
 .earlier-when {
-  color: var(--faint);
-  font-size: 13.5px;
+  padding: 9px 10px 10px;
+  border-top: 1px solid var(--line);
+  background: var(--wash);
+  color: var(--muted);
+  font-size: 13px;
   font-variant-numeric: tabular-nums;
+  text-align: center;
 }
 
 @media (max-width: 760px) {
@@ -1613,7 +1641,25 @@ button {
     display: block;
   }
   .earlier ul {
-    margin-top: 14px;
-    gap: 16px 40px;
+    margin-top: 16px;
+    gap: 10px;
+    max-width: none;
+  }
+  .earlier-logo {
+    height: 76px;
+    padding: 12px 10px;
+  }
+  .earlier-img--boacha {
+    max-height: 40px;
+  }
+  .earlier-img--usiminas {
+    max-height: 17px;
+  }
+  .earlier-img--cenibra {
+    max-height: 44px;
+  }
+  .earlier-when {
+    font-size: 12px;
+    padding: 8px 4px;
   }
 }

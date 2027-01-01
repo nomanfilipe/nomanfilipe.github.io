@@ -168,13 +168,16 @@ const unbroken = (text: string) =>
               const c = companies[e.key];
               return (
                 <li>
-                  <a href={c.site} target="_blank" rel="noopener" aria-label={`${c.name}, ${host(c.site!)}`}>
-                    {c.logo ? (
-                      <img class:list={['co-logo', 'square' in c && 'co-logo--square']} src={c.logo} alt="" height="22" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()" />
-                    ) : null}
-                    <span class="earlier-name">{c.name}</span>
+                  <a href={c.site} target="_blank" rel="noopener" aria-label={`${c.name}, ${host(c.site!)}, ${e.when}`}>
+                    <span class="earlier-logo">
+                      {c.logo ? (
+                        <img class:list={['earlier-img', `earlier-img--${e.key}`]} src={c.logo} alt="" loading="lazy" decoding="async" />
+                      ) : (
+                        <span class="earlier-name">{c.name}</span>
+                      )}
+                    </span>
+                    <span class="earlier-when">{e.when}</span>
                   </a>
-                  <span class="earlier-when">{e.when}</span>
                 </li>
               );
             })
