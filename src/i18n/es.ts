@@ -103,7 +103,7 @@ const es: Content = {
               'CRM en WhatsApp: lideré la recuperación de carritos abandonados, con **5 p.p.** de conversión y **+400%** de ingresos.',
               'Crédito B2B: lideré el desarrollo del motor de crédito propio, que aumentó las ventas B2B en **30%**.',
               'Pagos: lideré la refactorización del flujo de pagos del e-commerce, con **+5 p.p.** en tarjeta de crédito y **R$ 1,2 millones** menos en contracargos.',
-              'Catálogo con IA: lideré la creación de la ficha técnica que clasifica productos, extrae y estandariza datos, con **R$ 900 mil por año** de ahorro y **28%** menos tiempo de registro.',
+              'Catálogo con IA: lideré la creación de la ficha técnica que clasifica productos, extrae y estandariza datos, con **R$ 900 mil por año** de ahorro y **38%** menos tiempo de registro.',
               'IA conversacional: lideré el lanzamiento del asistente con PLN (NLP) e IA generativa en la página de producto, con **+5 p.p.** de conversión al carrito.',
               'Reseñas con IA: lideré reseñas con fotos, videos y resúmenes generados por IA, con **+316%** de reseñas por mes.',
               'Martech: lideré la unificación de los datos cross-channel, con reducción del **10%** en los costos de marketing.',

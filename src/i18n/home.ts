@@ -159,7 +159,7 @@ const pt: HomeContent = {
           },
           {
             area: 'Catálogo com IA',
-            text: 'Classificação e padronização de dados de produto, com 28% menos tempo de cadastro.',
+            text: 'Classificação e padronização de dados de produto, com 38% menos tempo de cadastro.',
             results: [{ value: 'R$ 900 mil', label: 'de economia por ano' }],
           },
           {
@@ -444,7 +444,7 @@ const en: HomeContent = {
           },
           {
             area: 'AI catalog',
-            text: 'Product data classification and standardization, with 28% less time to register products.',
+            text: 'Product data classification and standardization, with 38% less time to register products.',
             results: [{ value: 'R$ 900k', label: 'saved per year' }],
           },
           {
@@ -729,7 +729,7 @@ const es: HomeContent = {
           },
           {
             area: 'Catálogo con IA',
-            text: 'Clasificación y estandarización de datos de producto, con 28% menos tiempo de registro.',
+            text: 'Clasificación y estandarización de datos de producto, con 38% menos tiempo de registro.',
             results: [{ value: 'R$ 900 mil', label: 'de ahorro por año' }],
           },
           {

@@ -103,7 +103,7 @@ const en: Content = {
               'CRM on WhatsApp: led the rollout of abandoned cart recovery, with **5 p.p.** conversion and **+400%** revenue.',
               'B2B credit: led the development of the in-house credit engine, which increased B2B sales by **30%**.',
               'Payments: led the refactoring of the e-commerce payment flow, with **+5 p.p.** in credit card payments and **R$ 1.2 million** less in chargebacks.',
-              'AI catalog: led the creation of the product data sheet that classifies products and extracts and standardizes data, with **R$ 900,000 per year** in savings and **28%** less registration time.',
+              'AI catalog: led the creation of the product data sheet that classifies products and extracts and standardizes data, with **R$ 900,000 per year** in savings and **38%** less registration time.',
               'Conversational AI: led the launch of the NLP and generative AI assistant on product pages, with **+5 p.p.** conversion to cart.',
               'AI-powered reviews: led the launch of reviews with photos, videos and AI-generated summaries, with **+316%** reviews per month.',
               'Martech: led the unification of cross-channel data, with a **10%** reduction in marketing costs.',
