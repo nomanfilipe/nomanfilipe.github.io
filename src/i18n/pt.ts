@@ -410,7 +410,6 @@ const pt: Content = {
           'CRM e Martech',
           'NPS e CSAT',
           'APIs REST',
-          'Webhooks',
           'Arquitetura orientada a eventos',
           'Webhooks',
           'Microsserviços',
