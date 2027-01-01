@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import PostList from './PostList.astro';
 import CvMenu from './CvMenu.astro';
-import { site, certifications, testimonialLinks, caseImages, homePath, companies } from '../i18n/shared';
+import { site, certGroups, testimonialLinks, caseImages, homePath, companies } from '../i18n/shared';
 import type { Content } from '../i18n/types';
 import { home } from '../i18n/home';
 import { extra } from '../i18n/extra';
@@ -18,7 +18,6 @@ const faq = extra[t.lang].faq;
 const posts = (await getPosts()).slice(0, 3);
 const people = Object.fromEntries(t.testimonials.items.map((p) => [p.key, p]));
 const host = (u: string) => u.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
-const certs = certifications.map((c) => c.replace(/\s–\s[\d/]+$/, ''));
 // Texto simples com **destaques**: escapa o HTML e transforma os destaques em <strong>.
 const rich = (text: string) =>
   text
@@ -255,7 +254,29 @@ const unbroken = (text: string) =>
           }
         </ul>
         <h3 class="certs-title">{h.education.certsTitle}</h3>
-        <p class="certs">{certs.join(', ')}.</p>
+        <ul class="certs">
+          {
+            certGroups.map((g) => (
+              <li class="cert">
+                <div class="cert-logo">
+                  {g.logo ? (
+                    <img src={g.logo} alt={g.issuer} loading="lazy" decoding="async" style={`--h: ${g.h}px`} />
+                  ) : (
+                    <span class="cert-wordmark">{g.issuer}</span>
+                  )}
+                </div>
+                <ul class="cert-items">
+                  {g.items.map((c) => (
+                    <li>
+                      <span class="cert-name">{c.name}</span>
+                      <span class="cert-year">{c.year}</span>
+                    </li>
+                  ))}
+                </ul>
+              </li>
+            ))
+          }
+        </ul>
       </div>
     </div>
   </section>

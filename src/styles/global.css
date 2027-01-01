@@ -732,18 +732,81 @@ button {
   font-size: 15px;
 }
 .certs-title {
-  margin-top: 14px;
-  padding-top: 18px;
+  margin-top: 22px;
+  padding-top: 22px;
   border-top: 1px solid var(--line);
-  font-size: 16px;
-  font-weight: 620;
+  font-size: 18px;
+  font-weight: 640;
+  letter-spacing: -0.02em;
 }
 .certs {
-  margin-top: 6px;
-  max-width: 72ch;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 14px;
+}
+.cert {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--paper);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.cert:hover {
+  border-color: var(--line-strong);
+  box-shadow: var(--shadow);
+}
+.cert-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 84px;
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--line);
+}
+.cert-logo img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: var(--h, 36px);
+  object-fit: contain;
+  opacity: 0.88;
+}
+.cert-wordmark {
+  color: var(--ink);
+  font-size: 22px;
+  font-weight: 720;
+  letter-spacing: -0.02em;
+}
+.cert-items {
+  flex: 1;
+  padding: 4px 16px;
+  background: var(--wash);
+}
+.cert-items li {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 9px 0;
+}
+.cert-items li + li {
+  border-top: 1px solid var(--line);
+}
+.cert-name {
+  color: var(--ink);
+  font-size: 14.5px;
+  font-weight: 560;
+  line-height: 1.35;
+}
+.cert-year {
+  flex: none;
   color: var(--muted);
-  font-size: 15px;
-  line-height: 1.65;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
 }
 
 /* ---------- Perguntas frequentes ---------- */
@@ -1639,6 +1702,27 @@ button {
   }
   .earlier {
     display: block;
+  }
+  .certs {
+    gap: 10px;
+  }
+  .cert-logo {
+    height: 70px;
+    padding: 12px;
+  }
+  .cert-logo img {
+    max-height: calc(var(--h, 36px) * 0.8);
+  }
+  .cert-items {
+    padding: 2px 12px;
+  }
+  .cert-items li {
+    flex-direction: column;
+    gap: 2px;
+    padding: 8px 0;
+  }
+  .cert-name {
+    font-size: 13.5px;
   }
   .earlier ul {
     margin-top: 16px;
