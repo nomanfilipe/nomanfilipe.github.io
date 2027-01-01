@@ -89,7 +89,7 @@ export const companies = {
   octadesk: { name: 'Octadesk', brand: { b1: '16, 74, 140', b2: '120, 170, 235', tint: '#f3f7fe' }, site: 'https://www.octadesk.com', logo: 'https://cdn.prod.website-files.com/60e35c6041d222f27a068d89/691db469e7d2951439a3561e_logotipo-octadesk-branco.svg' },
   lojadomecanico: { name: 'Loja do Mecânico', brand: { b1: '230, 72, 0', b2: '17, 20, 26', tint: '#fff6f1' }, site: 'https://www.lojadomecanico.com.br', logo: '/logos/lojadomecanico.png' },
   maistodos: { name: 'Mais TODOS', brand: { b1: '113, 0, 212', b2: '111, 188, 22', tint: '#f8f3ff' }, site: 'https://maistodos.com.br', logo: 'https://maistodos.com.br/wp-content/uploads/2024/08/logo-white-and-green.webp' },
-  genialsoft: { name: 'Genialsoft', site: 'https://www.genialsoft.com.br' },
+  genialsoft: { name: 'Genialsoft', site: 'https://www.genialsoft.com.br', brand: { b1: '2, 132, 199', b2: '56, 189, 248', tint: '#f0f8ff' } },
   usiminas: { name: 'Usiminas', site: 'https://www.usiminas.com', logo: '/logos/usiminas.png' },
   boacha: { name: 'Produtos Boachá', site: 'https://produtosboacha.com.br', logo: '/logos/boacha.png', square: true },
   cenibra: { name: 'Cenibra', site: 'https://www.cenibra.com.br', logo: '/logos/cenibra.png', square: true },
