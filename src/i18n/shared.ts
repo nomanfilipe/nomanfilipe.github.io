@@ -57,7 +57,7 @@ export const certifications = [
   'SAFe 6 Agilist (Scaled Agile) – 10/2024',
   'Flight Levels Systems Architecture (FLSA) – 06/2023',
   'Flight Levels 2 Design (FL2D) – 03/2024',
-  'UX-PM Level 1 – 10/2022',
+  'UX-PM Level 1 (UXalliance) – 10/2022',
   'F4P (Kanban University) – 03/2022',
   'CSPO (Scrum Alliance) – 11/2023',
   'PSM I (Scrum.org) – 07/2023',
@@ -82,7 +82,7 @@ export const certGroups: { issuer: string; site: string; logo?: string; h?: numb
   { issuer: 'Trybe', site: 'https://betrybe.com', logo: '/logos/certs/trybe.png', h: 28, items: [{ name: 'SQL para Product Managers', year: '2025' }] },
   { issuer: 'EXIN', site: 'https://www.exin.com', logo: '/logos/certs/exin.png', h: 32, items: [{ name: 'ISO/IEC 27001 ISFS', year: '2020' }, { name: 'DevOps Professional', year: '2020' }] },
   { issuer: 'YesAgile', site: 'https://yesagile.com.br', logo: '/logos/certs/yesagile.png', h: 46, items: [{ name: 'JIRA com IA', year: '2023' }] },
-  { issuer: 'UX-PM', site: '', items: [{ name: 'UX-PM Level 1', year: '2022' }] },
+  { issuer: 'UXalliance', site: 'https://www.uxalliance.com', logo: '/logos/certs/uxalliance.png', h: 30, items: [{ name: 'UX-PM Level 1', year: '2022' }] },
 ];
 
 export const tools = [
