@@ -206,6 +206,7 @@ const pt: HomeContent = {
             results: [
               { value: '5 milhões', label: 'de usuários, a partir do zero' },
               { value: '500 mil+', label: 'consultas agendadas por mês' },
+              { value: 'R$ 200 mil+', label: 'por mês em mensalidades recuperadas no app' },
             ],
           },
           {
@@ -234,6 +235,7 @@ const pt: HomeContent = {
               'Private label e POS em toda a rede de parceiros',
               'Parceiros como Raia Drogasil, Ultragaz e TIM',
             ],
+            results: [{ value: 'R$ 2 milhões+', label: 'de cashback gerado por mês' }],
           },
           {
             area: 'Crédito',
@@ -487,6 +489,7 @@ const en: HomeContent = {
             results: [
               { value: '5 million', label: 'users, starting from zero' },
               { value: '500k+', label: 'appointments booked per month' },
+              { value: 'R$ 200k+', label: 'per month in membership fees recovered in the app' },
             ],
           },
           {
@@ -515,6 +518,7 @@ const en: HomeContent = {
               'Private label and POS across the partner network',
               'Partners such as Raia Drogasil, Ultragaz and TIM',
             ],
+            results: [{ value: 'R$ 2 million+', label: 'in cashback generated per month' }],
           },
           {
             area: 'Credit',
@@ -768,6 +772,7 @@ const es: HomeContent = {
             results: [
               { value: '5 millones', label: 'de usuarios, desde cero' },
               { value: '500 mil+', label: 'consultas agendadas por mes' },
+              { value: 'R$ 200 mil+', label: 'al mes en mensualidades recuperadas en la app' },
             ],
           },
           {
@@ -796,6 +801,7 @@ const es: HomeContent = {
               'Private label y POS en toda la red de socios',
               'Socios como Raia Drogasil, Ultragaz y TIM',
             ],
+            results: [{ value: 'R$ 2 millones+', label: 'de cashback generado al mes' }],
           },
           {
             area: 'Crédito',
