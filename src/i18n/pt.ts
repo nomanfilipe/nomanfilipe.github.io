@@ -79,7 +79,7 @@ const pt: Content = {
           {
             title: 'Entregas e resultados',
             items: [
-              'WOZ 4: concebi a nova geração do motor, com prompt único, tool calling nativo (function calling), RAG com embeddings e banco vetorial, engenharia de contexto, guardrails e memória de sessão. **+30 p.p.** na taxa de resolução e redução de **35%** no custo mensal do produto.',
+              'WOZ 4: concebi a nova geração do motor, trocando um pipeline de micro-prompts encadeados (classificação de intenção, coleta, busca e resposta) por prompt único, tool calling nativo (function calling), RAG com embeddings e banco vetorial, engenharia de contexto, guardrails e memória de sessão. **+30 p.p.** na taxa de resolução e redução de **35%** no custo mensal do produto.',
               'Agente SDR para o segmento educacional: do lead da campanha na Meta à inscrição no vestibular, com pré-qualificação, follow-up e retorno da conversão pela Conversions API. **+19%** de inscrições e média de **1.000 atendimentos por dia**.',
               'Agente de pós-venda para varejo, integrado à VTEX: segunda via de boleto, nota fiscal, status do pagamento, rastreio e abertura de tickets a partir do pedido. NPS **+85** e **+50%** de resolução E2E (ponta a ponta).',
               'Agente de compras para varejo: concierge que recomenda produtos conforme o pedido do cliente e monta o carrinho com as escolhas e quantidades.',
@@ -120,7 +120,7 @@ const pt: Content = {
           {
             title: 'Entregas e resultados',
             items: [
-              'Antifraude: liderei a prevenção a fraudes, com redução de **52%** no chargeback aprovado pela mesa manual.',
+              'Antifraude: liderei a prevenção a fraudes, com redução de **52%** no chargeback aprovado pela mesa manual e de **0,1 p.p.** no chargeback anual.',
               'Conciliação: liderei os times que elevaram a conciliação de recebíveis de **50% para 84%**.',
               'Consolidei a área de produtos financeiros, unindo pagamentos, processos e equipes, e conduzi o roadmap do ERP B2B da companhia (BSeller).',
             ],
@@ -371,6 +371,7 @@ const pt: Content = {
           'Fine-tuning',
           'Observabilidade de LLMs',
           'Multi-LLM',
+          'Otimização de custo de inferência',
           'Análise de sentimento',
           'Governança de IA',
           'Machine Learning',
@@ -409,6 +410,8 @@ const pt: Content = {
           'CRM e Martech',
           'NPS e CSAT',
           'APIs REST',
+          'Webhooks',
+          'Arquitetura orientada a eventos',
           'Webhooks',
           'Microsserviços',
           'CI/CD',

@@ -112,7 +112,7 @@ const pt: HomeContent = {
         wins: [
           {
             area: 'WOZ 4',
-            text: 'Concebi a nova geração do motor de agentes: prompt único, tool calling nativo, RAG, engenharia de contexto, guardrails e memória de sessão.',
+            text: 'Concebi a nova geração do motor de agentes, trocando um pipeline de micro-prompts encadeados por prompt único, tool calling nativo, RAG, engenharia de contexto, guardrails e memória de sessão.',
             results: [
               { value: '+30 p.p.', label: 'na taxa de resolução' },
               { value: '−35%', label: 'no custo mensal' },
@@ -147,10 +147,10 @@ const pt: HomeContent = {
           { role: 'Product Manager', when: '2023 – 2024' },
         ],
         scope:
-          'Liderei a estratégia de produto dos canais digitais e omnichannel, com foco em conversão, pagamentos e crédito. Respondi por visão, roadmap por OKRs e gestão de CAPEX e OPEX, à frente de um time de 14 pessoas. A Loja do Mecânico é o maior e-commerce de máquinas e ferramentas do Brasil, controlado pela eB Capital, com cerca de 50 mil itens no portfólio e lojas físicas em São Paulo e Belo Horizonte.',
+          'Liderei a estratégia de produto dos canais digitais e omnichannel (site, app, lojas físicas, PDV e televendas), com foco em conversão, pagamentos e crédito. Respondi por visão, roadmap por OKRs e gestão de CAPEX e OPEX, à frente de um time de 14 pessoas. A Loja do Mecânico é o maior e-commerce de máquinas e ferramentas do Brasil, controlado pela eB Capital, com cerca de 50 mil itens no portfólio e lojas físicas em São Paulo e Belo Horizonte.',
         winsTitle: 'Entregas que liderei',
         wins: [
-          { area: 'CRM no WhatsApp', text: 'Recuperação de carrinhos abandonados.', results: [{ value: '+400%', label: 'de receita' }] },
+          { area: 'CRM no WhatsApp', text: 'Recuperação de carrinhos abandonados.', results: [{ value: '+5 p.p.', label: 'de conversão' }, { value: '+400%', label: 'de receita' }] },
           { area: 'Crédito B2B', text: 'Motor de crédito próprio.', results: [{ value: '+30%', label: 'em vendas B2B' }] },
           {
             area: 'Pagamentos',
@@ -175,7 +175,7 @@ const pt: HomeContent = {
           {
             area: 'Antifraude e conciliação',
             text: 'Conciliação de recebíveis de 50% para 84%.',
-            results: [{ value: '−52%', label: 'de chargeback na mesa manual' }],
+            results: [{ value: '−52%', label: 'de chargeback na mesa manual' }, { value: '−0,1 p.p.', label: 'no chargeback anual' }],
           },
           { area: 'Martech', text: 'Dados cross-channel unificados.', results: [{ value: '−10%', label: 'em custos de marketing' }] },
         ],
@@ -393,7 +393,7 @@ const en: HomeContent = {
         wins: [
           {
             area: 'WOZ 4',
-            text: 'I designed the new generation of the agent engine: single prompt, native tool calling, RAG, context engineering, guardrails and session memory.',
+            text: 'I designed the new generation of the agent engine, replacing a pipeline of chained micro-prompts with a single prompt, native tool calling, RAG, context engineering, guardrails and session memory.',
             results: [
               { value: '+30 p.p.', label: 'in resolution rate' },
               { value: '−35%', label: 'in monthly cost' },
@@ -428,10 +428,10 @@ const en: HomeContent = {
           { role: 'Product Manager', when: '2023 – 2024' },
         ],
         scope:
-          'I led product strategy for the digital and omnichannel channels, focused on conversion, payments and credit. I owned vision, an OKR-driven roadmap and CAPEX and OPEX management, leading a team of 14. Loja do Mecânico is Brazil’s largest machinery and tools e-commerce, controlled by eB Capital, with about 50,000 items in its portfolio and physical stores in São Paulo and Belo Horizonte.',
+          'I led product strategy for the digital and omnichannel channels (website, app, physical stores, POS and telesales), focused on conversion, payments and credit. I owned vision, an OKR-driven roadmap and CAPEX and OPEX management, leading a team of 14. Loja do Mecânico is Brazil’s largest machinery and tools e-commerce, controlled by eB Capital, with about 50,000 items in its portfolio and physical stores in São Paulo and Belo Horizonte.',
         winsTitle: 'Results I led',
         wins: [
-          { area: 'CRM on WhatsApp', text: 'Abandoned cart recovery.', results: [{ value: '+400%', label: 'revenue' }] },
+          { area: 'CRM on WhatsApp', text: 'Abandoned cart recovery.', results: [{ value: '+5 p.p.', label: 'conversion' }, { value: '+400%', label: 'revenue' }] },
           { area: 'B2B credit', text: 'In-house credit engine.', results: [{ value: '+30%', label: 'in B2B sales' }] },
           {
             area: 'Payments',
@@ -456,7 +456,7 @@ const en: HomeContent = {
           {
             area: 'Fraud and reconciliation',
             text: 'Receivables reconciliation from 50% to 84%.',
-            results: [{ value: '−52%', label: 'chargebacks in manual review' }],
+            results: [{ value: '−52%', label: 'chargebacks in manual review' }, { value: '−0.1 p.p.', label: 'annual chargeback rate' }],
           },
           { area: 'Martech', text: 'Unified cross-channel data.', results: [{ value: '−10%', label: 'in marketing costs' }] },
         ],
@@ -674,7 +674,7 @@ const es: HomeContent = {
         wins: [
           {
             area: 'WOZ 4',
-            text: 'Diseñé la nueva generación del motor de agentes: prompt único, tool calling nativo, RAG, ingeniería de contexto, guardrails y memoria de sesión.',
+            text: 'Diseñé la nueva generación del motor de agentes, reemplazando un pipeline de micro-prompts encadenados por prompt único, tool calling nativo, RAG, ingeniería de contexto, guardrails y memoria de sesión.',
             results: [
               { value: '+30 p.p.', label: 'en la tasa de resolución' },
               { value: '−35%', label: 'en el costo mensual' },
@@ -709,10 +709,10 @@ const es: HomeContent = {
           { role: 'Product Manager', when: '2023 – 2024' },
         ],
         scope:
-          'Lideré la estrategia de producto de los canales digitales y omnicanal, con foco en conversión, pagos y crédito. Respondí por visión, roadmap por OKRs y gestión de CAPEX y OPEX, al frente de un equipo de 14 personas. Loja do Mecânico es el mayor e-commerce de máquinas y herramientas de Brasil, controlado por eB Capital, con cerca de 50 mil artículos en su portafolio y tiendas físicas en São Paulo y Belo Horizonte.',
+          'Lideré la estrategia de producto de los canales digitales y omnicanal (sitio, app, tiendas físicas, PDV y televentas), con foco en conversión, pagos y crédito. Respondí por visión, roadmap por OKRs y gestión de CAPEX y OPEX, al frente de un equipo de 14 personas. Loja do Mecânico es el mayor e-commerce de máquinas y herramientas de Brasil, controlado por eB Capital, con cerca de 50 mil artículos en su portafolio y tiendas físicas en São Paulo y Belo Horizonte.',
         winsTitle: 'Entregas que lideré',
         wins: [
-          { area: 'CRM en WhatsApp', text: 'Recuperación de carritos abandonados.', results: [{ value: '+400%', label: 'de ingresos' }] },
+          { area: 'CRM en WhatsApp', text: 'Recuperación de carritos abandonados.', results: [{ value: '+5 p.p.', label: 'de conversión' }, { value: '+400%', label: 'de ingresos' }] },
           { area: 'Crédito B2B', text: 'Motor de crédito propio.', results: [{ value: '+30%', label: 'en ventas B2B' }] },
           {
             area: 'Pagos',
@@ -737,7 +737,7 @@ const es: HomeContent = {
           {
             area: 'Antifraude y conciliación',
             text: 'Conciliación de cobros de 50% a 84%.',
-            results: [{ value: '−52%', label: 'de contracargos en revisión manual' }],
+            results: [{ value: '−52%', label: 'de contracargos en revisión manual' }, { value: '−0,1 p.p.', label: 'en la tasa anual de contracargos' }],
           },
           { area: 'Martech', text: 'Datos cross-channel unificados.', results: [{ value: '−10%', label: 'en costos de marketing' }] },
         ],

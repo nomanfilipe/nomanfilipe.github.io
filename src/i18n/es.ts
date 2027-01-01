@@ -79,7 +79,7 @@ const es: Content = {
           {
             title: 'Logros y resultados',
             items: [
-              'WOZ 4: diseñé la nueva generación del motor, con prompt único, tool calling nativo (function calling), RAG con embeddings y base de datos vectorial, ingeniería de contexto, guardrails y memoria de sesión. **+30 p.p.** en la tasa de resolución y reducción del **35%** en el costo mensual del producto.',
+              'WOZ 4: diseñé la nueva generación del motor, reemplazando un pipeline de micro-prompts encadenados (clasificación de intención, recolección, búsqueda y respuesta) por prompt único, tool calling nativo (function calling), RAG con embeddings y base de datos vectorial, ingeniería de contexto, guardrails y memoria de sesión. **+30 p.p.** en la tasa de resolución y reducción del **35%** en el costo mensual del producto.',
               'Agente SDR para el sector educativo: del lead de la campaña en Meta a la inscripción en el examen de admisión, con precalificación, follow-up y retorno de la conversión por la Conversions API. **+19%** de inscripciones y promedio de **1.000 atenciones por día**.',
               'Agente de posventa para retail, integrado a VTEX: segunda vía del boleto, factura, estado del pago, seguimiento y apertura de tickets a partir del pedido. NPS **+85** y **+50%** de resolución E2E (de punta a punta).',
               'Agente de compras para retail: concierge que recomienda productos según el pedido del cliente y arma el carrito con sus elecciones y cantidades.',
@@ -120,7 +120,7 @@ const es: Content = {
           {
             title: 'Logros y resultados',
             items: [
-              'Antifraude: lideré la prevención de fraudes, con reducción del **52%** en contracargos aprobados por la mesa manual.',
+              'Antifraude: lideré la prevención de fraudes, con reducción del **52%** en contracargos aprobados por la mesa manual y de **0,1 p.p.** en la tasa anual de contracargos.',
               'Conciliación: lideré los equipos que elevaron la conciliación de cuentas por cobrar de **50% a 84%**.',
               'Consolidé el área de productos financieros, uniendo pagos, procesos y equipos, y conduje el roadmap del ERP B2B de la compañía (BSeller).',
             ],
@@ -371,6 +371,7 @@ const es: Content = {
           'Fine-tuning',
           'Observabilidad de LLMs',
           'Multi-LLM',
+          'Optimización de costo de inferencia',
           'Análisis de sentimiento',
           'Gobernanza de IA',
           'Machine Learning',
@@ -409,6 +410,8 @@ const es: Content = {
           'CRM y Martech',
           'NPS y CSAT',
           'APIs REST',
+          'Webhooks',
+          'Arquitectura orientada a eventos',
           'Webhooks',
           'Microservicios',
           'CI/CD',

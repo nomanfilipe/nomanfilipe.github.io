@@ -79,7 +79,7 @@ const en: Content = {
           {
             title: 'Key achievements',
             items: [
-              'WOZ 4: designed the new generation of the engine, with a single prompt, native tool calling (function calling), RAG with embeddings and a vector database, context engineering, guardrails and session memory. **+30 p.p.** in resolution rate and a **35%** reduction in the product’s monthly cost.',
+              'WOZ 4: designed the new generation of the engine, replacing a pipeline of chained micro-prompts (intent classification, data collection, search and answer) with a single prompt, native tool calling (function calling), RAG with embeddings and a vector database, context engineering, guardrails and session memory. **+30 p.p.** in resolution rate and a **35%** reduction in the product’s monthly cost.',
               'SDR agent for education: from the Meta campaign lead to the university entrance exam enrollment, with pre-qualification, follow-up and the conversion sent back through the Conversions API. **+19%** enrollments and an average of **1,000 conversations a day**.',
               'Post-sale agent for retail, integrated with VTEX: duplicate bank slips, invoices, payment status, tracking and ticket creation from the order. NPS **+85** and **+50%** E2E (end-to-end) resolution.',
               'Shopping agent for retail: a concierge that recommends products based on the customer’s request and builds the cart from their choices and quantities.',
@@ -120,7 +120,7 @@ const en: Content = {
           {
             title: 'Key achievements',
             items: [
-              'Fraud prevention: led the anti-fraud strategy, with a **52%** reduction in chargebacks approved by manual review.',
+              'Fraud prevention: led the anti-fraud strategy, with a **52%** reduction in chargebacks approved by manual review and a **0.1 p.p.** reduction in the annual chargeback rate.',
               'Reconciliation: led the teams that raised receivables reconciliation from **50% to 84%**.',
               'Consolidated the financial products area, bringing together payments, processes and teams, and drove the roadmap of the company’s B2B ERP (BSeller).',
             ],
@@ -371,6 +371,7 @@ const en: Content = {
           'Fine-tuning',
           'LLM observability',
           'Multi-LLM',
+          'Inference cost optimization',
           'Sentiment analysis',
           'AI governance',
           'Machine Learning',
@@ -409,6 +410,8 @@ const en: Content = {
           'CRM and Martech',
           'NPS and CSAT',
           'REST APIs',
+          'Webhooks',
+          'Event-driven architecture',
           'Webhooks',
           'Microservices',
           'CI/CD',
