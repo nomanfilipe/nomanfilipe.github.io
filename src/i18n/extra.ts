@@ -36,7 +36,7 @@ const pt: Extra = {
     title: 'Em resumo',
     text: 'Luiz Filipe Noman é AI Product Lead e Head de Produto, com mais de 10 anos liderando produtos digitais de alta complexidade em SaaS conversacional, fintech, saúde e e-commerce. Hoje lidera o domínio Cross da Octadesk (LWSA): o WOZ, motor de agentes de IA generativa (LLMs, RAG, tool calling e MCP), as integrações e automações, a parceria com a Meta e os novos canais. Já estruturou operações de produto do zero e liderou times de até 25 pessoas.',
     facts: [
-      { label: 'Função atual', value: 'AI Domain Product Lead na Octadesk (LWSA), à frente do domínio Cross desde set/2026' },
+      { label: 'Função atual', value: 'AI Domain Lead na Octadesk (LWSA), à frente do domínio Cross desde set/2026' },
       { label: 'Especialidades', value: 'Agentes de IA e IA generativa, SaaS conversacional, pagamentos e crédito, dados e CDP, e-commerce' },
       { label: 'Trajetória', value: '10+ anos, 40+ projetos liderados, 5M+ usuários impactados' },
       { label: 'Formação', value: 'Pós em IA (UFV), MBA em IA e Data Science (PUC-RS), Sistemas de Informação (UFVJM)' },
@@ -94,7 +94,7 @@ const en: Extra = {
     title: 'In short',
     text: 'Luiz Filipe Noman is an AI Product Lead and Head of Product with more than 10 years leading complex digital products in conversational SaaS, fintech, healthcare and e-commerce. He currently leads the Cross domain at Octadesk (LWSA): WOZ, the generative AI agent engine (LLMs, RAG, tool calling and MCP), integrations and automation, the Meta partnership and new channels. He has built product operations from scratch and led teams of up to 25 people.',
     facts: [
-      { label: 'Current role', value: 'AI Domain Product Lead at Octadesk (LWSA), leading the Cross domain since Sep/2026' },
+      { label: 'Current role', value: 'AI Domain Lead at Octadesk (LWSA), leading the Cross domain since Sep/2026' },
       { label: 'Expertise', value: 'AI agents and generative AI, conversational SaaS, payments and credit, data and CDP, e-commerce' },
       { label: 'Track record', value: '10+ years, 40+ led projects, 5M+ impacted users' },
       { label: 'Education', value: 'Postgraduate in AI (UFV), MBA in AI and Data Science (PUC-RS), Information Systems (UFVJM)' },
@@ -152,7 +152,7 @@ const es: Extra = {
     title: 'En resumen',
     text: 'Luiz Filipe Noman es AI Product Lead y Head de Producto, con más de 10 años liderando productos digitales de alta complejidad en SaaS conversacional, fintech, salud y e-commerce. Hoy lidera el dominio Cross de Octadesk (LWSA): WOZ, el motor de agentes de IA generativa (LLMs, RAG, tool calling y MCP), las integraciones y automatizaciones, la alianza con Meta y los nuevos canales. Ha estructurado operaciones de producto desde cero y liderado equipos de hasta 25 personas.',
     facts: [
-      { label: 'Rol actual', value: 'AI Domain Product Lead en Octadesk (LWSA), al frente del dominio Cross desde sep/2026' },
+      { label: 'Rol actual', value: 'AI Domain Lead en Octadesk (LWSA), al frente del dominio Cross desde sep/2026' },
       { label: 'Especialidades', value: 'Agentes de IA e IA generativa, SaaS conversacional, pagos y crédito, datos y CDP, e-commerce' },
       { label: 'Trayectoria', value: '10+ años, 40+ proyectos liderados, 5M+ usuarios impactados' },
       { label: 'Formación', value: 'Posgrado en IA (UFV), MBA en IA y Data Science (PUC-RS), Sistemas de Información (UFVJM)' },

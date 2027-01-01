@@ -74,7 +74,7 @@ const pt: HomeContent = {
         company: 'Octadesk (LWSA)',
         place: 'São Paulo, híbrido',
         path: [
-          { role: 'AI Domain Product Lead', when: '2026 – hoje' },
+          { role: 'AI Domain Lead', when: '2026 – hoje' },
           { role: 'AI Product Lead', when: '2026' },
         ],
         scope:
@@ -359,7 +359,7 @@ const en: HomeContent = {
         company: 'Octadesk (LWSA)',
         place: 'São Paulo, hybrid',
         path: [
-          { role: 'AI Domain Product Lead', when: '2026 – now' },
+          { role: 'AI Domain Lead', when: '2026 – now' },
           { role: 'AI Product Lead', when: '2026' },
         ],
         scope:
@@ -644,7 +644,7 @@ const es: HomeContent = {
         company: 'Octadesk (LWSA)',
         place: 'São Paulo, híbrido',
         path: [
-          { role: 'AI Domain Product Lead', when: '2026 – hoy' },
+          { role: 'AI Domain Lead', when: '2026 – hoy' },
           { role: 'AI Product Lead', when: '2026' },
         ],
         scope:

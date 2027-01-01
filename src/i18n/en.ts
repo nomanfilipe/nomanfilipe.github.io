@@ -51,7 +51,7 @@ const en: Content = {
     title: 'Professional experience',
     items: [
       {
-        role: 'AI Domain Product Lead',
+        role: 'AI Domain Lead',
         company: 'Octadesk (LWSA group)',
         location: 'São Paulo – SP (hybrid)',
         period: 'Sep/2026 – Present',
